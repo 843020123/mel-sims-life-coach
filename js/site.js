@@ -141,7 +141,16 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   function label(text, r, mid, size, weight) {
     var t = el('text', { 'font-size': size, 'font-weight': weight || 700, fill: '#17322D', 'text-anchor': 'middle', 'dominant-baseline': 'central', 'pointer-events': 'none' });
-    if (r < R0) { var p = pt(r, mid); t.setAttribute('x', p[0]); t.setAttribute('y', p[1]); }
+    if (r < R0) {
+      var p = pt(r, mid); t.setAttribute('x', p[0]); t.setAttribute('y', p[1]);
+      if (text === 'Overwhelmed') {
+        [['Over-', -0.6], ['whelmed', 1.2]].forEach(function (bit, i) {
+          var ts = el('tspan', { x: p[0], dy: (i === 0 ? -0.55 : 1.15) + 'em' }); ts.textContent = bit[0]; t.appendChild(ts);
+        });
+        t.setAttribute('aria-hidden', 'true'); t.setAttribute('font-size', 11.5);
+        return t;
+      }
+    }
     else {
       var rot = mid - 90, flip = mid > 180 ? 180 : 0;
       t.setAttribute('transform', 'rotate(' + (rot + flip) + ') translate(' + (flip ? -r : r) + ',0)');
@@ -156,7 +165,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   DATA.forEach(function (core, ci) {
     var a1 = ci * step, a2 = a1 + step;
-    addSeg(arc(0, R0, a1, a2), core.colour, [ci], core.name, R0 * 0.62, (a1 + a2) / 2, core.name.length > 8 ? 10 : 13);
+    addSeg(arc(0, R0, a1, a2), core.colour, [ci], core.name, R0 * 0.6, (a1 + a2) / 2, 13);
     var ms = step / core.kids.length;
     core.kids.forEach(function (kid, ki) {
       var b1 = a1 + ki * ms, b2 = b1 + ms;

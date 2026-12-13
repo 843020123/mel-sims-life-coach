@@ -167,7 +167,7 @@ def page(filename, title, description, body):
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=16">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
-<script src="js/site.js?v=7" defer></script>
+<script src="js/site.js?v=9" defer></script>
 </head>
 <body>
 {header(filename)}
