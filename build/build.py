@@ -7,7 +7,6 @@ EMAIL = 'mel@melsimslifecoach.co.uk'
 FORM_ID = '38f416257928054b843934af3765f263'  # FormSubmit alias for Mel's inbox (keeps the address out of the form code)
 REVIEWS = ('https://www.google.com/maps/place/Mel+Sims+Life+Coach+%26+ADHD+Coach/@50.8220084,-1.8673177,10z/'
            'data=!4m8!3m7!1s0x89f2b3215b73422b:0xf67d1b613f957b04!8m2!3d50.8224728!4d-1.537684!9m1!1b1!16s%2Fg%2F11vrjhv3qj')
-PODCAST = 'https://open.spotify.com/show/1KhheDNnUOJkAAX6519iMJ'
 TALK = 'https://youtu.be/2Tt0IizA218'
 INSTAGRAM = 'https://www.instagram.com/theadhdhummingbirdcoach/'
 FACEBOOK = 'https://www.facebook.com/THEADHDHUMMINGBIRDCOACH/'
@@ -80,7 +79,7 @@ FOOTER = f'''<footer class="site-footer">
       <p><a href="#main">Back to top ↑</a></p>
     </div>
     <nav aria-label="Social media">
-      {ext(INSTAGRAM, 'Instagram')}{ext(FACEBOOK, 'Facebook')}{ext(LINKEDIN, 'LinkedIn')}{ext(PODCAST, 'Spotify')}{ext(YOUTUBE, 'YouTube')}{ext(TIKTOK, 'TikTok')}
+      {ext(INSTAGRAM, 'Instagram')}{ext(FACEBOOK, 'Facebook')}{ext(LINKEDIN, 'LinkedIn')}{ext(YOUTUBE, 'YouTube')}{ext(TIKTOK, 'TikTok')}
     </nav>
   </div>
 </footer>'''
@@ -439,10 +438,10 @@ page('index.html',
       <p style="font-weight:700;margin-top:8px"><a href="events.html">See events →</a></p>
     </div>
     <div class="card card--lilac">
-      <p class="eyebrow">Listen &amp; watch</p>
-      <h3 style="font-size:28px">#theadhdhummingbirdcoach podcast</h3>
-      <p>Three-minute episodes on my own diagnosis: unmasking, boundaries, taming my inner critic and how I got happy.</p>
-      <div class="btn-row" style="gap:20px;margin-top:8px;font-weight:700"><p>{ext(PODCAST, 'Listen on Spotify →')}</p><p>{ext(TALK, 'Watch my talk →')}</p></div>
+      <p class="eyebrow">Watch</p>
+      <h3 style="font-size:28px">Talks and videos</h3>
+      <p>Honest talks about the emotions of being neurodivergent, plus short videos on unmasking, boundaries and taming the inner critic.</p>
+      <div class="btn-row" style="gap:20px;margin-top:8px;font-weight:700"><p>{ext(TALK, 'Watch my talk →')}</p><p>{ext(YOUTUBE, 'YouTube channel →')}</p></div></div>
     </div>
   </div>
 </section>
@@ -920,7 +919,7 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
       <div class="stack-sm">
         <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
         <p><strong>Where:</strong> Lymington, Hampshire · video UK &amp; worldwide</p>
-        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(PODCAST, 'Spotify')}</p>
+        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')}</p>
       </div>
     </div>
 
