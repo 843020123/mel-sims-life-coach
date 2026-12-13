@@ -139,7 +139,15 @@ document.addEventListener('DOMContentLoaded', function () {
     r = Math.round(r + (255 - r) * amt); g = Math.round(g + (255 - g) * amt); b = Math.round(b + (255 - b) * amt);
     return 'rgb(' + r + ',' + g + ',' + b + ')';
   }
+  var SMALL = window.matchMedia('(max-width: 700px)').matches;
+  function fit(text, size, room) {
+    var want = SMALL ? size * 1.3 : size;
+    var max = room / (text.length * 0.56);
+    return Math.max(8, Math.min(want, max)).toFixed(1);
+  }
   function label(text, r, mid, size, weight) {
+    if (r >= R0) size = fit(text, size, r > R1 ? (R2 - R1 - 10) : (R1 - R0 - 10));
+    else if (SMALL) size = (size * 1.15).toFixed(1);
     var t = el('text', { 'font-size': size, 'font-weight': weight || 700, fill: '#17322D', 'text-anchor': 'middle', 'dominant-baseline': 'central', 'pointer-events': 'none' });
     if (r < R0) {
       var p = pt(r, mid); t.setAttribute('x', p[0]); t.setAttribute('y', p[1]);

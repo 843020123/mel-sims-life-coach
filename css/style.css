@@ -497,3 +497,8 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
   .wheel-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "wheel" "side"; gap: 20px; }
   .wheel-grid .wheel-wrap { max-width: 420px; justify-self: center; width: 100%; }
 }
+@media (max-width: 760px) {
+  #feelings-wheel { padding-top: 8px; }
+  .wheel-grid { gap: 12px; }
+  .wheel-grid .wheel-wrap { max-width: none; margin: 0 -34px; width: auto; }
+}
