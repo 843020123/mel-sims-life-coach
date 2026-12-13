@@ -1,0 +1,942 @@
+"""Builds the static Mel Sims Life Coach site into ../site from the page content below."""
+import os
+
+OUT = os.path.join(os.path.dirname(__file__), '..', 'site')
+
+EMAIL = 'mel@melsimslifecoach.co.uk'
+REVIEWS = ('https://www.google.com/maps/place/Mel+Sims+Life+Coach+%26+ADHD+Coach/@50.8220084,-1.8673177,10z/'
+           'data=!4m8!3m7!1s0x89f2b3215b73422b:0xf67d1b613f957b04!8m2!3d50.8224728!4d-1.537684!9m1!1b1!16s%2Fg%2F11vrjhv3qj')
+PODCAST = 'https://open.spotify.com/show/1KhheDNnUOJkAAX6519iMJ'
+TALK = 'https://youtu.be/2Tt0IizA218'
+INSTAGRAM = 'https://www.instagram.com/theadhdhummingbirdcoach/'
+FACEBOOK = 'https://www.facebook.com/THEADHDHUMMINGBIRDCOACH/'
+LINKEDIN = 'https://www.linkedin.com/in/mel-sims/'
+TIKTOK = 'https://www.tiktok.com/@theadhdhummingbirdcoach'
+YOUTUBE = 'https://www.youtube.com/@TheADHDhummingbirdcoach'
+BBC_STORY = 'https://www.bbc.co.uk/sounds/brand/p0gjkq2m'
+ATW = 'https://www.gov.uk/access-to-work/eligibility'
+
+SERVICES = [
+    ('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD'),
+    ('workplace.html', 'Workplace &amp; Access to Work'),
+    ('couples.html', 'Neurodivergent couples'),
+    ('kids.html', 'ADHD coaching for kids'),
+    ('menopause.html', 'Menopause &amp; your ND brain'),
+]
+
+
+def ext(href, text, cls=''):
+    c = f' class="{cls}"' if cls else ''
+    return f'<a href="{href}"{c} target="_blank" rel="noopener">{text}<span class="visually-hidden"> (opens in a new tab)</span></a>'
+
+
+def header(current):
+    def cur(f):
+        return ' aria-current="page"' if f == current else ''
+    in_services = any(current == f for f, _ in SERVICES)
+    items = ''.join(f'<a href="{f}"{cur(f)}>{t}</a>' for f, t in SERVICES)
+    return f'''<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html"{cur('index.html')}>Home</a>
+      <details class="nav-dropdown">
+        <summary{' style="font-weight:700"' if in_services else ''}>Coaching</summary>
+        <div class="menu">{items}</div>
+      </details>
+      <a href="about.html"{cur('about.html')}>About</a>
+      <a href="events.html"{cur('events.html')}>Events</a>
+      <a href="books.html"{cur('books.html')}>Books</a>
+      <a href="pricing.html"{cur('pricing.html')}>Pricing</a>
+      <a href="contact.html"{cur('contact.html')}>Contact</a>
+      <a class="btn btn--coral" href="contact.html">Book a free call</a>
+    </nav>
+    <details class="reading">
+      <summary aria-label="Reading settings"><span class="aa" aria-hidden="true">Aa</span><span class="rs-label">Reading settings</span></summary>
+      <div class="reading-panel" role="group" aria-label="Reading settings">
+        <p class="reading-note">Make this site easier on your brain. Your choices are remembered on this device.</p>
+        <label><input type="checkbox" data-pref="big-text"> Larger text</label>
+        <label><input type="checkbox" data-pref="spacious"> More space between lines</label>
+        <label><input type="checkbox" data-pref="calm"> Calm colours (fewer colours and pictures)</label>
+      </div>
+    </details>
+  </div>
+</header>'''
+
+
+FOOTER = f'''<footer class="site-footer">
+  <div class="wrap">
+    <div class="stack-sm">
+      <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · The ADHD Hummingbird</p>
+      <p>ICF Associate Certified Coach · Lymington, Hampshire · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+      <p>© 2026 Mel Sims Life Coach. All rights reserved.</p>
+      <p><a href="#main">Back to top ↑</a></p>
+    </div>
+    <nav aria-label="Social media">
+      {ext(INSTAGRAM, 'Instagram')}{ext(FACEBOOK, 'Facebook')}{ext(LINKEDIN, 'LinkedIn')}{ext(PODCAST, 'Spotify')}{ext(YOUTUBE, 'YouTube')}{ext(TIKTOK, 'TikTok')}
+    </nav>
+  </div>
+</footer>'''
+
+
+def cta(dark=False, title='Not sure where to start?',
+        text="Book a free 20-minute call. We'll talk about what's going on and whether coaching could help."):
+    cls = 'cta-band--dark' if dark else 'cta-band--coral'
+    btn = 'btn--coral' if dark else 'btn--dark'
+    return f'''<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band {cls}">
+      <img class="avatar" src="images/mel-smiling.jpg" alt="Mel Sims" width="120" height="120" loading="lazy">
+      <div class="text stack-sm">
+        <h2 style="font-size:clamp(28px,3.2vw,40px)">{title}</h2>
+        <p class="{'muted' if dark else ''}" style="font-size:19px">{text}</p>
+      </div>
+      <a class="btn {btn}" href="contact.html">Book your free call</a>
+    </div>
+  </div>
+</section>'''
+
+
+CRUMB = {
+    'about.html': 'About Mel', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
+    'couples.html': 'Couples coaching', 'kids.html': 'Coaching for kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
+    'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND brain',
+}
+SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
+SUMMARIES = {
+    'about.html': ['Diagnosed with ADHD at 48, and identifies as AuDHD', 'ICF certified coach with 1,300+ hours of coaching', 'Coaches ages 9 to 70s, couples, schools and companies'],
+    'adhd-autism-audhd.html': ['One-to-one coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
+    'workplace.html': ['Training, coaching and co-coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
+    'kids.html': ['One-to-one coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
+    'menopause.html': ['Changing hormones can make ADHD and autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
+    'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Art group in Sway and paddleboarding socials', 'Talks for schools, colleges and workplaces'],
+}
+
+
+def read_minutes(body):
+    import re
+    words = len(re.sub(r'<[^>]+>', ' ', body).split())
+    return max(1, round(words / 220))
+
+
+def crumbs(filename):
+    if filename == 'index.html':
+        return ''
+    mid = '<a href="index.html#coaching">Coaching</a><span aria-hidden="true">›</span>' if filename in SERVICE_FILES else ''
+    return (f'<nav class="crumbs wrap" aria-label="You are here"><a href="index.html">Home</a><span aria-hidden="true">›</span>'
+            f'{mid}<span aria-current="page">{CRUMB[filename].replace("&", "&amp;")}</span></nav>')
+
+
+def summary_box(filename, body):
+    pts = SUMMARIES.get(filename)
+    if not pts:
+        return ''
+    lis = ''.join(f'<li>{p}</li>' for p in pts)
+    return f"""<section class="in-short-wrap"><div class="wrap">
+  <aside class="in-short" aria-label="In short">
+    <div class="in-short-head"><h2>In short</h2><span>About {read_minutes(body)} min read</span></div>
+    <ul class="ticks">{lis}</ul>
+  </aside>
+</div></section>"""
+
+
+def page(filename, title, description, body):
+    box = summary_box(filename, body)
+    if box:
+        i = body.index('</section>') + len('</section>')
+        body = body[:i] + '\n' + box + body[i:]
+    body = crumbs(filename) + '\n' + body
+    import re as _re
+    body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
+    html = f'''<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="claude:search" content="A multi-page website for an ADHD, autism and AuDHD life coach in Lymington, Hampshire. Visitors read about coaching for adults, couples, children and workplaces, see pricing, events and client reviews, and book a free discovery call. Calm sage, lilac and coral cards with large readable type.">
+<meta name="description" content="{description}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:image" content="images/mel-beach.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
+<script src="js/site.js" defer></script>
+</head>
+<body>
+{header(filename)}
+<main id="main">
+{body}
+</main>
+{FOOTER}
+</body>
+</html>
+'''
+    with open(os.path.join(OUT, filename), 'w', encoding='utf-8') as f:
+        f.write(html)
+
+
+ICON = {
+    'person': '<circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path>',
+    'case': '<rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>',
+    'two': '<circle cx="8" cy="9" r="3"></circle><circle cx="16" cy="9" r="3"></circle><path d="M2 20c0-3 3-5 6-5s6 2 6 5M10 20c0-3 3-5 6-5s6 2 6 5"></path>',
+    'star': '<path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"></path>',
+}
+
+
+def icon(name):
+    return (f'<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON[name]}</svg>')
+
+
+SERVICE_CARDS = f'''<div class="grid4">
+  <a class="card card--sage" href="adhd-autism-audhd.html">{icon('person')}<h3>ADHD, Autism &amp; AuDHD</h3><p>One-to-one coaching for adults and teens — overwhelm, masking, RSD, burnout and self-trust.</p><span class="more">Learn more →</span></a>
+  <a class="card card--lilac" href="workplace.html">{icon('case')}<h3>Workplace &amp; Access to Work</h3><p>Workplace Strategy Coaching for employees, managers and organisations. Access to Work supplier.</p><span class="more">Learn more →</span></a>
+  <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent couples</h3><p>When one or both of you are neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
+  <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD coaching for kids</h3><p>Gentle coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
+</div>'''
+
+GOOGLE = [
+    ('Freddy D.', 'May 2026', 'I began my coaching with Mel shortly after my diagnosis with ADHD, as a 1st year Uni Student - at a time when everything felt so new and overwhelming … Not only did Mel give me such an in depth knowledge of areas of my life that had been holding me back for such a long time - such as people pleasing, rejection sensitivity dysphoria, and my emotional regulation … but also provided me a vast array of actionable techniques and mechanisms to improve these … Over our sessions Mel has transformed so many areas of my life.'),
+    ('Tim D.', 'April 2026', 'Mel delivers a very impactful coaching service with the right balance of empathy and challenge to inspire. I got a great deal of clarity through the real life examples and analogies that Mel referenced to put things into context and enable a better understanding of myself, of life and of my ADHD. A warm, friendly, relatable and bloody good egg all round!'),
+    ('Alison B.', 'October 2026', 'Mel has been a great help in finding balance for my AuDHD daughter (age 25) and in our relationship together. We have learnt so much and now find ourselves in a much better place and able to understand each other … Highly recommend.'),
+    ('S P', 'February 2026', 'Mel is an enthusiastic, intuitive and deeply caring teacher … through radical acceptance, she helped me realise that the key to managing a lot of the challenges in my life were simpler than I thought … I would recommend her to anybody with ADHD or Autism (or both) as the perfect sounding board … she has such crystal clear clarity in the way she looks at things, it can be so refreshing to the ever jumbled mind.'),
+    ('Jesamine S.', 'September 2026', 'My other half came back from taking our daughter to her first coaching session and he said it was like magic watching our daughter connect with Mel because their brains were just so similar … she’s come away with more confidence in herself but also ready to begin living her ND life in this NT world.'),
+    ('Holly H.', '2025', 'I have been coaching with Mel for about a year now. She is really supportive and helps me understand my ADHD better and supports me with ways to cope. She seems to get me and has some good ideas on how to work through some of my struggles.'),
+]
+GOOGLE_KIDS = [
+    ('Ros B.', 'May 2026', 'My daughter has been seeing Mel for her anxiety and EBSA. She can really relate to Mel and after only 6 sessions feels a lot happier in herself and can function ‘normally’ again. I highly recommend Mel for anyone who is struggling with any aspect of life.'),
+    GOOGLE[4],
+]
+GOOGLE_EVENTS = [
+    ('Alison C.', 'May 2026', 'Every time I see Mel, at one of her talks or at a group session, I learn something new … she has done a wonderful job of bringing people together … which has made me feel less alone, trying to navigate my child’s neurodivergent diagnosis … You are guaranteed a warm welcome, and to come away having learnt something new.'),
+]
+STARS = '<span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>'
+
+
+def review_cards(items, light=False):
+    cls = 'quote quote--light' if light else 'quote'
+    return ''.join(
+        f'<figure class="{cls}">{STARS}<blockquote><p>“{t}”</p></blockquote>'
+        f'<figcaption>{n} · Google review · {d}</figcaption></figure>' for n, d, t in items)
+
+
+def quotes(light=False):
+    return f'<div class="reviews">{review_cards(GOOGLE, light)}</div>'
+
+
+RATING = (f'<p class="rating"><strong>5.0</strong> {STARS} <span>from 41 Google reviews</span></p>')
+
+
+IG_POSTS = [
+    ('https://www.instagram.com/reel/DgOFXWBJo8y/', 'Reel', 'Our social battery runs out quickly'),
+    ('https://www.instagram.com/p/DgXoMvyFj6W/', 'Post', 'Has years of feeling you aren’t good enough left…'),
+    ('https://www.instagram.com/p/Dfg56EqnOjJ/', 'Post', 'PE was a sensory nightmare for me at school…'),
+    ('https://www.instagram.com/reel/DeuXVQHu4SA/', 'Reel', 'Want a life where you belong with your differences?'),
+    ('https://www.instagram.com/reel/DertMohiK6w/', 'Reel', 'ADHDers are lacking in dopamine…'),
+    ('https://www.instagram.com/p/DemRERfFF0m/', 'Post', 'Was the worry worth it? Is it ever?'),
+    ('https://www.instagram.com/reel/DeeXplWipJo/', 'Reel', 'If you muster up the courage to say NO…'),
+    ('https://www.instagram.com/reel/Dd1qUl2iYPP/', 'Reel', 'Have you always felt like the black sheep?'),
+]
+IG_ICON = ('<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+           'aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle>'
+           '<circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>')
+
+
+def instagram():
+    tints = ['sage', 'lilac', 'peach', 'butter', 'lilac', 'sage', 'butter', 'peach']
+    cards = ''.join(
+        f'<a class="ig-card card--{tints[i]}" href="{h}" target="_blank" rel="noopener">'
+        f'<span class="ig-top">{IG_ICON}<span>{kind}</span></span>'
+        f'<span class="ig-text">{t}</span>'
+        f'<span class="more">View on Instagram →<span class="visually-hidden"> (opens in a new tab)</span></span></a>'
+        for i, (h, kind, t) in enumerate(IG_POSTS))
+    return f"""<section class="section section--white">
+  <div class="wrap stack" style="gap:40px">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end">
+      <div class="stack-sm"><h2>Latest from Instagram</h2><p class="lead">Short, honest posts and reels on life with ADHD and autism — from @theadhdhummingbirdcoach.</p></div>
+      {ext(INSTAGRAM, 'Follow on Instagram', 'btn btn--dark')}
+    </div>
+    <div class="grid4">{cards}</div>
+  </div>
+</section>"""
+
+
+BOOKS = [
+    {
+        'key': 'different-minds', 'title': 'Different Minds', 'subtitle': 'How We Can Help Our Autistic School Children Thrive',
+        'author': 'Pete Wharmby', 'meta': 'Vermilion (Penguin), 2026',
+        'for': 'Parents, carers and teachers of autistic children',
+        'mel': 'A must read for helping our autistic school age kids thrive. It is not a tantrum or disobedience but sensory overwhelm, justice sensitivity, RSD or complete shutdown. Please read it for you and them, and share it with a teacher.',
+        'why': '',
+        'post': 'https://www.instagram.com/reel/DeeQw7ikZCL/', 'colour': 'var(--ink)', 'accent': 'var(--coral)', 'img': 'images/cover-different-minds.jpg',
+    },
+    {
+        'key': 'untypical', 'title': 'Untypical', 'subtitle': 'How the world isn’t built for autistic people and what we should all do about it',
+        'author': 'Pete Wharmby', 'meta': '2023',
+        'for': 'Autistic adults, and anyone who wants to understand them',
+        'mel': '', 'why': 'An autistic former teacher on why everyday life isn’t built for autistic people, and what should change.',
+        'post': '', 'colour': '#7A4E9E', 'accent': '#FBE3D6', 'img': 'images/cover-untypical.jpg',
+    },
+    {
+        'key': 'driven', 'title': 'Driven to Distraction', 'subtitle': 'Recognizing and Coping with Attention Deficit Disorder',
+        'author': 'Edward Hallowell &amp; John Ratey', 'meta': '1994, updated 2011',
+        'for': 'Adults who think they might have ADHD, or are newly diagnosed',
+        'mel': '', 'why': 'The classic book that helped a generation understand adult ADHD and let go of the shame.',
+        'post': '', 'colour': '#C05A2E', 'accent': '#F3EDC8', 'img': 'images/cover-driven-to-distraction.jpg',
+    },
+    {
+        'key': 'scattered', 'title': 'Scattered Minds', 'subtitle': 'The Origins and Healing of Attention Deficit Disorder',
+        'author': 'Gabor Maté', 'meta': '1999',
+        'for': 'Anyone wanting to understand the emotional side of ADHD',
+        'mel': '', 'why': 'A compassionate look at how early life and emotions shape ADHD — thoughtful rather than tips-based.',
+        'post': '', 'colour': '#2F6B5E', 'accent': '#DCE8E1', 'img': 'images/cover-scattered-minds.jpg',
+    },
+    {
+        'key': 'rsd', 'title': 'Why Does Everybody Hate Me?', 'subtitle': 'Living and Loving with Rejection Sensitivity Dysphoria',
+        'author': 'Alex Partridge', 'meta': 'Sheldon Press, 2026',
+        'for': 'Anyone with ADHD who lives with a fear of rejection (RSD)',
+        'mel': '', 'why': 'The host of the ADHD Chatter podcast on Rejection Sensitive Dysphoria, with practical steps to rebuild boundaries and confidence.',
+        'post': '', 'colour': '#1F4E79', 'accent': '#F3EDC8',
+    },
+    {
+        'key': 'women-add', 'title': 'Women with Attention Deficit Disorder', 'subtitle': 'Embrace Your Differences and Transform Your Life',
+        'author': 'Sari Solden', 'meta': '1995, revised edition 2005',
+        'for': 'Women who have spent years feeling overwhelmed and different',
+        'mel': '', 'why': 'The groundbreaking book showing ADHD affects women as much as men, often hidden behind anxiety, overwhelm and disorganisation.',
+        'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6',
+    },
+    {
+        'key': 'could-try-harder', 'title': 'Could Try Harder', 'subtitle': 'An illustrated journey through an undiagnosed autistic adolescence',
+        'author': 'Eliza Fricker', 'meta': '2026',
+        'for': 'Autistic teenagers, their parents and teachers',
+        'mel': '', 'why': 'An illustrated look back at growing up autistic without anyone knowing — the masking, the meltdowns and being told to try harder.',
+        'post': '', 'colour': '#E0A526', 'accent': '#17322D', 'ink': '#17322D',
+    },
+    {
+        'key': 'cant-not-wont', 'title': 'Can’t Not Won’t', 'subtitle': 'A Story About a Child Who Couldn’t Go to School',
+        'author': 'Eliza Fricker', 'meta': 'Jessica Kingsley, 2023',
+        'for': 'Parents of children with PDA or school-attendance struggles',
+        'mel': '', 'why': 'A funny, honest illustrated story of a family navigating school avoidance and PDA, and the systems around it.',
+        'post': '', 'colour': '#3E7C6B', 'accent': '#F3EDC8',
+    },
+]
+
+
+def bookshop(q):
+    from urllib.parse import quote_plus
+    return 'https://uk.bookshop.org/search?keywords=' + quote_plus(q)
+
+
+def book_card(b):
+    says = (f"<figure class=\"mel-says\"><figcaption>Mel says</figcaption><blockquote><p>“{b['mel']}”</p></blockquote></figure>"
+            if b['mel'] else f"<p>{b['why']}</p>")
+    links = f"<p>{ext(bookshop(b['title'] + ' ' + b['author'].split(' &amp; ')[0]), 'Find the book →')}</p>"
+    if b['post']:
+        links += f"<p>{ext(b['post'], 'See Mel’s post →')}</p>"
+    if b.get('img'):
+        cover = f"<img class=\"book-img\" src=\"{b['img']}\" alt=\"Cover of {b['title']}\" width=\"360\" height=\"560\" loading=\"lazy\">"
+    else:
+        cover = f"<div class=\"book-cover\" style=\"background:{b['colour']};color:{b.get('ink', '#fff')}\" aria-hidden=\"true\"><span class=\"bc-title\">{b['title']}</span><span class=\"bc-sub\">{b['subtitle']}</span><span class=\"bc-author\" style=\"color:{b['accent']}\">{b['author']}</span></div>"
+    return f"""<article class="book">
+      {cover}
+      <div class="book-body stack-sm">
+        <p class="tag" style="align-self:flex-start">Mel’s pick</p>
+        <h3>{b['title']}<span class="muted" style="font-weight:500"> by {b['author']}</span></h3>
+        <p class="muted" style="font-size:16px">{b['subtitle']} · {b['meta']}</p>
+        <p><strong>Good for:</strong> {b['for']}</p>
+        {says}
+        <div class="btn-row" style="gap:20px;font-weight:700">{links}</div>
+      </div>
+    </article>"""
+
+
+def books_section(white=False, only=None, intro='Books Mel recommends to clients, families and anyone curious about neurodivergence.', heading=True):
+    cls = 'section section--white' if white else 'section'
+    cards = ''.join(book_card(b) for b in BOOKS if not only or b['key'] in only)
+    pad = '' if heading else ' style="padding-top:0"'
+    return f"""<section class="{cls}" id="books"{pad}>
+  <div class="wrap stack" style="gap:32px">
+    {'<div class="stack-sm"><h2>Mel’s recommended reading</h2><p class="lead">' + intro + '</p></div>' if heading else ''}
+    <div class="books">{cards}</div>
+    <p class="muted" style="font-size:16px">Links go to Bookshop.org, which supports independent UK bookshops. Mel shares new favourites on {ext(INSTAGRAM, 'Instagram')} first.</p>
+  </div>
+</section>"""
+
+# ---------------- Home ----------------
+page('index.html',
+     'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington &amp; online',
+     'ICF certified ADHD, autism and AuDHD coach based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
+     f'''<section class="hero">
+  <div class="wrap">
+    <div class="hero-text stack">
+      <p class="pill">ICF certified · Lymington &amp; online</p>
+      <h1>Coaching for ADHD, autistic and AuDHD minds<span class="sub">from someone who gets it</span></h1>
+      <p class="story"><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD. Then over time I realised I had always displayed so many autistic traits I thought were quirks, so I consider myself AuDHD.</p>
+      <p class="lead">I want to help other people avoid what I went through. Now I help adults, teens, couples and teams understand how their brain works — and build a life that fits it.</p>
+      <div class="btn-row" style="padding-top:8px">
+        <a class="btn btn--dark" href="contact.html">Book your free 20-min call</a>
+        <a class="btn btn--outline" href="#coaching">Find the right coaching</a>
+      </div>
+      <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ coaching hours</p>
+    </div>
+    <div class="hero-media">
+      <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
+      <div class="float-card"><strong>In person or video</strong>Lymington, Hampshire — and anywhere in the UK or abroad</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white" id="coaching">
+  <div class="wrap stack" style="gap:40px">
+    <div class="stack-sm">
+      <h2>Who I work with</h2>
+      <p class="lead">Clients from age 9 to their 70s, diagnosed or not. Pick the one that sounds like you.</p>
+    </div>
+    {SERVICE_CARDS}
+    <a class="strip" href="menopause.html"><span class="strip-tag">New</span><span><strong>Perimenopause, menopause and your neurodivergent brain.</strong> Why everything can suddenly feel harder in midlife — and how coaching helps.</span><span class="more">Read more →</span></a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap stack" style="gap:40px">
+    <h2>How it works</h2>
+    <div class="grid3">
+      <div class="stack-sm"><span class="step-num">1</span><h3>Free 20-minute call</h3><p class="muted">A relaxed chat to see if we're a good fit. No pressure.</p></div>
+      <div class="stack-sm"><span class="step-num">2</span><h3>Six sessions, your way</h3><p class="muted">75 or 120 minutes, daytime or evening, in Lymington or on video.</p></div>
+      <div class="stack-sm"><span class="step-num">3</span><h3>Emotions first</h3><p class="muted">Understand RSD, masking and overwhelm — and leave with strategies built for your brain.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap stack" style="gap:40px">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end">
+      <div class="stack-sm"><h2>What clients say</h2>{RATING}</div>
+      <p style="font-weight:700">{ext(REVIEWS, 'Read all reviews on Google →')}</p>
+    </div>
+    {quotes()}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid2">
+    <div class="card card--sage">
+      <p class="eyebrow">Community</p>
+      <h3 style="font-size:28px">Monthly support group &amp; art class</h3>
+      <p>A friendly Q&amp;A drop-in at Lymington Community Centre, and the Different Minds art group at Spud Art, Sway. All ages, diagnosed or not.</p>
+      <p style="font-weight:700;margin-top:8px"><a href="events.html">See events →</a></p>
+    </div>
+    <div class="card card--lilac">
+      <p class="eyebrow">Listen &amp; watch</p>
+      <h3 style="font-size:28px">The ADHD Hummingbird podcast</h3>
+      <p>Three-minute episodes on my own diagnosis: unmasking, boundaries, taming my inner critic and how I got happy.</p>
+      <div class="btn-row" style="gap:20px;margin-top:8px;font-weight:700"><p>{ext(PODCAST, 'Listen on Spotify →')}</p><p>{ext(TALK, 'Watch my talk →')}</p></div>
+    </div>
+  </div>
+</section>
+
+{instagram()}
+
+{cta()}''')
+
+# ---------------- About ----------------
+page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
+     'Mel Sims was diagnosed with ADHD at 48. An ICF Associate Certified Coach with 1,300+ hours of coaching, she works with all ages, couples and organisations.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="media"><img src="images/mel-beach.jpg" alt="Portrait of Mel Sims" width="1158" height="992"></div>
+    <div class="text stack">
+      <p class="eyebrow muted">About Mel</p>
+      <h1>I spent 48 years not knowing why my brain worked differently.</h1>
+      <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. I now also see autistic traits in myself, so I identify as AuDHD. I had always felt different — but I was successful and popular, so how could I moan?</p>
+      <p>I'm friendly, warm, direct and intuitive. Now I help people get to that “oh, that's why” moment a lot sooner.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap grid4">
+    <div class="card card--sage stat"><strong>1,300+</strong><span>hours of coaching, hundreds of clients</span></div>
+    <div class="card card--lilac stat"><strong>ICF</strong><span>Associate Certified Coach — the international gold standard</span></div>
+    <div class="card card--peach stat"><strong>9 – 70s</strong><span>the ages of the people I coach</span></div>
+    <div class="card card--butter stat"><strong>AtW</strong><span>Access to Work supplier</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="side stack">
+      <h2>My story, in short</h2>
+      <img class="wide-img" src="images/needles.jpg" alt="The Needles, Isle of Wight, from the Hampshire coast" width="500" height="210" loading="lazy">
+    </div>
+    <div class="main timeline">
+      <div><span>Teens</span><p>I burnt out four times — it turns out it was overwhelm. The first was at 13 when I was bullied, then again at university in Sheffield and Zaragoza. If only I had known.</p></div>
+      <div><span>20s–30s</span><p>Media buyer at London ad agencies, then directing an agency group and large teams.</p></div>
+      <div><span>40s</span><p>Set up an under-5s hospitality business with a baby in tow — until Covid closed it. Very ADHD style, I threw myself into developing a low-alcohol gin.</p></div>
+      <div><span>Now</span><p>With a new diagnosis and years of coaching my own staff, I qualified with the ICF. I've never felt more authentic and unmasked — and I coach individuals, couples, children and companies.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side"><h2>A few of my favourite things</h2></div>
+    <div class="main">
+      <ul class="chips" style="gap:12px">
+        <li style="background:var(--sage)">Coldplay</li><li style="background:var(--lilac)">Sea swimming</li><li style="background:var(--peach)">Yoga</li><li style="background:var(--butter)">Spinach</li><li style="background:var(--sage)">Custard slices</li><li style="background:var(--lilac)">Green clothes</li><li style="background:var(--peach)">No fuss</li><li style="background:var(--butter)">Authenticity</li><li style="background:var(--sage)">Spanish</li><li style="background:var(--lilac)">Sunshine</li><li style="background:var(--peach)">No shoes</li><li style="background:var(--butter)">Som tum salad</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Eight books on ADHD, autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
+
+{cta(dark=True, title="Let's have a chat", text='20 minutes, free, no pressure. See if we click.')}''')
+
+# ---------------- ADHD / Autism / AuDHD ----------------
+page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
+     'One-to-one ADHD, autism and AuDHD coaching for adults and teenagers, diagnosed or not. Emotions first, with an ICF coach who has lived experience.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">ADHD · Autism · AuDHD coaching</p>
+      <h1>Time to rest now and take the mask off — you are not broken</h1>
+      <p class="lead">Coaching someone who is neurodivergent needs a qualified coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side.</p>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
+    </div>
+    <div class="media"><img src="images/mel-smiling.jpg" alt="Mel Sims" width="372" height="248" style="aspect-ratio:3/2;border-radius:32px;object-position:50% 35%"></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>Does any of this sound familiar?</h2><p class="muted">Traits that can be harmful when they're internalised and not understood.</p></div>
+    <div class="main">
+      <ul class="chips">
+        <li style="background:var(--sage)">Being late</li><li style="background:var(--sage)">People pleasing</li><li style="background:var(--sage)">Losing things</li><li style="background:var(--sage)">Avoiding</li><li style="background:var(--sage)">Fretting &amp; dwelling</li><li style="background:var(--sage)">Interrupting</li><li style="background:var(--sage)">Forgetting</li><li style="background:var(--sage)">Procrastinating</li><li style="background:var(--sage)">Ruminating</li><li style="background:var(--sage)">Overreacting</li>
+        <li style="background:var(--lilac)">Rejection Sensitive Dysphoria (RSD)</li><li style="background:var(--lilac)">Imposter syndrome</li><li style="background:var(--lilac)">No boundaries</li><li style="background:var(--lilac)">Emotional dysregulation</li><li style="background:var(--lilac)">High alert</li><li style="background:var(--lilac)">Not socialising</li><li style="background:var(--lilac)">Anxiety</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid3">
+    <div class="card card--sage"><h3>Emotions first</h3><p>I'm not going to tell you to buy a new diary. We focus on how you feel, so you can thrive — the executive-function stuff gets easier from there.</p></div>
+    <div class="card card--lilac"><h3>Aim for a B minus</h3><p>“I can do this — but at what cost?” Stop aiming for an A grade if it causes burnout, overwhelm and meltdowns.</p></div>
+    <div class="card card--peach"><h3>Diagnosis optional</h3><p>Diagnosed, waiting, or deciding not to — it doesn't matter to me. I'm focused on helping you feel better and happier.</p></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side"><h2>In my own words</h2></div>
+    <div class="main stack">
+      <figure class="quote quote--light" style="background:var(--ground);padding:36px">
+        <blockquote><p style="font-size:19px">“I always felt different, so without the words to describe my ADHD, I over-compensated at school, university, work, with friends and in relationships. I burnt out. I was so very tired of masking until I realised I was neurodiverse at 48. Now I have come home to myself and it feels amazing. I sit with my feelings unmasked. You can too.”</p></blockquote>
+        <figcaption>Mel</figcaption>
+      </figure>
+      <p>In our sessions we look at the expectations you live by (are they even yours?), your values, behaviour, interactions and self-beliefs — and what's holding you back from how you'd like to feel. You'll learn self-compassion and stop resisting or over-compensating for who you are.</p>
+      <p style="font-weight:700">{ext(TALK, 'Watch my talk on the emotions of being neurodivergent →')}</p>
+    </div>
+  </div>
+</section>
+
+{cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes. Access to Work grants can help here too.")}''')
+
+# ---------------- Workplace ----------------
+page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
+     'Neurodiversity coaching and training for employers, managers and employees, including Access to Work Workplace Strategy Coaching.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Corporate · Access to Work</p>
+      <h1>Help neurodivergent talent thrive — not quietly burn out.</h1>
+      <p class="lead">Around 1 in 5 adults is thought to be neurodivergent, so most teams include ND people — whether anyone knows it or not. The Equality Act 2010 means reasonable adjustments are a legal duty once managers are aware of ND struggles.</p>
+      <div class="btn-row"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Workplace%20coaching%20enquiry">Email Mel about your team</a>{ext(ATW, 'Check Access to Work eligibility', 'btn btn--outline')}</div>
+    </div>
+    <div class="media" style="flex:0 1 300px"><img src="images/access-to-work.jpeg" alt="Access to Work — making work possible" width="300" height="300" style="aspect-ratio:1/1;border-radius:24px"></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>Low-cost and no-cost adjustments</h2><p class="muted">Small changes that remove barriers for staff with ADHD, autism, dyslexia, dyspraxia, Tourette's and more.</p></div>
+    <div class="main grid2">
+      <div class="card card--sage"><h3>Clear shift patterns</h3><p>Shorter, regular shifts on a predictable timetable, planned in advance — with breaks taken.</p></div>
+      <div class="card card--lilac"><h3>Protected focus time</h3><p>Fewer constant distractions, built into the routine.</p></div>
+      <div class="card card--peach"><h3>Explicit communication</h3><p>Structured, written bullet points instead of vague informal chats.</p></div>
+      <div class="card card--butter"><h3>Sensory awareness</h3><p>Noise, light, smell, seating plans, heat and air-con.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid3">
+    <div class="card card--line"><p class="eyebrow">For managers &amp; teams</p><h3>Online seminar training</h3><p>How a neurodivergent brain works, and how to get the best from ND colleagues.</p></div>
+    <div class="card card--line"><p class="eyebrow">For employees</p><h3>Workplace Strategy Coaching</h3><p>One-to-one coaching, often funded through Access to Work or training budgets.</p></div>
+    <div class="card card--line"><p class="eyebrow">Together</p><h3>Co-coaching</h3><p>Sessions with the employee and their line manager, so the working situation improves for both.</p></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side"><h2>About Access to Work</h2></div>
+    <div class="main stack">
+      <p>Access to Work is a UK government programme that funds support for people with a disability or health condition to start or stay in work. A grant won't affect other benefits and doesn't need paying back. Your employer may need to pay some costs upfront and claim them back.</p>
+      <p>If you've already received Access to Work funding, <strong>I will match any quotes</strong>. I currently support staff through Access to Work in large media corporations.</p>
+      <p style="font-weight:700">{ext(ATW, 'Check eligibility on GOV.UK →')}</p>
+    </div>
+  </div>
+</section>
+
+{cta(dark=True, title='Let\'s talk about your organisation', text='I bring first-hand experience of the corporate world of London ad agencies — undiagnosed. Email me with your requirements and we can talk about how it could work.')}''')
+
+# ---------------- Couples ----------------
+page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
+     'Coaching for couples where one or both partners are neurodivergent — ADHD, autism or AuDHD. In person in Lymington or by video.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Neurodivergent couples coaching</p>
+      <h1>Understand each other's brains — and argue less about them.</h1>
+      <p class="lead">For couples where one or both of you are neurodivergent. Together we look at how ADHD, autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
+    </div>
+    <div class="media"><img src="images/hurst-lighthouse.jpg" alt="Hurst Point lighthouse near Lymington" width="500" height="210" style="aspect-ratio:4/3;border-radius:32px"></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap grid3">
+    <div class="card card--sage"><h3>Emotions first</h3><p>RSD, overwhelm and a flat social battery can look like not caring. We name what's really going on.</p></div>
+    <div class="card card--lilac"><h3>No blame</h3><p>A non-judgemental space for both of you — neurodivergent and neurotypical alike.</p></div>
+    <div class="card card--peach"><h3>Practical changes</h3><p>Agree adjustments at home that work for both brains, not just one.</p></div>
+  </div>
+</section>
+
+{cta(title='Start with a free chat', text='Tell me a little about your situation and we\'ll see whether couples coaching could help.')}''')
+
+# ---------------- Kids ----------------
+page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
+     'Gentle coaching that helps neurodivergent children understand their emotions and their brains, plus support for parents and schools.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Helping your son or daughter</p>
+      <h1>Less chaos, more confidence — for your child and for you.</h1>
+      <p class="lead">Children need to feel comfortable having emotions and learn which ones help or harm their minds. Teaching self-compassion is key to helping them feel happier about who they are.</p>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
+    </div>
+    <div class="media">
+      <figure class="quote quote--light" style="background:var(--butter)">{STARS}
+        <blockquote><p style="font-size:19px">“{GOOGLE_KIDS[0][2]}”</p></blockquote>
+        <figcaption>{GOOGLE_KIDS[0][0]} · Google review · {GOOGLE_KIDS[0][1]}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>Does this sound like your child?</h2></div>
+    <div class="main stack">
+      <ul class="ticks">
+        <li>Few friends, or overlooked when it comes to parties and social events</li>
+        <li>Can't focus at school, or often in trouble because of big emotions — without understanding what went wrong</li>
+        <li>Perfectionism, people pleasing, giving up, or struggling with criticism and fear of rejection</li>
+        <li>A daughter who seems dreamy, well behaved and bright, but can't regulate her emotions — ND girls often go under the radar</li>
+      </ul>
+      <p class="muted">I don't coach children to sit still, stop fidgeting or keep tidier rooms.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid3">
+    <div class="card card--sage"><h3>1:1 coaching</h3><p>Email me through the contact page with an overview of the situation and the outcomes you'd like.</p></div>
+    <div class="card card--lilac"><h3>For parents</h3><p>Neurodivergence is genetic. Unmask in front of them, talk about emotions and show them how to treat yourself with compassion.</p></div>
+    <div class="card card--peach"><h3>For schools</h3><p>Sessions for pupils, parents or staff on self-esteem, rejection sensitivity, imposter syndrome, perfectionism and masking.</p></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for parents.</strong> Mel's picks include Different Minds, Can't Not Won't and Could Try Harder.</span><span class="more">See the books →</span></a></div></section>
+
+<section class="section section--white">
+  <div class="wrap stack" style="gap:32px">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What parents say</h2>{RATING}</div>
+    <div class="grid2">{review_cards([GOOGLE_KIDS[1], GOOGLE[2]], light=True)}</div>
+  </div>
+</section>
+
+{cta(title='Parenting is exhausting work', text='Let 1:1 coaching make it easier for everyone. Start with a free discovery call.')}''')
+
+
+# ---------------- Menopause ----------------
+NHS_MENO = 'https://www.nhs.uk/conditions/menopause/'
+ADHD_FOUNDATION = 'https://www.adhdfoundation.org.uk/assets/resources/adhd-and-the-perimenopause.pdf'
+BPS = 'https://bps.org.uk/research-digest/autistic-people-face-additional-menopause-challenges'
+BU = 'https://bournemouth.ac.uk/news/2026-10-28/autistic-women-experience-more-severe-menopausal-symptoms-study-confirms'
+KCL = 'https://www.kcl.ac.uk/news/menopausal-difficulties-increase-in-line-with-the-severity-of-adhd-symptoms'
+NEWSON = 'https://www.drlouisenewson.co.uk/knowledge/adhd-and-hormones-in-women'
+
+page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching — Mel Sims',
+     'Coaching for neurodivergent women in perimenopause and menopause. Why ADHD and autistic traits can feel harder in midlife, and how coaching can help alongside medical care.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Perimenopause · Menopause · ADHD · Autism</p>
+      <h1>When the coping strategies that always worked suddenly stop</h1>
+      <p class="lead">Midlife is when many women discover they're neurodivergent — and when those who already know can find everything harder. Brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
+    </div>
+    <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:32px;object-position:45% 25%"></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>Why it can feel harder now</h2><p class="muted">In plain words, from current research.</p></div>
+    <div class="main stack">
+      <div class="card card--sage"><h3>Oestrogen and dopamine are linked</h3><p>Oestrogen helps the brain use dopamine, the chemical behind focus, motivation and emotional balance. During perimenopause oestrogen rises and falls unpredictably, then stays low. ADHD brains already run short on dopamine, so attention, memory and emotions can take a bigger hit.</p></div>
+      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and autism were missed in a lot of girls. Many women only recognise their neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
+      <div class="card card--peach"><h3>Autistic traits can intensify</h3><p>Autistic women describe sensory sensitivities, emotional regulation and burnout all becoming more intense during menopause, and research suggests their menopause symptoms are often more severe. Many also say they don't fit into typical menopause groups.</p></div>
+      <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where coaching helps.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>Does any of this sound familiar?</h2></div>
+    <div class="main">
+      <ul class="chips">
+        <li style="background:var(--sage)">Brain fog</li><li style="background:var(--sage)">Losing words mid-sentence</li><li style="background:var(--sage)">Forgetting everything</li><li style="background:var(--sage)">Systems that used to work have stopped</li>
+        <li style="background:var(--lilac)">Rage and irritability</li><li style="background:var(--lilac)">Feeling “not myself”</li><li style="background:var(--lilac)">Anxiety and low mood</li><li style="background:var(--lilac)">RSD feels louder</li>
+        <li style="background:var(--peach)">Noise, light and clothes are too much</li><li style="background:var(--peach)">Poor sleep</li><li style="background:var(--peach)">Burnout</li><li style="background:var(--peach)">Wondering “am I neurodivergent?”</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap stack" style="gap:40px">
+    <h2>How coaching helps</h2>
+    <div class="grid2">
+      <div class="card card--line"><h3>Make sense of what's happening</h3><p>Untangle what's ADHD, what's autism, what's hormones and what's life — so you can stop blaming yourself.</p></div>
+      <div class="card card--line"><h3>Emotions first</h3><p>Tools for overwhelm, rage, RSD and the inner critic, and permission to aim for a B minus instead of burning out.</p></div>
+      <div class="card card--line"><h3>New strategies for a changing brain</h3><p>When old routines stop working, we build new ones that fit how your brain works now — with less masking.</p></div>
+      <div class="card card--line"><h3>Get heard by your GP and employer</h3><p>Prepare for appointments by noting symptoms and questions, and explore workplace adjustments, including Access to Work.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>Coaching alongside medical care</h2></div>
+    <div class="main stack">
+      <p>I'm a coach, not a doctor. Treatments such as HRT and ADHD medication are for your GP or a menopause specialist to discuss with you, and many women find the two work best together with practical and emotional support.</p>
+      <ul class="ticks">
+        <li>{ext(NHS_MENO, 'NHS: menopause')}</li>
+        <li>{ext(ADHD_FOUNDATION, 'ADHD Foundation: ADHD and the perimenopause (guide)')}</li>
+      </ul>
+      <div class="card card--butter"><p><strong>If you're struggling to cope or to keep yourself safe,</strong> please speak to your GP, call NHS 111, or call Samaritans free on 116 123, any time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap stack-sm">
+    <h2 style="font-size:24px">Research on this page</h2>
+    <ul class="ticks" style="font-size:16px">
+      <li>{ext(NEWSON, 'Dr Louise Newson: ADHD and hormones in women')}</li>
+      <li>{ext(BPS, 'British Psychological Society: autistic people face additional menopause challenges')}</li>
+      <li>{ext(BU, 'Bournemouth University: autistic women experience more severe menopausal symptoms (2026)')}</li>
+      <li>{ext(KCL, "King's College London: menopause and ADHD symptoms")}</li>
+    </ul>
+  </div>
+</section>
+
+{cta(dark=True, title='You don\'t have to work this out alone', text='Six sessions, in Lymington or on video, with a coach who was diagnosed with ADHD at 48. Start with a free 20-minute call.')}''')
+
+
+# ---------------- Books ----------------
+page('books.html', 'Recommended Books on ADHD, Autism, RSD &amp; PDA — Mel Sims',
+     'Books Mel Sims recommends on ADHD, autism, AuDHD, rejection sensitivity (RSD), PDA and supporting neurodivergent children.',
+     f"""<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Mel’s recommended reading</p>
+      <h1>Books that help neurodivergent brains make sense</h1>
+      <p class="lead">The books Mel recommends to clients, parents and anyone wondering “is this me?” — on ADHD, autism, rejection sensitivity and PDA. Not sure where to start? Ask Mel on your free call.</p>
+    </div>
+  </div>
+</section>
+{books_section(heading=False)}
+{cta(title='Want to talk it through?', text='Books are a great start. Coaching helps you put it into practice. Book a free 20-minute call.')}""")
+
+# ---------------- Events ----------------
+page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp; Sway',
+     'Monthly neurodivergent Q&amp;A support group in Lymington, the Different Minds art group in Sway and paddleboarding socials. All ages, diagnosed or not.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Events &amp; community</p>
+      <h1>Non-judgemental spaces for all ages.</h1>
+      <p class="lead">Curious about neurodiversity — for yourself, your child, your partner, your students or your staff? Come along. Diagnosed or undiagnosed, we share information and grow together.</p>
+      <p class="muted">Follow {ext(INSTAGRAM, '@theadhdhummingbirdcoach')} on Instagram for the next dates.</p>
+    </div>
+    <div class="media" style="flex:0 1 340px"><img src="images/bbc-solent-nominated.jpg" alt="Nominated — BBC Radio Solent Make a Difference Awards" width="1024" height="1024" style="aspect-ratio:1/1;border-radius:24px"></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap grid3">
+    <div class="card card--sage"><p class="eyebrow">Monthly · Lymington</p><h3>Q&amp;A support group</h3><p>At Lymington Community Centre. £5 at reception on the day, tea and coffee included. It doesn't matter if you can't stay for the whole session. All proceeds go to the Community Centre charity.</p></div>
+    <div class="card card--lilac"><p class="eyebrow">Sway</p><h3>Different Minds art group</h3><p>A neurodivergent art group at Spud Art, Sway.</p></div>
+    <div class="card card--peach"><p class="eyebrow">Random local dates</p><h3>Paddleboarding social</h3><p>{ext(INSTAGRAM, 'Message me on Instagram')} to be added to the list.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="side"><h2>Talks for your organisation</h2></div>
+    <div class="main stack">
+      <p>I talk openly about life with ADHD and other ND traits, how we find it harder to regulate emotions, attention and time — and how we can learn strategies and accept ourselves.</p>
+      <p>Tie a talk in with Neurodiversity Celebration Week and Autism Acceptance Month (both in spring) or ADHD Awareness Month in October.</p>
+      <div class="btn-row"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Talk%20enquiry">Email Mel about a talk</a>{ext(TALK, 'Watch a previous talk', 'btn btn--outline')}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side stack-sm"><h2>From the groups</h2>{RATING}</div>
+    <div class="main">{review_cards(GOOGLE_EVENTS, light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--sage)"')}</div>
+  </div>
+</section>''')
+
+# ---------------- Pricing ----------------
+page('pricing.html', 'Pricing — Mel Sims Life Coach',
+     'ADHD, autism and AuDHD coaching in blocks of 6 sessions: £540 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
+     f'''<section class="page-hero">
+  <div class="wrap centered stack">
+    <h1>Simple, upfront pricing</h1>
+    <p class="lead">Want to live a more authentic life and feel more in control of your feelings? Coaching comes as a block of 6 sessions — enough time to make real change. Everyone starts with a free 20-minute call.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap grid3" style="align-items:stretch">
+    <div class="card card--line">
+      <h2 style="font-size:24px">Daytime · 75 min</h2>
+      <p class="price"><strong>£540</strong><span class="muted">for 6 sessions</span></p>
+      <p class="muted">£90 a session</p>
+      <ul class="ticks"><li>6 × 75-minute sessions</li><li>In person in Lymington or by video</li><li>A good place to start</li></ul>
+      <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Book a free call first</a>
+    </div>
+    <div class="card card--feature">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><h2 style="font-size:24px">Daytime · 120 min</h2><span class="tag">Deeper work</span></div>
+      <p class="price"><strong>£870</strong><span class="muted">for 6 sessions</span></p>
+      <p class="muted">£145 a session</p>
+      <ul class="ticks"><li>6 × 2-hour sessions</li><li>Time to go deep without rushing</li><li>In person or by video</li></ul>
+      <a class="btn btn--coral" href="contact.html" style="margin-top:auto">Book a free call first</a>
+    </div>
+    <div class="card card--line">
+      <h2 style="font-size:24px">Evening · 75 min</h2>
+      <p class="price"><strong>£810</strong><span class="muted">for 6 sessions</span></p>
+      <p class="muted">£135 a session</p>
+      <ul class="ticks"><li>6 × 75-minute sessions after 5pm</li><li>Only 2 evenings a week</li><li>Waiting list — ask about availability</li></ul>
+      <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Join the waiting list</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side card card--lilac">
+      <p class="eyebrow">Funded coaching</p>
+      <h2 style="font-size:30px">Access to Work</h2>
+      <p>Awarded Workplace Strategy funding? I'm a supplier and will match any quotes.</p>
+      <p style="font-weight:700"><a href="workplace.html">About workplace coaching →</a></p>
+    </div>
+    <div class="main stack">
+      <h2 style="font-size:36px">Good to know</h2>
+      <div class="faq stack-sm"><h3 style="font-size:19px">How do I pay?</h3><p class="muted">All 6 sessions are paid for in advance.</p></div>
+      <div class="faq stack-sm"><h3 style="font-size:19px">In person or video?</h3><p class="muted">Both are available. When you get in touch, let me know which you'd prefer and whether daytime or evening suits you — prices differ slightly.</p></div>
+      <div class="faq stack-sm"><h3 style="font-size:19px">Couples, children, schools or companies?</h3><p class="muted"><a href="contact.html">Get in touch</a> with an overview and I'll put together a quote.</p></div>
+    </div>
+  </div>
+</section>''')
+
+# ---------------- Contact ----------------
+page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
+     'Book a free 20-minute discovery call with Mel Sims, ADHD and autism coach in Lymington and online.',
+     f'''<section class="page-hero">
+  <div class="wrap" style="align-items:flex-start">
+    <div class="text stack" style="flex:1 1 400px">
+      <h1>I would love to hear from you</h1>
+      <p class="lead">Fill in the form or email me to book your free 20-minute discovery call. The form takes about a minute, and only your name and email are needed.</p>
+      <div class="card card--sage">
+        <h2 style="font-size:20px">What happens next</h2>
+        <ol style="margin:0;padding-left:22px"><li>I'll get in touch the way you prefer to arrange a time.</li><li>We chat for 20 minutes.</li><li>You decide — no pressure at all.</li></ol>
+      </div>
+      <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
+      <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. Choose email or text in the form, and the call itself can be on video with your camera off if you prefer.</p></details>
+      <div class="stack-sm">
+        <p><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+        <p><strong>Where:</strong> Lymington, Hampshire · video UK &amp; worldwide</p>
+        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(PODCAST, 'Spotify')}</p>
+      </div>
+      <img class="wide-img" src="images/hurst-lighthouse.jpg" alt="Hurst Point lighthouse near Lymington" width="500" height="210" loading="lazy">
+    </div>
+
+    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formspree.io/f/YOUR-FORM-ID" method="POST" data-email="{EMAIL}">
+      <div class="row">
+        <label class="field">Your name<input type="text" name="name" autocomplete="name" required></label>
+        <label class="field">Your email<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <fieldset>
+        <legend>What would you like help with? <span style="font-weight:400;color:var(--muted)">(tick any)</span></legend>
+        <div class="check-chips">
+          <label><input type="checkbox" name="help" value="ADHD / Autism / AuDHD">ADHD / Autism / AuDHD</label>
+          <label><input type="checkbox" name="help" value="Access to Work">Access to Work</label>
+          <label><input type="checkbox" name="help" value="Couples">Couples</label>
+          <label><input type="checkbox" name="help" value="My child">My child</label>
+          <label><input type="checkbox" name="help" value="My organisation">My organisation</label>
+          <label><input type="checkbox" name="help" value="Not sure yet">Not sure yet</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Best way to get back to you <span style="font-weight:400;color:var(--muted)">(optional)</span></legend>
+        <div class="check-chips">
+          <label><input type="radio" name="contact_by" value="Email" checked>Email</label>
+          <label><input type="radio" name="contact_by" value="Text message">Text message</label>
+          <label><input type="radio" name="contact_by" value="Phone call">Phone call</label>
+        </div>
+        <label class="field" style="margin-top:14px">Phone number <span class="hint">Only if you'd like a text or call</span><input type="tel" name="phone" autocomplete="tel"></label>
+      </fieldset>
+      <fieldset>
+        <legend>Session preferences <span style="font-weight:400;color:var(--muted)">(optional)</span></legend>
+        <div class="check-chips">
+          <label><input type="checkbox" name="prefer" value="In person">In person</label>
+          <label><input type="checkbox" name="prefer" value="Video">Video</label>
+          <label><input type="checkbox" name="prefer" value="Daytime">Daytime</label>
+          <label><input type="checkbox" name="prefer" value="Evening">Evening</label>
+        </div>
+      </fieldset>
+      <label class="field">Anything you'd like me to know? <span class="hint">Optional — a sentence is plenty.</span><textarea name="message" rows="4"></textarea></label>
+      <button class="btn btn--dark" type="submit" style="align-self:flex-start">Request my free call</button>
+      <p class="form-note">If you get distracted, don't worry — what you've typed is saved on this device until you send it.</p>
+      <p class="form-note" id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>''')
+
+print('built', sorted(f for f in os.listdir(OUT) if f.endswith('.html')))
