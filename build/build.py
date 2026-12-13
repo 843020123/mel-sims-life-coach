@@ -26,6 +26,9 @@ SERVICES = [
 ]
 
 
+MAIL_ICON = '<svg class="mail-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>'
+
+
 def ext(href, text, cls=''):
     c = f' class="{cls}"' if cls else ''
     return f'<a href="{href}"{c} target="_blank" rel="noopener">{text}<span class="visually-hidden"> (opens in a new tab)</span></a>'
@@ -71,7 +74,8 @@ FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
     <div class="stack-sm">
       <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
-      <p>ICF Associate Certified Coach · Lymington, Hampshire · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+      <p>ICF Associate Certified Coach · Lymington, Hampshire</p>
+      <p><a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
       <p>© 2026 Mel Sims Life Coach. All rights reserved.</p>
       <p><a href="#main">Back to top ↑</a></p>
     </div>
@@ -165,7 +169,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=18">
+<link rel="stylesheet" href="css/style.css?v=19">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=10" defer></script>
 </head>
@@ -914,7 +918,7 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
       <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
       <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. Choose email or text in the form, and the call itself can be on video with your camera off if you prefer.</p></details>
       <div class="stack-sm">
-        <p><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+        <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
         <p><strong>Where:</strong> Lymington, Hampshire · video UK &amp; worldwide</p>
         <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(PODCAST, 'Spotify')}</p>
       </div>
