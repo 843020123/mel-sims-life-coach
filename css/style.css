@@ -454,3 +454,5 @@ html.calm .card--rose { background: var(--white) !important; }
   .grid5 { grid-template-columns: minmax(0, 1fr); }
   .grid5 > :nth-child(5) { grid-column: span 1; }
 }
+.contact-img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 55%; border-radius: 24px; }
+html.calm .contact-img { display: none; }
