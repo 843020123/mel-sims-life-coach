@@ -165,7 +165,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=5" defer></script>
 </head>
@@ -388,7 +388,7 @@ page('index.html',
     </div>
     <div class="hero-media">
       <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
-      <div class="float-card"><strong>In person or video</strong>Lymington, Hampshire — and anywhere in the UK or abroad</div>
+      <div class="float-card"><strong class="hi">Hi, I’m Mel</strong>ADHD &amp; autism coach · in person in Lymington, or by video anywhere</div>
     </div>
   </div>
 </section>
