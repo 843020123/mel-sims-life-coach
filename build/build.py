@@ -165,7 +165,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/style.css?v=11">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=5" defer></script>
 </head>
@@ -187,6 +187,7 @@ ICON = {
     'case': '<rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>',
     'two': '<circle cx="8" cy="9" r="3"></circle><circle cx="16" cy="9" r="3"></circle><path d="M2 20c0-3 3-5 6-5s6 2 6 5M10 20c0-3 3-5 6-5s6 2 6 5"></path>',
     'star': '<path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"></path>',
+    'moon': '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path>',
 }
 
 
@@ -195,11 +196,12 @@ def icon(name):
             f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON[name]}</svg>')
 
 
-SERVICE_CARDS = f'''<div class="grid4">
+SERVICE_CARDS = f'''<div class="grid5">
   <a class="card card--sage" href="adhd-autism-audhd.html">{icon('person')}<h3>ADHD, Autism &amp; AuDHD</h3><p>One-to-one coaching for adults and teens — overwhelm, masking, RSD, burnout and self-trust.</p><span class="more">Learn more →</span></a>
   <a class="card card--lilac" href="workplace.html">{icon('case')}<h3>Workplace &amp; Access to Work</h3><p>Workplace Strategy Coaching for employees, managers and organisations. Access to Work supplier.</p><span class="more">Learn more →</span></a>
   <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent couples</h3><p>When one or both of you are neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
   <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD coaching for kids</h3><p>Gentle coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
+  <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND brain</h3><p>When perimenopause makes ADHD and autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
 </div>'''
 
 GOOGLE = [
@@ -400,7 +402,6 @@ page('index.html',
       <p class="lead">Clients from age 9 to their 70s, diagnosed or not. Pick the one that sounds like you.</p>
     </div>
     {SERVICE_CARDS}
-    <a class="strip" href="menopause.html"><span class="strip-tag">New</span><span><strong>Perimenopause, menopause and your neurodivergent brain.</strong> Why everything can suddenly feel harder in midlife — and how coaching helps.</span><span class="more">Read more →</span></a>
   </div>
 </section>
 
