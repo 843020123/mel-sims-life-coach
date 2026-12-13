@@ -30,8 +30,8 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  // Contact form: sends via Formspree once a form ID is set in contact.html;
-  // until then it opens the visitor's email app with the message filled in.
+  // Contact form: sends to Mel's inbox through FormSubmit (formsubmit.co).
+  // The first message triggers a one-off activation email that Mel must confirm.
   var form = document.getElementById('contact-form');
   if (!form) return;
   var status = document.getElementById('form-status');
@@ -58,32 +58,38 @@ document.addEventListener('DOMContentLoaded', function () {
   function clearDraft() { try { localStorage.removeItem(DRAFT); } catch (e) {} }
 
   form.addEventListener('submit', function (e) {
-    var data = new FormData(form);
-    var help = data.getAll('help').join(', ') || 'Not given';
-    var prefer = data.getAll('prefer').join(', ') || 'Not given';
-
-    if (form.action.indexOf('YOUR-FORM-ID') !== -1) {
-      e.preventDefault();
-      var body = 'Name: ' + data.get('name') + '\nEmail: ' + data.get('email') +
-        '\nPhone: ' + (data.get('phone') || 'Not given') + '\nBest way to reply: ' + (data.get('contact_by') || 'Email') + '\nHelp with: ' + help + '\nPreferences: ' + prefer + '\n\n' + (data.get('message') || '');
-      window.location.href = 'mailto:' + form.dataset.email +
-        '?subject=' + encodeURIComponent('Free discovery call request') +
-        '&body=' + encodeURIComponent(body);
-      status.textContent = 'Your email app should open with your message ready to send. If it doesn\u2019t, email ' + form.dataset.email;
-      return;
-    }
-
     e.preventDefault();
+    var data = new FormData(form);
+    if (data.get('_honey')) return; // spam bot
+    var payload = {
+      name: data.get('name'),
+      email: data.get('email'),
+      phone: data.get('phone') || 'Not given',
+      best_way_to_reply: data.get('contact_by') || 'Email',
+      help_with: data.getAll('help').join(', ') || 'Not given',
+      session_preferences: data.getAll('prefer').join(', ') || 'Not given',
+      message: data.get('message') || '',
+      _subject: data.get('_subject'),
+      _template: 'table',
+      _replyto: data.get('email')
+    };
+    var btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
     status.textContent = 'Sending…';
-    fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
-      .then(function (r) {
-        if (!r.ok) throw new Error();
+    fetch(form.dataset.endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(); }); })
+      .then(function () {
         form.reset();
         clearDraft();
-        status.textContent = 'Thank you — Mel will be in touch soon.';
+        status.textContent = 'Thank you — your message has been sent. Mel will be in touch soon.';
       })
       .catch(function () {
-        status.textContent = 'Sorry, that didn’t send. Please email ' + form.dataset.email;
-      });
+        status.textContent = 'Sorry, that didn\u2019t send. Please email ' + form.dataset.email + ' instead.';
+      })
+      .then(function () { btn.disabled = false; });
   });
 });

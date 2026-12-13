@@ -24,7 +24,7 @@ Styles are in `css/style.css`; the menu, reading settings and contact form scrip
 Accessibility extras for ADHD and autistic visitors: "In short" summaries, breadcrumbs, a Reading settings menu (larger text, more spacing, calm colours), and a contact form that saves drafts.
 
 ## Still to do
-- **Contact form:** until a form service is connected, the form opens the visitor's email app with their message filled in, addressed to mel@melsimslifecoach.co.uk. To have it send straight to Mel's inbox, make a free form at [formspree.io](https://formspree.io) and replace `YOUR-FORM-ID` in `contact.html` with its ID.
+- **Contact form:** sends to mel@melsimslifecoach.co.uk through FormSubmit (formsubmit.co, free, no account). The **first** time the form is used, FormSubmit emails Mel an activation link — she must click it once. After activating, FormSubmit offers a random alias; swapping it in for the email address in `build/build.py` hides her address from spam bots.
 - **Couples page:** written from a short summary, as the current page couldn't be read automatically. Worth checking with Mel.
 - **Photos:** `images/mel-smiling.jpg` is small (372 × 248). A larger copy would look sharper.
 - **Menopause page:** check Mel is happy to offer this and that the wording sounds like her.

@@ -897,7 +897,11 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
       <img class="wide-img" src="images/hurst-lighthouse.jpg" alt="Hurst Point lighthouse near Lymington" width="500" height="210" loading="lazy">
     </div>
 
-    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formspree.io/f/YOUR-FORM-ID" method="POST" data-email="{EMAIL}">
+    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formsubmit.co/{EMAIL}" method="POST" data-email="{EMAIL}" data-endpoint="https://formsubmit.co/ajax/{EMAIL}">
+      <input type="hidden" name="_subject" value="New discovery call request from the website">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <p class="visually-hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <div class="row">
         <label class="field">Your name<input type="text" name="name" autocomplete="name" required></label>
         <label class="field">Your email<input type="email" name="email" autocomplete="email" required></label>
