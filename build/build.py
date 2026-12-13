@@ -897,7 +897,6 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
         <p><strong>Where:</strong> Lymington, Hampshire · video UK &amp; worldwide</p>
         <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(PODCAST, 'Spotify')}</p>
       </div>
-      <img class="wide-img" src="images/hurst-lighthouse.jpg" alt="Hurst Point lighthouse near Lymington" width="500" height="210" loading="lazy">
     </div>
 
     <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formsubmit.co/{FORM_ID}" method="POST" data-email="{EMAIL}" data-endpoint="https://formsubmit.co/ajax/{FORM_ID}">
