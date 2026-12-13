@@ -386,3 +386,20 @@ html.calm .story { background: var(--white); border: 2px solid var(--ink); box-s
   .hero-text .story { order: 4; padding: 18px 20px; font-size: 17px; box-shadow: none; }
   .hero-text .lead { order: 5; font-size: 17px; }
 }
+
+/* Tighter vertical spacing on smaller screens */
+@media (max-width: 1100px) {
+  .section { padding: 64px 0; }
+  .hero { padding-bottom: 56px; }
+}
+@media (max-width: 760px) {
+  .section { padding: 40px 0; }
+  .hero { padding-bottom: 32px; }
+  .page-hero { padding: 24px 0 32px; }
+  .in-short-wrap { padding-bottom: 32px; }
+  .section .wrap.stack[style*="gap:40px"], .section .wrap.stack[style*="gap:32px"] { gap: 24px !important; }
+  .stack { gap: 18px; }
+  .card { padding: 24px; }
+  .cta-band { padding: 32px 22px; }
+  .wrap { padding: 0 20px; }
+}
