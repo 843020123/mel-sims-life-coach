@@ -70,7 +70,7 @@ def header(current):
 FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
     <div class="stack-sm">
-      <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · The ADHD Hummingbird</p>
+      <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
       <p>ICF Associate Certified Coach · Lymington, Hampshire · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
       <p>© 2026 Mel Sims Life Coach. All rights reserved.</p>
       <p><a href="#main">Back to top ↑</a></p>
@@ -436,7 +436,7 @@ page('index.html',
     </div>
     <div class="card card--lilac">
       <p class="eyebrow">Listen &amp; watch</p>
-      <h3 style="font-size:28px">The ADHD Hummingbird podcast</h3>
+      <h3 style="font-size:28px">#theadhdhummingbirdcoach podcast</h3>
       <p>Three-minute episodes on my own diagnosis: unmasking, boundaries, taming my inner critic and how I got happy.</p>
       <div class="btn-row" style="gap:20px;margin-top:8px;font-weight:700"><p>{ext(PODCAST, 'Listen on Spotify →')}</p><p>{ext(TALK, 'Watch my talk →')}</p></div>
     </div>
