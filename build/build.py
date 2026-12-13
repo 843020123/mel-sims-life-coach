@@ -4,6 +4,7 @@ import os
 OUT = os.path.join(os.path.dirname(__file__), '..', 'site')
 
 EMAIL = 'mel@melsimslifecoach.co.uk'
+FORM_ID = '38f416257928054b843934af3765f263'  # FormSubmit alias for Mel's inbox (keeps the address out of the form code)
 REVIEWS = ('https://www.google.com/maps/place/Mel+Sims+Life+Coach+%26+ADHD+Coach/@50.8220084,-1.8673177,10z/'
            'data=!4m8!3m7!1s0x89f2b3215b73422b:0xf67d1b613f957b04!8m2!3d50.8224728!4d-1.537684!9m1!1b1!16s%2Fg%2F11vrjhv3qj')
 PODCAST = 'https://open.spotify.com/show/1KhheDNnUOJkAAX6519iMJ'
@@ -164,9 +165,9 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=4">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
-<script src="js/site.js?v=3" defer></script>
+<script src="js/site.js?v=4" defer></script>
 </head>
 <body>
 {header(filename)}
@@ -897,7 +898,7 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
       <img class="wide-img" src="images/hurst-lighthouse.jpg" alt="Hurst Point lighthouse near Lymington" width="500" height="210" loading="lazy">
     </div>
 
-    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formsubmit.co/{EMAIL}" method="POST" data-email="{EMAIL}" data-endpoint="https://formsubmit.co/ajax/{EMAIL}">
+    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formsubmit.co/{FORM_ID}" method="POST" data-email="{EMAIL}" data-endpoint="https://formsubmit.co/ajax/{FORM_ID}">
       <input type="hidden" name="_subject" value="New discovery call request from the website">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
