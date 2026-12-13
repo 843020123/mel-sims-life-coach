@@ -81,14 +81,25 @@ document.addEventListener('DOMContentLoaded', function () {
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(payload)
     })
-      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(); }); })
-      .then(function () {
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        var msg = String((res.j && res.j.message) || '');
+        if (/activat/i.test(msg)) {
+          status.textContent = 'Almost there: this form needs a one-off activation. An email has been sent to ' + form.dataset.email + ' from FormSubmit — click the link in it, then send again.';
+          return;
+        }
+        if (!res.ok || String(res.j.success) === 'false') throw new Error(msg);
         form.reset();
         clearDraft();
         status.textContent = 'Thank you — your message has been sent. Mel will be in touch soon.';
       })
       .catch(function () {
-        status.textContent = 'Sorry, that didn\u2019t send. Please email ' + form.dataset.email + ' instead.';
+        status.innerHTML = '';
+        status.append('Sorry, that didn\u2019t send. Please email ');
+        var a = document.createElement('a');
+        a.href = 'mailto:' + form.dataset.email;
+        a.textContent = form.dataset.email;
+        status.append(a, ' instead — your message is still saved here so you can copy it.');
       })
       .then(function () { btn.disabled = false; });
   });
