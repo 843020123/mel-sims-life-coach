@@ -415,3 +415,16 @@ html.calm .story { background: var(--white); border: 2px solid var(--ink); box-s
   .reviews .quote { margin-left: -16px !important; margin-right: -16px !important; }
   .split > .side.card { margin-left: -16px; }
 }
+
+/* Phones: wider margin around the boxes (20px from the screen edge), text still lined up at 40px */
+@media (max-width: 760px) {
+  .wrap { padding: 0 40px; }
+  .story, .card, .quote, .in-short, .book, .read, .cta-band, .hero-media, .strip, .faq-d, .form, .ig-card, .mel-says {
+    margin-left: -20px !important; margin-right: -20px !important;
+    padding-left: 20px !important; padding-right: 20px !important;
+  }
+  .book .mel-says, .card .mel-says { margin-left: 0 !important; margin-right: 0 !important; }
+  .reviews .quote { margin-left: -20px !important; margin-right: -20px !important; }
+  .site-header .wrap { padding: 16px 40px; }
+  .crumbs.wrap { padding: 4px 40px; }
+}
