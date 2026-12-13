@@ -165,7 +165,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=14">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=5" defer></script>
 </head>
@@ -533,6 +533,35 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
     <div class="card card--sage"><h3>Emotions first</h3><p>I'm not going to tell you to buy a new diary. We focus on how you feel, so you can thrive — the executive-function stuff gets easier from there.</p></div>
     <div class="card card--lilac"><h3>Aim for a B minus</h3><p>“I can do this — but at what cost?” Stop aiming for an A grade if it causes burnout, overwhelm and meltdowns.</p></div>
     <div class="card card--peach"><h3>Diagnosis optional</h3><p>Diagnosed, waiting, or deciding not to — it doesn't matter to me. I'm focused on helping you feel better and happier.</p></div>
+  </div>
+</section>
+
+<section class="section" id="feelings-wheel">
+  <div class="wrap split" style="align-items:center">
+    <div class="side stack">
+      <h2>Naming what you feel</h2>
+      <p>Many ADHD and autistic people find it hard to put a name to a feeling. It just shows up as “bad”, “overwhelmed” or a meltdown. Being able to name it is the first step to managing it.</p>
+      <p>The Feelings Wheel is a simple tool for this. Start in the middle with a core feeling, then work outwards to find a word that fits more exactly.</p>
+      <ul class="ticks">
+        <li>Notice a feeling, even a vague one</li>
+        <li>Find its core feeling in the centre</li>
+        <li>Move outwards until a word feels right</li>
+      </ul>
+      <details class="faq-d"><summary>Read the wheel as a list</summary>
+        <div class="stack-sm" style="padding-bottom:16px;font-size:16px">
+          <p><strong>Angry:</strong> hostile, hurt, rage, stressed, critical, annoyed — selfish, jealous, furious, irritated, sceptical, frustrated</p>
+          <p><strong>Scared:</strong> weak, insecure, confused, threatened, anxious, rejected — worthless, inferior, perplexed, nervous, worried, excluded</p>
+          <p><strong>Happy:</strong> optimistic, excited, playful, content, accepted, interested — hopeful, energetic, aroused, joyful, valued, curious</p>
+          <p><strong>Powerful:</strong> empowered, faithful, appreciated, courageous, strong, proud — focused, loyal, respected, creative, successful, confident</p>
+          <p><strong>Peaceful:</strong> connected, trusting, thankful, secure, thoughtful, intimate — belonging, sensitive, loving, serene, relaxed, safe</p>
+          <p><strong>Sad:</strong> remorseful, vulnerable, lonely, depressed, indifferent, embarrassed — guilty, fragile, isolated, miserable, bored, ashamed</p>
+        </div>
+      </details>
+    </div>
+    <figure class="main" style="margin:0;flex:1 1 420px;max-width:560px">
+      <a href="images/feelings-wheel.jpg" target="_blank" rel="noopener"><img class="wheel-img" src="images/feelings-wheel.jpg" alt="The Feelings Wheel: six core feelings in the centre — angry, scared, happy, powerful, peaceful and sad — each opening out into more specific feeling words" width="1000" height="1430" loading="lazy"></a>
+      <figcaption class="muted" style="font-size:15px;margin-top:10px">The Feelings Wheel, based on the work of Gloria Willcox (1982). Tap to open it full size.</figcaption>
+    </figure>
   </div>
 </section>
 

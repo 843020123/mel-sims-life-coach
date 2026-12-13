@@ -465,3 +465,5 @@ html.calm .contact-img { display: none; }
 @media (max-width: 760px) { .site-footer { padding: 40px 0; } .site-footer .wrap { padding: 0 40px; } }
 html.calm .site-footer { background: var(--white); color: var(--muted); border-top: 2px solid var(--sage); }
 html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !important; }
+.wheel-img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 10px 30px rgba(23,50,45,0.12); }
+#feelings-wheel .side { flex: 1 1 340px; }
