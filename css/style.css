@@ -428,3 +428,12 @@ html.calm .story { background: var(--white); border: 2px solid var(--ink); box-s
   .site-header .wrap { padding: 16px 40px; }
   .crumbs.wrap { padding: 4px 40px; }
 }
+
+/* Phones and small tablets: one column so the wider boxes never touch; compact Instagram tiles */
+@media (max-width: 760px) {
+  .grid4, .grid3, .grid2, .books, .reads { grid-template-columns: minmax(0, 1fr) !important; }
+  .reviews { columns: 1; }
+  .ig-card { aspect-ratio: auto !important; min-height: 0; gap: 8px; padding-top: 20px; padding-bottom: 20px; }
+  .ig-card .more { margin-top: 6px; }
+  .grid4 > .ig-card:nth-child(n+5) { display: none; }
+}
