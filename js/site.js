@@ -104,3 +104,131 @@ document.addEventListener('DOMContentLoaded', function () {
       .then(function () { btn.disabled = false; });
   });
 });
+
+// ---------- Interactive feelings wheel (original design for this site) ----------
+(function () {
+  var host = document.getElementById('wheel');
+  if (!host) return;
+
+  var DATA = [
+    { name: 'Happy', colour: '#F2C14E', help: 'Notice what helped you feel this way, so you can come back to it.',
+      kids: [['Joyful', ['Excited', 'Delighted']], ['Content', ['Satisfied', 'Comfortable']], ['Proud', ['Confident', 'Accomplished']], ['Hopeful', ['Optimistic', 'Inspired']]] },
+    { name: 'Calm', colour: '#6DBE9C', help: 'Notice how your body feels right now, so you can find your way back here.',
+      kids: [['Safe', ['Secure', 'Protected']], ['Relaxed', ['Peaceful', 'Settled']], ['Connected', ['Accepted', 'Understood']], ['Focused', ['Engaged', 'Absorbed']]] },
+    { name: 'Sad', colour: '#7FA7DD', help: 'Be gentle with yourself. Rest, or reach out to someone who feels safe.',
+      kids: [['Lonely', ['Isolated', 'Left out']], ['Disappointed', ['Let down', 'Discouraged']], ['Hurt', ['Rejected', 'Unwanted']], ['Low', ['Drained', 'Empty']]] },
+    { name: 'Scared', colour: '#B096D8', help: 'Slow your breathing down. Longer out-breaths tell your body it is safe.',
+      kids: [['Anxious', ['Worried', 'On edge']], ['Insecure', ['Not good enough', 'Unsure']], ['Embarrassed', ['Ashamed', 'Exposed']], ['Panicked', ['Frantic', 'Trapped']]] },
+    { name: 'Angry', colour: '#EE8A6A', help: 'Move it out of your body first: walk, stamp, squeeze a cushion. Then name what feels unfair.',
+      kids: [['Frustrated', ['Stuck', 'Irritated']], ['Resentful', ['Bitter', 'Treated unfairly']], ['Annoyed', ['Impatient', 'Wound up']], ['Furious', ['Enraged', 'Explosive']]] },
+    { name: 'Overwhelmed', colour: '#E99AB8', help: 'Reduce the input: somewhere quieter, fewer demands, one small thing at a time.',
+      kids: [['Overloaded', ['Too much', 'Scattered']], ['Shut down', ['Numb', 'Frozen']], ['Exhausted', ['Burnt out', 'Depleted']], ['Overstimulated', ['Noisy inside', 'Prickly']]] }
+  ];
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var R0 = 92, R1 = 190, R2 = 296;
+  function el(tag, attrs) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function pt(r, deg) { var a = (deg - 90) * Math.PI / 180; return [r * Math.cos(a), r * Math.sin(a)]; }
+  function arc(r1, r2, a1, a2) {
+    var p1 = pt(r2, a1), p2 = pt(r2, a2), p3 = pt(r1, a2), p4 = pt(r1, a1), big = a2 - a1 > 180 ? 1 : 0;
+    if (r1 === 0) return 'M0,0 L' + p1 + ' A' + r2 + ',' + r2 + ' 0 ' + big + ' 1 ' + p2 + ' Z';
+    return 'M' + p1 + ' A' + r2 + ',' + r2 + ' 0 ' + big + ' 1 ' + p2 + ' L' + p3 + ' A' + r1 + ',' + r1 + ' 0 ' + big + ' 0 ' + p4 + ' Z';
+  }
+  function tint(hex, amt) {
+    var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+    r = Math.round(r + (255 - r) * amt); g = Math.round(g + (255 - g) * amt); b = Math.round(b + (255 - b) * amt);
+    return 'rgb(' + r + ',' + g + ',' + b + ')';
+  }
+  function label(text, r, mid, size, weight) {
+    var t = el('text', { 'font-size': size, 'font-weight': weight || 700, fill: '#17322D', 'text-anchor': 'middle', 'dominant-baseline': 'central', 'pointer-events': 'none' });
+    if (r < R0) { var p = pt(r, mid); t.setAttribute('x', p[0]); t.setAttribute('y', p[1]); }
+    else {
+      var rot = mid - 90, flip = mid > 180 ? 180 : 0;
+      t.setAttribute('transform', 'rotate(' + (rot + flip) + ') translate(' + (flip ? -r : r) + ',0)');
+    }
+    t.textContent = text;
+    return t;
+  }
+
+  var svg = el('svg', { viewBox: '-300 -300 600 600', role: 'group', 'aria-label': 'Feelings wheel. Choose a feeling to narrow it down.', class: 'wheel-svg' });
+  var segs = [];
+  var step = 360 / DATA.length;
+
+  DATA.forEach(function (core, ci) {
+    var a1 = ci * step, a2 = a1 + step;
+    addSeg(arc(0, R0, a1, a2), core.colour, [ci], core.name, R0 * 0.62, (a1 + a2) / 2, core.name.length > 8 ? 10 : 13);
+    var ms = step / core.kids.length;
+    core.kids.forEach(function (kid, ki) {
+      var b1 = a1 + ki * ms, b2 = b1 + ms;
+      addSeg(arc(R0, R1, b1, b2), tint(core.colour, 0.35), [ci, ki], kid[0], (R0 + R1) / 2, (b1 + b2) / 2, kid[0].length > 11 ? 10 : 11.5);
+      var os = ms / kid[1].length;
+      kid[1].forEach(function (w, wi) {
+        var c1 = b1 + wi * os, c2 = c1 + os;
+        addSeg(arc(R1, R2, c1, c2), tint(core.colour, 0.62), [ci, ki, wi], w, (R1 + R2) / 2, (c1 + c2) / 2, w.length > 12 ? 9.5 : 11, 600);
+      });
+    });
+  });
+
+  function addSeg(d, fill, path, text, r, mid, size, weight) {
+    var g = el('g', { class: 'wheel-seg', tabindex: '0', role: 'button', 'aria-label': text });
+    g.appendChild(el('path', { d: d, fill: fill, stroke: '#fff', 'stroke-width': 2 }));
+    g.appendChild(label(text, r, mid, size, weight));
+    g.addEventListener('click', function () { choose(path); });
+    g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(path); } });
+    g._path = path;
+    segs.push(g);
+    svg.appendChild(g);
+  }
+  host.appendChild(svg);
+
+  var panel = document.getElementById('wheel-panel');
+
+  function names(path) {
+    var c = DATA[path[0]], out = [c.name];
+    if (path.length > 1) out.push(c.kids[path[1]][0]);
+    if (path.length > 2) out.push(c.kids[path[1]][1][path[2]]);
+    return out;
+  }
+
+  function choose(path) {
+    segs.forEach(function (g) {
+      var p = g._path, on = p[0] === path[0] && (p.length < 2 || path.length < 2 || p[1] === path[1] || (p.length === 2 && path.length === 1));
+      if (path.length === 1) on = p[0] === path[0];
+      else on = p[0] === path[0] && (p.length === 1 || p[1] === path[1]);
+      g.classList.toggle('dim', !on);
+      g.classList.toggle('chosen', p.join() === path.join());
+    });
+    var n = names(path), word = n[n.length - 1].toLowerCase(), core = DATA[path[0]];
+    var next = '';
+    if (path.length === 1) next = core.kids.map(function (k, i) { return [k[0], [path[0], i]]; });
+    else if (path.length === 2) next = core.kids[path[1]][1].map(function (w, i) { return [w, [path[0], path[1], i]]; });
+    panel.innerHTML = '';
+    var crumb = document.createElement('p'); crumb.className = 'wheel-crumb'; crumb.textContent = n.join('  ›  ');
+    var h = document.createElement('h3'); h.textContent = 'You might be feeling ' + word;
+    var say = document.createElement('p'); say.innerHTML = '<strong>Try saying it:</strong> “I feel ' + word.replace(/[<&>]/g, '') + ' because …”';
+    var help = document.createElement('p'); help.innerHTML = '<strong>What might help:</strong> '; help.appendChild(document.createTextNode(core.help));
+    panel.append(crumb, h, say, help);
+    if (next) {
+      var q = document.createElement('p'); q.className = 'wheel-q'; q.textContent = path.length === 1 ? 'Can you get more exact? Which fits best?' : 'Closer still?';
+      var row = document.createElement('div'); row.className = 'wheel-chips';
+      next.forEach(function (x) { var b = document.createElement('button'); b.type = 'button'; b.textContent = x[0]; b.addEventListener('click', function () { choose(x[1]); }); row.appendChild(b); });
+      panel.append(q, row);
+    }
+    var reset = document.createElement('button'); reset.type = 'button'; reset.className = 'wheel-reset'; reset.textContent = 'Start again';
+    reset.addEventListener('click', function () { segs.forEach(function (g) { g.classList.remove('dim', 'chosen'); }); startPanel(); });
+    panel.appendChild(reset);
+  }
+  function startPanel() {
+    panel.innerHTML = START;
+    var row = document.createElement('div'); row.className = 'wheel-chips wheel-cores';
+    DATA.forEach(function (c, ci) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = c.name; b.style.background = c.colour; b.style.borderColor = c.colour;
+      b.addEventListener('click', function () { choose([ci]); });
+      row.appendChild(b);
+    });
+    panel.appendChild(row);
+  }
+  var START = panel.innerHTML;
+  startPanel();
+
+})();

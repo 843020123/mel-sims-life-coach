@@ -467,3 +467,33 @@ html.calm .site-footer { background: var(--white); color: var(--muted); border-t
 html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !important; }
 .wheel-img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 10px 30px rgba(23,50,45,0.12); }
 #feelings-wheel .side { flex: 1 1 340px; }
+
+/* Interactive feelings wheel */
+.wheel-wrap { flex: 1 1 420px; max-width: 600px; }
+.wheel-svg { width: 100%; height: auto; display: block; }
+.wheel-seg { cursor: pointer; outline: none; }
+.wheel-seg path { transition: opacity .15s, filter .15s; }
+.wheel-seg text { transition: opacity .15s; }
+.wheel-seg:hover path, .wheel-seg:focus-visible path { filter: brightness(0.94); }
+.wheel-seg:focus-visible path { stroke: #17322D; stroke-width: 3; }
+.wheel-seg.dim path, .wheel-seg.dim text { opacity: .25; }
+.wheel-seg.chosen path { stroke: #17322D; stroke-width: 3; }
+.wheel-panel { background: var(--white); border: 2px solid var(--sage); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 10px; min-height: 180px; }
+.wheel-panel h3 { font-size: 22px; }
+.wheel-crumb { font-size: 14px; font-weight: 700; color: var(--muted); }
+.wheel-q { font-weight: 700; margin-top: 4px; }
+.wheel-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.wheel-chips button, .wheel-reset, .wheel-core-btn { font: inherit; font-size: 15px; font-weight: 700; color: var(--ink); background: var(--ground); border: 2px solid var(--sage); border-radius: 999px; padding: 8px 14px; min-height: 40px; cursor: pointer; }
+.wheel-chips button:hover { background: var(--sage); }
+.wheel-reset { align-self: flex-start; background: transparent; margin-top: 6px; }
+.wheel-core-btn { border: 0; margin-right: 6px; padding: 4px 12px; min-height: 32px; }
+@media (prefers-reduced-motion: reduce) { .wheel-seg path, .wheel-seg text { transition: none; } }
+@media (max-width: 760px) { .wheel-wrap { order: -1; flex-basis: 100%; } #feelings-wheel .split { flex-direction: column; } }
+.wheel-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-areas: "intro wheel" "side wheel"; gap: 24px 56px; align-items: start; }
+.wheel-intro { grid-area: intro; } .wheel-side { grid-area: side; } .wheel-grid .wheel-wrap { grid-area: wheel; max-width: none; }
+.wheel-cores button { color: var(--ink); min-height: 44px; padding: 8px 16px; }
+.wheel-cores button:hover { filter: brightness(0.95); background: inherit; }
+@media (max-width: 900px) {
+  .wheel-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "wheel" "side"; gap: 20px; }
+  .wheel-grid .wheel-wrap { max-width: 420px; justify-self: center; width: 100%; }
+}
