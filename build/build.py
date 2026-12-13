@@ -541,6 +541,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
     <div class="wheel-intro stack-sm">
       <h2>Naming what you feel</h2>
       <p>Many ADHD and autistic people find it hard to put a name to a feeling. It just shows up as “bad”, “overwhelmed” or a meltdown. Being able to name it is the first step to managing it.</p>
+      <p>This has a name: <strong>alexithymia</strong>. It doesn't mean you don't have feelings — it means they're harder to recognise and describe, sometimes showing up first as a racing heart, a tight stomach or tiredness. It's common in autistic and ADHD people, and it's something you can get better at.</p>
     </div>
     <div class="wheel-wrap">
       <div id="wheel"></div>
