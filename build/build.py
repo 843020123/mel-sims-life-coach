@@ -1,7 +1,7 @@
 """Builds the static Mel Sims Life Coach site into ../site from the page content below."""
 import os
 
-OUT = os.path.join(os.path.dirname(__file__), '..', 'site')
+OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # the site's top folder
 
 EMAIL = 'mel@melsimslifecoach.co.uk'
 FORM_ID = '38f416257928054b843934af3765f263'  # FormSubmit alias for Mel's inbox (keeps the address out of the form code)
