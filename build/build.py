@@ -466,7 +466,8 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
       <p class="eyebrow muted">About Mel</p>
       <h1>I spent 48 years not knowing why my brain worked differently.</h1>
       <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. I now also see Autistic traits in myself, so I identify as AuDHD. I had always felt different — but I was successful and popular, so how could I moan?</p>
-      <p>I'm friendly, warm, direct and intuitive. Now I help people get to that “oh, that's why” moment a lot sooner.</p>
+      <p>Perhaps you have had counselling and it hasn't really helped? Coaching focuses on moving forwards with a goal.</p>
+      <p>I'm friendly, warm, direct and intuitive. I help people get to that “oh, that's why” moment a lot sooner, because I have gone through it all myself, so I understand our shame and masking.</p>
     </div>
   </div>
 </section>
