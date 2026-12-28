@@ -161,7 +161,7 @@ def page(filename, title, description, body):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="claude:search" content="A multi-page website for an ADHD, autism and AuDHD life coach in Lymington, Hampshire. Visitors read about coaching for adults, couples, children and workplaces, see pricing, events and client reviews, and book a free discovery call. Calm sage, lilac and coral cards with large readable type.">
+<meta name="claude:search" content="A multi-page website for an ADHD, Autism and AuDHD life coach in Lymington, Hampshire. Visitors read about coaching for adults, couples, children and workplaces, see pricing, events and client reviews, and book a free discovery call. Calm sage, lilac and coral cards with large readable type.">
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
@@ -266,7 +266,7 @@ def instagram():
     return f"""<section class="section section--white">
   <div class="wrap stack" style="gap:40px">
     <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end">
-      <div class="stack-sm"><h2>Latest from Instagram</h2><p class="lead">Short, honest posts and reels on life with ADHD and autism — from @theadhdhummingbirdcoach.</p></div>
+      <div class="stack-sm"><h2>Latest from Instagram</h2><p class="lead">Short, honest posts and reels on life with ADHD and Autism — from @theadhdhummingbirdcoach.</p></div>
       {ext(INSTAGRAM, 'Follow on Instagram', 'btn btn--dark')}
     </div>
     <div class="grid4">{cards}</div>
@@ -378,7 +378,7 @@ def books_section(white=False, only=None, intro='Books Mel recommends to clients
 # ---------------- Home ----------------
 page('index.html',
      'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington &amp; online',
-     'ICF Associate Certified Coach for ADHD, autism and AuDHD, based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
+     'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
      f'''<section class="hero">
   <div class="wrap">
     <div class="hero-text stack">
@@ -394,7 +394,7 @@ page('index.html',
     </div>
     <div class="hero-media">
       <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
-      <div class="float-card"><strong class="hi">Hi, I’m Mel</strong><span class="phone-title">ICF Associate Certified Coach</span>ADHD &amp; autism coach, in person in Lymington or by video anywhere</div>
+      <div class="float-card"><strong class="hi">Hi, I’m Mel</strong><span class="phone-title">ICF Associate Certified Coach</span>ADHD &amp; Autism coach, in person in Lymington or by video anywhere</div>
     </div>
   </div>
 </section>
@@ -501,13 +501,13 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Eight books on ADHD, autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Eight books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
 
 {cta(dark=True, title="Let's have a chat", text='20 minutes, free, no pressure. See if we click.')}''')
 
 # ---------------- ADHD / Autism / AuDHD ----------------
 page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
-     'One-to-one ADHD, autism and AuDHD coaching for adults and teenagers, diagnosed or not. Emotions first, with an ICF coach who has lived experience.',
+     'One-to-one ADHD, Autism and AuDHD coaching for adults and teenagers, diagnosed or not. Emotions first, with an ICF coach who has lived experience.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
@@ -594,7 +594,7 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 <section class="section section--white">
   <div class="wrap split">
-    <div class="side stack-sm"><h2>Low-cost and no-cost adjustments</h2><p class="muted">Small changes that remove barriers for staff with ADHD, autism, dyslexia, dyspraxia, Tourette's and more.</p></div>
+    <div class="side stack-sm"><h2>Low-cost and no-cost adjustments</h2><p class="muted">Small changes that remove barriers for staff with ADHD, Autism, dyslexia, dyspraxia, Tourette's and more.</p></div>
     <div class="main grid2">
       <div class="card card--sage"><h3>Clear shift patterns</h3><p>Shorter, regular shifts on a predictable timetable, planned in advance — with breaks taken.</p></div>
       <div class="card card--lilac"><h3>Protected focus time</h3><p>Fewer constant distractions, built into the routine.</p></div>
@@ -627,13 +627,13 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 # ---------------- Couples ----------------
 page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
-     'Coaching for couples where one or both partners are neurodivergent — ADHD, autism or AuDHD. In person in Lymington or by video.',
+     'Coaching for couples where one or both partners are neurodivergent — ADHD, Autism or AuDHD. In person in Lymington or by video.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
       <p class="pill">Neurodivergent couples coaching</p>
       <h1>Understand each other's brains — and argue less about them.</h1>
-      <p class="lead">For couples where one or both of you are neurodivergent. Together we look at how ADHD, autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
+      <p class="lead">For couples where one or both of you are neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
     </div>
     <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:50% 50% 32px 32px;object-position:45% 25%"></div>
@@ -732,7 +732,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
     <div class="side stack-sm"><h2>Why it can feel harder now</h2><p class="muted">In plain words, from current research.</p></div>
     <div class="main stack">
       <div class="card card--sage"><h3>Oestrogen and dopamine are linked</h3><p>Oestrogen helps the brain use dopamine, the chemical behind focus, motivation and emotional balance. During perimenopause oestrogen rises and falls unpredictably, then stays low. ADHD brains already run short on dopamine, so attention, memory and emotions can take a bigger hit.</p></div>
-      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and autism were missed in a lot of girls. Many women only recognise their neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
+      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and Autism were missed in a lot of girls. Many women only recognise their neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
       <div class="card card--peach"><h3>Autistic traits can intensify</h3><p>Autistic women describe sensory sensitivities, emotional regulation and burnout all becoming more intense during menopause, and research suggests their menopause symptoms are often more severe. Many also say they don't fit into typical menopause groups.</p></div>
       <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where coaching helps.</p>
     </div>
@@ -756,7 +756,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
   <div class="wrap stack" style="gap:40px">
     <h2>How coaching helps</h2>
     <div class="grid2">
-      <div class="card card--line"><h3>Make sense of what's happening</h3><p>Untangle what's ADHD, what's autism, what's hormones and what's life — so you can stop blaming yourself.</p></div>
+      <div class="card card--line"><h3>Make sense of what's happening</h3><p>Untangle what's ADHD, what's Autism, what's hormones and what's life — so you can stop blaming yourself.</p></div>
       <div class="card card--line"><h3>Emotions first</h3><p>Tools for overwhelm, rage, RSD and the inner critic, and permission to aim for a B minus instead of burning out.</p></div>
       <div class="card card--line"><h3>New strategies for a changing brain</h3><p>When old routines stop working, we build new ones that fit how your brain works now — with less masking.</p></div>
       <div class="card card--line"><h3>Get heard by your GP and employer</h3><p>Prepare for appointments by noting symptoms and questions, and explore workplace adjustments, including Access to Work.</p></div>
@@ -795,13 +795,13 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
 
 # ---------------- Books ----------------
 page('books.html', 'Recommended Books on ADHD, Autism, RSD &amp; PDA — Mel Sims',
-     'Books Mel Sims recommends on ADHD, autism, AuDHD, rejection sensitivity (RSD), PDA and supporting neurodivergent children.',
+     'Books Mel Sims recommends on ADHD, Autism, AuDHD, rejection sensitivity (RSD), PDA and supporting neurodivergent children.',
      f"""<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
       <p class="pill">Mel’s recommended reading</p>
       <h1>Books that help neurodivergent brains make sense</h1>
-      <p class="lead">The books Mel recommends to clients, parents and anyone wondering “is this me?” — on ADHD, autism, rejection sensitivity and PDA. Not sure where to start? Ask Mel on your free call.</p>
+      <p class="lead">The books Mel recommends to clients, parents and anyone wondering “is this me?” — on ADHD, Autism, rejection sensitivity and PDA. Not sure where to start? Ask Mel on your free call.</p>
     </div>
   </div>
 </section>
@@ -851,7 +851,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 
 # ---------------- Pricing ----------------
 page('pricing.html', 'Pricing — Mel Sims Life Coach',
-     'ADHD, autism and AuDHD coaching in blocks of 6 sessions: £540 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
+     'ADHD, Autism and AuDHD coaching in blocks of 6 sessions: £540 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
      f'''<section class="page-hero">
   <div class="wrap centered stack">
     <h1>Simple, upfront pricing</h1>
@@ -904,7 +904,7 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
 
 # ---------------- Contact ----------------
 page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
-     'Book a free 20-minute discovery call with Mel Sims, ADHD and autism coach in Lymington and online.',
+     'Book a free 20-minute discovery call with Mel Sims, ADHD and Autism coach in Lymington and online.',
      f'''<section class="page-hero">
   <div class="wrap" style="align-items:flex-start">
     <div class="text stack" style="flex:1 1 400px">
