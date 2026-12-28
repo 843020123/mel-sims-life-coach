@@ -168,7 +168,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=25">
+<link rel="stylesheet" href="css/style.css?v=26">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=10" defer></script>
 </head>
@@ -460,7 +460,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
      'Mel Sims was diagnosed with ADHD at 48. An ICF Associate Certified Coach with 1,300+ hours of coaching, she works with all ages, couples and organisations.',
      f'''<section class="page-hero">
   <div class="wrap">
-    <div class="media headshot"><img src="images/mel-headshot.jpg" alt="Mel Sims smiling" width="640" height="640"></div>
+    <div class="media headshot"><img src="images/mel-portrait.jpg" alt="Mel Sims smiling" width="832" height="1040"></div>
     <div class="text stack">
       <p class="eyebrow muted">About Mel</p>
       <h1>I spent 48 years not knowing why my brain and nervous system worked differently</h1>
