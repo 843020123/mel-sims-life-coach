@@ -119,7 +119,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-text h1 .sub { display: block; margin-top: 12px; font-size: 0.72em; font-weight: 700; color: var(--terracotta); }
 .hero-media { flex: 1 1 400px; position: relative; }
 .hero-media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 45% 30%; border-radius: 32px; background: var(--sage); }
-.float-card { position: absolute; left: -20px; bottom: 32px; background: var(--white); border-radius: 20px; padding: 16px 20px; box-shadow: 0 12px 32px rgba(23,50,45,0.12); max-width: 250px; font-size: 15px; }
+.float-card { position: absolute; left: -20px; bottom: 32px; background: var(--white); border-radius: 20px; padding: 16px 20px; box-shadow: 0 12px 32px rgba(23,50,45,0.12); max-width: 310px; font-size: 15px; }
 .float-card strong { display: block; font-size: 16px; }
 @media (max-width: 640px) { .float-card { position: static; margin-top: 16px; max-width: none; } }
 
