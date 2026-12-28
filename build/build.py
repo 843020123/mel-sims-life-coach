@@ -478,7 +478,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
     <div class="card card--sage stat"><strong>1,300+</strong><span>hours of coaching, hundreds of clients</span></div>
     <div class="card card--lilac stat"><strong>ICF</strong><span>Associate Certified Coach — the International Gold Standard in Coaching</span></div>
     <div class="card card--peach stat"><strong>9 – 70</strong><span>years old: the ages of the people I coach</span></div>
-    <div class="card card--butter stat"><strong>Access to Work</strong><span>The Equality Act 2010 means reasonable adjustments are often a legal duty once managers are aware of Neurodivergent struggles</span></div>
+    <div class="card card--butter stat"><strong>Access to Work</strong><span>I’m a supplier, so your coaching could be funded</span></div>
   </div>
 </section>
 
@@ -592,7 +592,7 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
     <div class="text stack">
       <p class="pill">Corporate · Access to Work</p>
       <h1>Help neurodivergent talent thrive — not quietly burn out.</h1>
-      <p class="lead">Around 1 in 5 adults is thought to be neurodivergent, so most teams include ND people — whether anyone knows it or not. The Equality Act 2010 means reasonable adjustments are a legal duty once managers are aware of ND struggles.</p>
+      <p class="lead">Around 1 in 5 adults is thought to be neurodivergent, so most teams include ND people — whether anyone knows it or not. The Equality Act 2010 means reasonable adjustments are often a legal duty once managers are aware of neurodivergent struggles.</p>
       <div class="btn-row"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Workplace%20coaching%20enquiry">Email Mel about your team</a>{ext(ATW, 'Check Access to Work eligibility', 'btn btn--outline')}</div>
     </div>
     <div class="media" style="flex:0 1 300px"><img src="images/access-to-work.jpeg" alt="Access to Work — making work possible" width="300" height="300" style="aspect-ratio:1/1;border-radius:24px"></div>
