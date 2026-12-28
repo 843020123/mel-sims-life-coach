@@ -384,7 +384,7 @@ page('index.html',
     <div class="hero-text stack">
       <p class="pill">ICF Associate Certified Coach · Lymington &amp; online</p>
       <h1>Coaching for ADHD, Autistic and AuDHD minds<span class="sub">from someone who gets it</span></h1>
-      <p class="story"><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD. Then over time I realised I had always displayed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
+      <p class="story"><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I wish I had known years ago, rather than thinking I was useless at life admin. I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD. Then over time I realised I had always displayed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
       <p class="lead">I want to help other people avoid what I went through. Now I help adults, teens, couples and teams understand how their brain works — and build a life that fits it.</p>
       <div class="btn-row" style="padding-top:8px">
         <a class="btn btn--dark" href="contact.html">Book your free 20-min call</a>
