@@ -115,7 +115,7 @@ SUMMARIES = {
     'adhd-autism-audhd.html': ['One-to-one coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
     'workplace.html': ['Training, coaching and co-coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
     'kids.html': ['One-to-one coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
-    'menopause.html': ['Changing hormones can make ADHD and autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
+    'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
     'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Art group in Sway and paddleboarding socials', 'Talks for schools, colleges and workplaces'],
 }
 
@@ -205,7 +205,7 @@ SERVICE_CARDS = f'''<div class="grid5">
   <a class="card card--lilac" href="workplace.html">{icon('case')}<h3>Workplace &amp; Access to Work</h3><p>Workplace Strategy Coaching for employees, managers and organisations. Access to Work supplier.</p><span class="more">Learn more →</span></a>
   <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent couples</h3><p>When one or both of you are neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
   <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD coaching for kids</h3><p>Gentle coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
-  <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND brain</h3><p>When perimenopause makes ADHD and autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
+  <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND brain</h3><p>When perimenopause makes ADHD and Autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
 </div>'''
 
 GOOGLE = [
@@ -278,8 +278,8 @@ BOOKS = [
     {
         'key': 'different-minds', 'title': 'Different Minds', 'subtitle': 'How We Can Help Our Autistic School Children Thrive',
         'author': 'Pete Wharmby', 'meta': 'Vermilion (Penguin), 2026',
-        'for': 'Parents, carers and teachers of autistic children',
-        'mel': 'A must read for helping our autistic school age kids thrive. It is not a tantrum or disobedience but sensory overwhelm, justice sensitivity, RSD or complete shutdown. Please read it for you and them, and share it with a teacher.',
+        'for': 'Parents, carers and teachers of Autistic children',
+        'mel': 'A must read for helping our Autistic school age kids thrive. It is not a tantrum or disobedience but sensory overwhelm, justice sensitivity, RSD or complete shutdown. Please read it for you and them, and share it with a teacher.',
         'why': '',
         'post': 'https://www.instagram.com/reel/DeeQw7ikZCL/', 'colour': 'var(--ink)', 'accent': 'var(--coral)', 'img': 'images/cover-different-minds.jpg',
     },
@@ -287,7 +287,7 @@ BOOKS = [
         'key': 'untypical', 'title': 'Untypical', 'subtitle': 'How the world isn’t built for autistic people and what we should all do about it',
         'author': 'Pete Wharmby', 'meta': '2023',
         'for': 'Autistic adults, and anyone who wants to understand them',
-        'mel': '', 'why': 'An autistic former teacher on why everyday life isn’t built for autistic people, and what should change.',
+        'mel': '', 'why': 'An Autistic former teacher on why everyday life isn’t built for Autistic people, and what should change.',
         'post': '', 'colour': '#7A4E9E', 'accent': '#FBE3D6', 'img': 'images/cover-untypical.jpg',
     },
     {
@@ -322,7 +322,7 @@ BOOKS = [
         'key': 'could-try-harder', 'title': 'Could Try Harder', 'subtitle': 'An illustrated journey through an undiagnosed autistic adolescence',
         'author': 'Eliza Fricker', 'meta': '2026',
         'for': 'Autistic teenagers, their parents and teachers',
-        'mel': '', 'why': 'An illustrated look back at growing up autistic without anyone knowing — the masking, the meltdowns and being told to try harder.',
+        'mel': '', 'why': 'An illustrated look back at growing up Autistic without anyone knowing — the masking, the meltdowns and being told to try harder.',
         'post': '', 'colour': '#E0A526', 'accent': '#17322D', 'ink': '#17322D',
     },
     {
@@ -383,8 +383,8 @@ page('index.html',
   <div class="wrap">
     <div class="hero-text stack">
       <p class="pill">ICF Associate Certified Coach · Lymington &amp; online</p>
-      <h1>Coaching for ADHD, autistic and AuDHD minds<span class="sub">from someone who gets it</span></h1>
-      <p class="story"><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD. Then over time I realised I had always displayed so many autistic traits I thought were quirks, so I consider myself AuDHD.</p>
+      <h1>Coaching for ADHD, Autistic and AuDHD minds<span class="sub">from someone who gets it</span></h1>
+      <p class="story"><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD. Then over time I realised I had always displayed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
       <p class="lead">I want to help other people avoid what I went through. Now I help adults, teens, couples and teams understand how their brain works — and build a life that fits it.</p>
       <div class="btn-row" style="padding-top:8px">
         <a class="btn btn--dark" href="contact.html">Book your free 20-min call</a>
@@ -460,7 +460,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
     <div class="text stack">
       <p class="eyebrow muted">About Mel</p>
       <h1>I spent 48 years not knowing why my brain worked differently.</h1>
-      <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. I now also see autistic traits in myself, so I identify as AuDHD. I had always felt different — but I was successful and popular, so how could I moan?</p>
+      <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. I now also see Autistic traits in myself, so I identify as AuDHD. I had always felt different — but I was successful and popular, so how could I moan?</p>
       <p>I'm friendly, warm, direct and intuitive. Now I help people get to that “oh, that's why” moment a lot sooner.</p>
     </div>
   </div>
@@ -544,8 +544,8 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
   <div class="wrap wheel-grid">
     <div class="wheel-intro stack-sm">
       <h2>Naming what you feel</h2>
-      <p>Many ADHD and autistic people find it hard to put a name to a feeling. It just shows up as “bad”, “overwhelmed” or a meltdown. Being able to name it is the first step to managing it.</p>
-      <p>This has a name: <strong>alexithymia</strong>. It doesn't mean you don't have feelings — it means they're harder to recognise and describe, sometimes showing up first as a racing heart, a tight stomach or tiredness. It's common in autistic and ADHD people, and it's something you can get better at.</p>
+      <p>Many ADHD and Autistic people find it hard to put a name to a feeling. It just shows up as “bad”, “overwhelmed” or a meltdown. Being able to name it is the first step to managing it.</p>
+      <p>This has a name: <strong>alexithymia</strong>. It doesn't mean you don't have feelings — it means they're harder to recognise and describe, sometimes showing up first as a racing heart, a tight stomach or tiredness. It's common in Autistic and ADHD people, and it's something you can get better at.</p>
     </div>
     <div class="wheel-wrap">
       <div id="wheel"></div>
@@ -714,7 +714,7 @@ KCL = 'https://www.kcl.ac.uk/news/menopausal-difficulties-increase-in-line-with-
 NEWSON = 'https://www.drlouisenewson.co.uk/knowledge/adhd-and-hormones-in-women'
 
 page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching — Mel Sims',
-     'Coaching for neurodivergent women in perimenopause and menopause. Why ADHD and autistic traits can feel harder in midlife, and how coaching can help alongside medical care.',
+     'Coaching for neurodivergent women in perimenopause and menopause. Why ADHD and Autistic traits can feel harder in midlife, and how coaching can help alongside medical care.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
