@@ -391,7 +391,7 @@ page('index.html',
       <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ coaching hours</p>
       <div class="story">
         <p><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I had been to counselling many times and it hadn’t helped. They didn’t know about RSD (Rejection Sensitive Dysphoria), and that was why I had become a people-pleaser, to stay safe and keep up my mask — but I was so tired, with regular burnouts.</p>
-        <p>I wish I had known years ago, rather than feeling ‘off’, thinking I was useless at life admin and relationships, and hiding my shame. It turns out I was ADHD, with so many great skills.</p>
+        <p>I wish I had known years ago, rather than feeling ‘off’, thinking I was useless at life admin and relationships, and hiding my shame. It turns out I was ADHD, with so many great skills, but being in the dark means you only focus on your flaws.</p>
         <p>Then over time I noticed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
       </div>
       <p class="lead">I want to help other people avoid what I went through. I have helped hundreds of adults, teens and couples, as well as HR departments, understand how our brains can hijack our happiness or make things harder, causing stress.</p>
