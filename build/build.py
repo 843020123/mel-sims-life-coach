@@ -407,7 +407,7 @@ page('index.html',
   <div class="wrap stack" style="gap:40px">
     <div class="stack-sm">
       <h2>Who I work with</h2>
-      <p class="lead">Clients from age 9 to their 70s, diagnosed or not. Pick the one that sounds like you.</p>
+      <p class="lead">Clients from age 9 into their 70s, diagnosed or not. Pick the one that sounds like you.</p>
     </div>
     {SERVICE_CARDS}
   </div>
