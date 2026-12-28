@@ -477,7 +477,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
     <div class="card card--sage stat"><strong>1,300+</strong><span>hours of coaching, hundreds of clients</span></div>
     <div class="card card--lilac stat"><strong>ICF</strong><span>Associate Certified Coach — the International Gold Standard in Coaching</span></div>
     <div class="card card--peach stat"><strong>9 – 70</strong><span>years old: the ages of the people I coach</span></div>
-    <div class="card card--butter stat"><strong>Access to Work</strong><span>For companies wishing to comply with the Equality Act 2010</span></div>
+    <div class="card card--butter stat"><strong>Access to Work</strong><span>Companies must remember that neurodivergence is often covered by the Equality Act 2010</span></div>
   </div>
 </section>
 
