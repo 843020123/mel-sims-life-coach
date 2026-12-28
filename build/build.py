@@ -395,7 +395,6 @@ page('index.html',
         <p>Then over time I noticed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
       </div>
       <p class="lead">I want to help other people avoid what I went through. I have helped hundreds of adults, teens and couples, as well as HR departments, understand how our brains can hijack our happiness or make things harder, causing stress.</p>
-      <p class="lead">Together we build a life that fits your difference. Double Empathy is key here. That means understanding goes both ways: Autistic and non-Autistic people can each find it hard to read the other.</p>
     </div>
     <div class="hero-media">
       <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
