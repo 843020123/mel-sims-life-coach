@@ -517,3 +517,10 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
   .hero-media { flex: 0 0 34%; }
   .hero-media .float-card { position: static; margin-top: 16px; max-width: none; }
 }
+
+/* About page: small round headshot (the photo is only sharp at a small size) */
+@media (min-width: 761px) {
+  .page-hero .headshot { flex: 0 0 240px; }
+  .page-hero .headshot img { width: 240px; height: 240px; border-radius: 50%; object-position: center; }
+  .page-hero .headshot + .text { flex: 1 1 360px; max-width: 760px; }
+}
