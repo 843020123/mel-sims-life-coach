@@ -353,6 +353,7 @@ html.calm .read-tag { background: var(--ground) !important; }
 /* Highlighted personal story in the home hero */
 .story { background: var(--peach); color: var(--ink); border-radius: 20px; padding: 22px 26px; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.6; max-width: 640px; box-shadow: 0 8px 24px rgba(192,90,46,0.12); }
 .story strong { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.1em; line-height: 1.35; margin-bottom: 6px; }
+.story p + p { margin-top: 14px; }
 html.calm .story { background: var(--white); border: 2px solid var(--ink); box-shadow: none; }
 @media (max-width: 1280px) and (min-width: 961px) {
   .reading .aa { display: inline; }
