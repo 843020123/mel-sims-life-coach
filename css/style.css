@@ -525,3 +525,7 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
   .page-hero .headshot img { aspect-ratio: 4 / 5; border-radius: 32px; }
   .page-hero .headshot + .text { flex: 1 1 0; min-width: 0; }
 }
+
+/* About page: three photos of Mel through the years */
+.story-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 500px; }
+.story-photos img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; }
