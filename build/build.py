@@ -463,7 +463,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
     <div class="media headshot"><img src="images/mel-headshot.jpg" alt="Mel Sims smiling" width="640" height="640"></div>
     <div class="text stack">
       <p class="eyebrow muted">About Mel</p>
-      <h1>I spent 48 years not knowing why my brain worked differently.</h1>
+      <h1>I spent 48 years not knowing why my brain and nervous system worked differently</h1>
       <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. I now also see Autistic traits in myself, so I identify as AuDHD. I had always felt different — but I was successful and popular, so how could I moan?</p>
       <p>Perhaps you've tried CBT or counselling and still feel something is missing, or you found it hard to explain how you felt in certain situations. I also wanted someone to tell me about their own experiences, so I didn't feel so weird and isolated.</p>
       <p>Counselling can be really valuable. Coaching is just different: it's more about working towards a goal than going over the past.</p>
