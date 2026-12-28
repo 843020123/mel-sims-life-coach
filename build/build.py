@@ -390,8 +390,8 @@ page('index.html',
       </div>
       <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ coaching hours</p>
       <div class="story">
-        <p><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I wish I had known years ago, rather than thinking I was useless at life admin. I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD.</p>
-        <p>Then over time I realised I had always displayed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
+        <p><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid. I am an ex people-pleaser.</strong> I wish I had known years ago, rather than feeling ‘off’, thinking I was useless at life admin and relationships, and hiding my shame. It turns out I was ADHD, with so many great skills.</p>
+        <p>Then over time I noticed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
       </div>
       <p class="lead">I want to help other people avoid what I went through. I have helped hundreds of adults, teens and couples, as well as HR departments, understand how our brains can hijack our happiness or make things harder, causing stress.</p>
       <p class="lead">Together we build a life that fits your difference. Double Empathy is key here. That means understanding goes both ways: Autistic and non-Autistic people can each find it hard to read the other.</p>
