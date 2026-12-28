@@ -3,6 +3,7 @@ import os
 
 OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # the site's top folder
 
+SITE_URL = 'https://843020123.github.io/mel-sims-life-coach/'  # the live web address, ending in / (update if the site moves to its own domain)
 EMAIL = 'mel@melsimslifecoach.co.uk'
 FORM_ID = '38f416257928054b843934af3765f263'  # FormSubmit alias for Mel's inbox (keeps the address out of the form code)
 REVIEWS = ('https://www.google.com/maps/place/Mel+Sims+Life+Coach+%26+ADHD+Coach/@50.8220084,-1.8673177,10z/'
@@ -164,7 +165,7 @@ def page(filename, title, description, body):
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
-<meta property="og:image" content="images/mel-beach.jpg">
+<meta property="og:image" content="{SITE_URL}images/mel-beach.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
