@@ -168,7 +168,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=27">
+<link rel="stylesheet" href="css/style.css?v=28">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=10" defer></script>
 </head>
@@ -483,20 +483,25 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
 </section>
 
 <section class="section">
-  <div class="wrap split">
-    <div class="side stack">
-      <h2>My story, in short</h2>
-      <div class="story-photos">
+  <div class="wrap stack" style="gap:32px">
+    <h2>My story, in short</h2>
+    <div class="grid3">
+      <div class="card card--sage story-card">
         <img src="images/mel-school.jpg" alt="Mel as a girl in her red school jumper" width="520" height="650" loading="lazy">
+        <div class="stack-sm"><h3>Childhood</h3><p>I burnt out four times — it turns out it was overwhelm. The first was at 13, when I was bullied. If only I had known.</p></div>
+      </div>
+      <div class="card card--lilac story-card">
         <img src="images/mel-younger.jpg" alt="Mel as a young woman, outdoors in an orange headband" width="520" height="650" loading="lazy">
-        <img src="images/mel-black-and-white.jpg" alt="Mel later on, in a black and white portrait" width="214" height="267" loading="lazy">
+        <div class="stack-sm"><h3>Uni and travelling</h3><p>Then I burnt out again at university, in Sheffield and Zaragoza.</p></div>
+      </div>
+      <div class="card card--peach story-card">
+        <img src="images/mel-black-and-white.jpg" alt="Mel in a black and white portrait" width="214" height="267" loading="lazy">
+        <div class="stack-sm"><h3>London mayhem</h3><p>I was a media buyer at London ad agencies, then directed an agency group and large teams.</p></div>
       </div>
     </div>
-    <div class="main timeline">
-      <div><span>Teens</span><p>I burnt out four times — it turns out it was overwhelm. The first was at 13 when I was bullied, then again at university in Sheffield and Zaragoza. If only I had known.</p></div>
-      <div><span>20s–30s</span><p>Media buyer at London ad agencies, then directing an agency group and large teams.</p></div>
-      <div><span>40s</span><p>Set up an under-5s hospitality business with a baby in tow — until Covid closed it. Very ADHD style, I threw myself into developing a low-alcohol gin.</p></div>
-      <div><span>Now</span><p>With a new diagnosis and years of coaching my own staff, I qualified with the ICF. I've never felt more authentic and unmasked — and I coach individuals, couples, children and companies.</p></div>
+    <div class="stack-sm" style="max-width:820px">
+      <p><strong>In my 40s,</strong> I set up an under-5s hospitality business with a baby in tow — until Covid closed it. Very ADHD style, I threw myself into developing a low-alcohol gin.</p>
+      <p><strong>Now,</strong> with a new diagnosis and years of coaching my own staff, I've qualified with the ICF. I've never felt more authentic and unmasked — and I coach individuals, couples, children and companies.</p>
     </div>
   </div>
 </section>
