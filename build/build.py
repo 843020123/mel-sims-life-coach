@@ -111,7 +111,6 @@ CRUMB = {
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
-    'about.html': ['Diagnosed with ADHD at 48, and identifies as AuDHD', 'ICF Associate Certified Coach with 1,300+ hours of coaching', 'Coaches ages 9 to 70s, couples, schools and companies'],
     'adhd-autism-audhd.html': ['One-to-one coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
     'workplace.html': ['Training, coaching and co-coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
     'kids.html': ['One-to-one coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
