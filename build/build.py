@@ -111,7 +111,7 @@ CRUMB = {
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
-    'about.html': ['Diagnosed with ADHD at 48, and identifies as AuDHD', 'ICF certified coach with 1,300+ hours of coaching', 'Coaches ages 9 to 70s, couples, schools and companies'],
+    'about.html': ['Diagnosed with ADHD at 48, and identifies as AuDHD', 'ICF Associate Certified Coach with 1,300+ hours of coaching', 'Coaches ages 9 to 70s, couples, schools and companies'],
     'adhd-autism-audhd.html': ['One-to-one coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
     'workplace.html': ['Training, coaching and co-coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
     'kids.html': ['One-to-one coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
@@ -378,11 +378,11 @@ def books_section(white=False, only=None, intro='Books Mel recommends to clients
 # ---------------- Home ----------------
 page('index.html',
      'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington &amp; online',
-     'ICF certified ADHD, autism and AuDHD coach based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
+     'ICF Associate Certified Coach for ADHD, autism and AuDHD, based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
      f'''<section class="hero">
   <div class="wrap">
     <div class="hero-text stack">
-      <p class="pill">ICF certified · Lymington &amp; online</p>
+      <p class="pill">ICF Associate Certified Coach · Lymington &amp; online</p>
       <h1>Coaching for ADHD, autistic and AuDHD minds<span class="sub">from someone who gets it</span></h1>
       <p class="story"><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I always thought the noise in my brain was due to being a workaholic, but it turns out it was ADHD. Then over time I realised I had always displayed so many autistic traits I thought were quirks, so I consider myself AuDHD.</p>
       <p class="lead">I want to help other people avoid what I went through. Now I help adults, teens, couples and teams understand how their brain works — and build a life that fits it.</p>
