@@ -397,7 +397,7 @@ page('index.html',
     </div>
     <div class="hero-media">
       <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
-      <div class="float-card"><strong class="hi">Hi, I’m Mel</strong>ICF Associate Certified Coach and Neurodivergent myself. I specialise in helping those with ADHD &amp; Autism understand themselves and their emotions, in person or online.</div>
+      <div class="float-card"><strong class="hi">Hi, I’m Mel</strong>ICF Associate Certified Coach and Neurodivergent myself. I specialise in helping those with ADHD &amp; Autism understand themselves and their emotions, in person in Lymington or online.</div>
     </div>
   </div>
 </section>
