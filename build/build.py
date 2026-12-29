@@ -76,7 +76,7 @@ FOOTER = f'''<footer class="site-footer">
       <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
       <p>ICF Associate Certified Coach · Lymington, Hampshire</p>
       <p><a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
-      <p>© 2026 Mel Sims Life Coach. All rights reserved.</p>
+      <p>© 2027 Mel Sims Life Coach. All rights reserved.</p>
       <p><a href="#main">Back to top ↑</a></p>
     </div>
     <nav aria-label="Social media">
