@@ -695,3 +695,12 @@ html.calm .review-bar .stars { color: var(--ink); }
 .on-card li::before { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 15px; line-height: 1; color: #fff; }
 .on-old li::before { content: "✕"; background: #6B7280; } .on-new li::before { content: "✓"; background: #2F6B5E; }
 @media (max-width: 640px) { .on-head { padding: 16px 20px; } .on-card ul { padding: 18px 20px 22px; } }
+
+/* Timeline: when ADHD and Autism entered the manual */
+.dates { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.dates li { display: grid; grid-template-columns: 110px 1fr; gap: 24px; align-items: start; background: var(--white); border-radius: 20px; padding: 20px 26px; border-left: 8px solid var(--sage); }
+.dates .tl-year { font-size: 28px; font-weight: 800; line-height: 1.2; color: var(--ink); }
+.dates .tl-now { background: var(--navy); color: #fff; border-left-color: var(--coral); }
+.dates .tl-now h3, .dates .tl-now p { color: #fff; }
+@media (max-width: 640px) { .dates li { grid-template-columns: 1fr; gap: 4px; padding: 18px 20px; } }
+.dates h3 { margin-bottom: 4px; }

@@ -176,7 +176,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=55">
+<link rel="stylesheet" href="css/style.css?v=56">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -599,6 +599,29 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
     <div class="main stack">
       <p>In our sessions we look at the expectations you live by (are they even yours?), your values, behaviour, interactions and self-beliefs — and what's holding you back from how you'd like to feel. You'll learn self-compassion and stop resisting or over-compensating for who you are.</p>
     </div>
+  </div>
+</section>
+
+<section class="section" id="history">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm"><h2>This is all still very new</h2><p class="lead">Until 2013, the manual said you couldn't be diagnosed with both Autism and ADHD. If you were missed when you were younger, this may be part of the reason why.</p>
+    <p>These dates come mostly from the DSM, the American manual that Doctors around the world use to help diagnose.</p></div>
+    <ol class="dates">
+      <li><p class="tl-year">1952</p><div><h3>Autism</h3><p>The word Autism appears in the first manual, but only as part of childhood schizophrenia.</p></div></li>
+      <li><p class="tl-year">1968</p><div><h3>ADHD</h3><p>ADHD first appears, called “Hyperkinetic Reaction of Childhood”. It was all about children who couldn't keep still.</p></div></li>
+      <li><p class="tl-year">1970s</p><div><h3>Adults with ADHD</h3><p>The first studies of ADHD in adults. Before this, it was thought that children grew out of it.</p></div></li>
+      <li><p class="tl-year">1980</p><div><h3>Autism and ADHD</h3><p>Autism becomes its own diagnosis, called “Infantile Autism”. ADHD is renamed ADD, with or without hyperactivity.</p></div></li>
+      <li><p class="tl-year">1987</p><div><h3>ADHD</h3><p>The name ADHD is used for the first time.</p></div></li>
+      <li><p class="tl-year">1994</p><div><h3>Autism and ADHD</h3><p>Asperger's is added to the manual. So is the inattentive type of ADHD, and the manual recognises that adults can have ADHD too.</p></div></li>
+      <li><p class="tl-year">1994</p><div><h3>Women and girls with ADHD</h3><p>The first conference on how ADHD differs in girls and women. It showed that girls had been almost completely left out of the research.</p></div></li>
+      <li><p class="tl-year">2008</p><div><h3>ADHD in the UK</h3><p>NICE publishes its ADHD guideline for England and Wales, covering adults as well as children.</p></div></li>
+      <li><p class="tl-year">2012</p><div><h3>Autistic adults in the UK</h3><p>NICE publishes its guideline on diagnosing and supporting Autistic adults.</p></div></li>
+      <li><p class="tl-year">2013</p><div><h3>The name Asperger's disappears</h3><p>It's taken out of the manual and becomes part of one Autism spectrum. Some people still use the name for themselves.</p></div></li>
+      <li><p class="tl-year">2013</p><div><h3>Women and girls with Autism</h3><p>The new manual says more than ever before about how Autism can differ in girls and women, and that traits can be masked.</p></div></li>
+      <li class="tl-now"><p class="tl-year">2013</p><div><h3>AuDHD</h3><p>For the first time, you can be diagnosed with both Autism and ADHD.</p></div></li>
+    </ol>
+    <p class="muted">AuDHD is the everyday word for having both. It isn't a separate diagnosis in the manual.</p>
+    <p class="muted">Where this comes from: {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC5724393', 'history of ADHD')}, {ext('https://blogs.uoregon.edu/autismhistoryproject/?p=211', 'Autism in the DSM')}, {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC11327143/', 'ADHD in adults')}, {ext('https://www.ldonline.org/getting-started/adhd-basics/adults-adhd', 'first adult ADHD studies')}, {ext('https://www.gu.se/en/gnc/adhd-in-girls-an-historical-review-focusing-on-the-1990s', 'ADHD in girls')}, {ext('https://www.nice.org.uk/cg72', 'NICE 2008')}, {ext('https://www.nice.org.uk/guidance/cg142', 'NICE 2012')}, {ext('https://www.thetransmitter.org/spectrum/evolution-autism-diagnosis-explained/', 'the end of Asperger\'s')}, {ext('https://thetransmitter.org/spectrum/dsm-5-guidance-girls-autism-short-savvy', 'Autism in girls')} and {ext('https://bps.org.uk/psychologist/times-they-are-changin', 'Autism and ADHD together')}.</p>
   </div>
 </section>
 
