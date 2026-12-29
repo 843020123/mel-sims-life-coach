@@ -116,7 +116,7 @@ SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'ki
 SUMMARIES = {
     'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
     'adhd-autism-audhd.html': ['One-to-one Coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £570, in Lymington or on video'],
-    'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
+    'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any Access to Work quote you show me'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
     'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Art group in Sway and paddleboarding socials', 'Talks for schools, colleges and workplaces'],
@@ -179,7 +179,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=45">
+<link rel="stylesheet" href="css/style.css?v=46">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -758,6 +758,15 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
     </div>
     <div class="media" style="flex:0 1 300px"><img src="images/access-to-work.jpeg" alt="Access to Work — making work possible" width="300" height="300" style="aspect-ratio:1/1;border-radius:24px"></div>
   </div>
+  <div class="wrap" style="display:block;padding-top:0">
+    <div class="card beat-quote">
+      <div class="stack-sm">
+        <h2>I will beat any quote you show me</h2>
+        <p>Been awarded Access to Work funding? Send me the quote you've been given and I'll beat it.</p>
+      </div>
+      <a class="btn btn--coral" href="mailto:{EMAIL}?subject=Access%20to%20Work%20quote">Send me your quote</a>
+    </div>
+  </div>
 </section>
 
 <section class="section section--white">
@@ -785,7 +794,7 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
     <div class="side"><h2>About Access to Work</h2></div>
     <div class="main stack">
       <p>Access to Work is a UK government programme that funds support for people with a disability or health condition to start or stay in work. A grant won't affect other benefits and doesn't need paying back. Your employer may need to pay some costs upfront and claim them back.</p>
-      <p>If you've already received Access to Work funding, <strong>I will match any quotes</strong>. I currently support staff through Access to Work in large media corporations.</p>
+      <p>If you've already received Access to Work funding, <strong>I will beat any quote you show me</strong>. I currently support staff through Access to Work in large media corporations.</p>
       <p style="font-weight:700">{ext(ATW, 'Check eligibility on GOV.UK →')}</p>
     </div>
   </div>
@@ -1058,7 +1067,8 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
     <div class="side card card--lilac">
       <p class="eyebrow">Funded Coaching</p>
       <h2 style="font-size:30px">Access to Work</h2>
-      <p>Awarded Workplace Strategy funding? I'm a supplier and will match any quotes.</p>
+      <p>Awarded Workplace Strategy funding? I'm a supplier.</p>
+      <p style="font-size:24px;line-height:1.3;font-weight:700">I will beat any quote you show me.</p>
       <p style="font-weight:700"><a href="workplace.html">About workplace Coaching →</a></p>
     </div>
     <div class="main stack">

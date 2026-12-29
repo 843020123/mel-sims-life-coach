@@ -636,3 +636,10 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 .times li:last-child { border-bottom: 0; }
 @media (max-width: 900px) { .travel { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) { .travel-fig { margin: 0 -32px; } .travel-fig figcaption { padding: 0 32px; } }
+
+/* Workplace page: the big "beat any quote" promise */
+.beat-quote { background: var(--navy); color: #fff; display: flex; flex-direction: row; flex-wrap: wrap; margin-top: 48px; gap: 24px 40px; align-items: center; justify-content: space-between; padding: 40px; }
+.beat-quote > div { flex: 1 1 420px; min-width: 0; }
+.beat-quote h2 { color: #fff; font-size: clamp(34px, 4vw, 48px); line-height: 1.1; }
+.beat-quote p { color: #fff; font-size: 20px; }
+@media (max-width: 760px) { .beat-quote { padding: 28px 20px; margin-top: 32px; justify-content: flex-start; } .beat-quote > div { flex-basis: 100%; } }
