@@ -864,9 +864,8 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 <section class="section section--white">
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm"><h2>Does this sound like your child?</h2><p class="lead" style="color:var(--ink);font-weight:700">Or maybe you, when you were little?</p></div>
-    <div class="grid2">
       <div class="card card--sage">
-      <ul class="ticks">
+      <ul class="ticks" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 32px">
         <li>Few friends, or overlooked when it comes to parties and social events</li>
         <li>Can't focus at school, or often in trouble because of big emotions — without understanding what went wrong</li>
         <li>Perfectionism, people pleasing, giving up, or struggling with criticism and fear of rejection</li>
@@ -874,11 +873,6 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
       </ul>
       <p style="font-weight:700;margin-top:8px">Please note, I don't Coach children to sit still, stop fidgeting or keep tidier rooms.</p>
       </div>
-      <figure class="quote quote--light" style="background:var(--butter)">{STARS}
-        <blockquote><p style="font-size:19px">“{GOOGLE_KIDS[0][2]}”</p></blockquote>
-        <figcaption>{GOOGLE_KIDS[0][0]} · Google review · {GOOGLE_KIDS[0][1]}</figcaption>
-      </figure>
-    </div>
   </div>
 </section>
 
@@ -895,7 +889,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 <section class="section section--white">
   <div class="wrap stack" style="gap:32px">
     <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What Parents Say</h2>{RATING}</div>
-    <div class="grid2">{review_cards([GOOGLE_KIDS[1]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--lilac)"')}{review_cards([GOOGLE[2]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--peach)"')}</div>
+    <div class="grid3">{review_cards([GOOGLE_KIDS[0]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--butter)"')}{review_cards([GOOGLE_KIDS[1]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--lilac)"')}{review_cards([GOOGLE[2]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--peach)"')}</div>
   </div>
 </section>
 
