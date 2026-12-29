@@ -368,7 +368,7 @@ def book_card(b):
     </article>"""
 
 
-def books_section(white=False, only=None, intro='Books Mel recommends to clients, families and anyone curious about Neurodivergence.', heading=True):
+def books_section(white=False, only=None, intro='Books Mel recommends to clients, families and anyone curious about Neurodivergence.', heading=True, more=False):
     cls = 'section section--white' if white else 'section'
     cards = ''.join(book_card(b) for b in BOOKS if not only or b['key'] in only)
     pad = '' if heading else ' style="padding-top:0"'
@@ -376,6 +376,7 @@ def books_section(white=False, only=None, intro='Books Mel recommends to clients
   <div class="wrap stack" style="gap:32px">
     {'<div class="stack-sm"><h2>Mel’s recommended reading</h2><p class="lead">' + intro + '</p></div>' if heading else ''}
     <div class="books">{cards}</div>
+    {'<p><a class="btn btn--outline" href="books.html">See all of Mel’s book picks →</a></p>' if more else ''}
     <p class="muted" style="font-size:16px">Links go to Bookshop.org, which supports independent UK bookshops. Mel shares new favourites on {ext(INSTAGRAM, 'Instagram')} first.</p>
   </div>
 </section>"""
@@ -631,6 +632,8 @@ page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims'
     </div>
   </div>
 </section>
+
+{books_section(only=('untypical', 'scattered', 'rsd', 'women-add'), intro='Four good places to start if you are Neurodivergent, or wondering whether you might be.', more=True)}
 
 {cta()}''')
 
