@@ -99,7 +99,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .nav-dropdown { position: relative; }
 .nav-dropdown summary { list-style: none; cursor: pointer; padding: 8px 0; }
 .nav-dropdown summary::-webkit-details-marker { display: none; }
-.nav-dropdown summary::after { content: " ▾"; font-size: 13px; }
+.nav-dropdown summary::after { content: " ▾"; font-size: 20px; line-height: 1; color: #D01C1C; }
+html.calm .nav-dropdown summary::after { color: var(--ink); }
 .nav-dropdown .menu { position: absolute; top: 100%; left: -16px; z-index: 5; background: var(--white); border-radius: 16px; padding: 10px; min-width: 280px; box-shadow: 0 16px 40px rgba(23,50,45,0.14); display: flex; flex-direction: column; }
 .nav-dropdown .menu a { padding: 10px 14px; border-radius: 10px; }
 .nav-dropdown .menu a:hover { background: var(--ground); }
