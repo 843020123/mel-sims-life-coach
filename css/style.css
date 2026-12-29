@@ -601,3 +601,5 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 /* Photo under a side heading (children's page) */
 .side-photo { width: 100%; max-width: 300px; height: auto; border-radius: 28px; }
 @media (max-width: 760px) { .side-photo { max-width: 220px; } }
+.side-figure { margin: 0; max-width: 300px; }
+.side-figure figcaption { margin-top: 12px; font-weight: 700; line-height: 1.45; }

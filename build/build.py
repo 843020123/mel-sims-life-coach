@@ -174,7 +174,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=40">
+<link rel="stylesheet" href="css/style.css?v=41">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=11" defer></script>
 </head>
@@ -732,7 +732,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 
 <section class="section section--white">
   <div class="wrap split">
-    <div class="side stack"><h2>Does this sound like your child?</h2><img class="side-photo" src="images/kids-smiling.jpg" alt="A smiling girl with a fringe and a turquoise T-shirt" width="720" height="900" loading="lazy"></div>
+    <div class="side stack"><h2>Does this sound like your child?</h2><figure class="side-figure"><img class="side-photo" src="images/kids-smiling.jpg" alt="Mel as a girl, smiling, with a fringe and a turquoise T-shirt" width="720" height="900" loading="lazy"><figcaption>Me as a girl. Nobody knew I was Neurodivergent, including me.</figcaption></figure></div>
     <div class="main stack">
       <ul class="ticks">
         <li>Few friends, or overlooked when it comes to parties and social events</li>
