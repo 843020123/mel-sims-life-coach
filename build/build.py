@@ -918,7 +918,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
       <p class="pill">Perimenopause · Menopause · ADHD · Autism</p>
       <h1>When the coping strategies that always worked suddenly stop</h1>
       <p class="lead">Many women only discover they're Neurodivergent in midlife. Life can suddenly feel much harder, with brain fog, overwhelm, big emotions and burnout.</p>
-      <p class="lead">As oestrogen drops, dopamine can too. That affects your executive functioning, so memory, organisation, prioritising and time management can all become harder.</p>
+      <p class="lead">As oestrogen drops, dopamine can too. That affects your Executive Functioning, so Memory, Organisation, Prioritising and Time Management can all become harder.</p>
       <p class="lead"><strong>You're not imagining it, and you're not failing.</strong></p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
