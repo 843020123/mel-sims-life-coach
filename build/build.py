@@ -703,6 +703,16 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   </div>
 </section>
 
+<section class="section section--white" style="padding-top:0">
+  <div class="wrap">
+    <figure class="quote quote--light" style="background:var(--ground);padding:36px">
+      <blockquote><p style="font-size:24px;font-weight:700">“I regularly check in on how my spoons are doing.”</p></blockquote>
+      <figcaption>Mel</figcaption>
+      <p><strong>What are spoons?</strong> They're a way of describing your energy, from Christine Miserandino's “Spoon Theory”. You start the day with a certain number, and everything you do uses some up. When they're gone, you need to rest.</p>
+    </figure>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap grid2">
     <div class="card card--line">
