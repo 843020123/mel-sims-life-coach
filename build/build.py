@@ -116,7 +116,6 @@ CRUMB = {
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
     'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a Doctor, so please talk to your GP about symptoms'],
-    'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
     'events.html': ['Neurodiversity Celebration Week: 15 to 19 March 2027', 'World Autism Acceptance Month: April', 'ADHD Awareness Month: October'],
 }
 
