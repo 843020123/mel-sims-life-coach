@@ -862,16 +862,18 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 </section>
 
 <section class="section section--white">
-  <div class="wrap split">
-    <div class="side stack"><h2>Does this sound like your child?</h2></div>
-    <div class="main stack">
+  <div class="wrap stack" style="gap:32px">
+    <h2>Does this sound like your child?</h2>
+    <div class="grid2">
+      <div class="card card--sage">
       <ul class="ticks">
         <li>Few friends, or overlooked when it comes to parties and social events</li>
         <li>Can't focus at school, or often in trouble because of big emotions — without understanding what went wrong</li>
         <li>Perfectionism, people pleasing, giving up, or struggling with criticism and fear of rejection</li>
         <li>A daughter who seems dreamy, well behaved and bright, but can't regulate her emotions — ND girls often go under the radar</li>
       </ul>
-      <p class="muted">I don't Coach children to sit still, stop fidgeting or keep tidier rooms.</p>
+      <p style="font-weight:700;margin-top:8px">I don't Coach children to sit still, stop fidgeting or keep tidier rooms.</p>
+      </div>
       <figure class="quote quote--light" style="background:var(--butter)">{STARS}
         <blockquote><p style="font-size:19px">“{GOOGLE_KIDS[0][2]}”</p></blockquote>
         <figcaption>{GOOGLE_KIDS[0][0]} · Google review · {GOOGLE_KIDS[0][1]}</figcaption>
@@ -883,17 +885,17 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 <section class="section">
   <div class="wrap grid3">
     <div class="card card--sage"><h3>1:1 Coaching</h3><p>Email me through the contact page with an overview of the situation and the outcomes you'd like.</p></div>
-    <div class="card card--lilac"><h3>For parents</h3><p>Neurodivergence is genetic. Unmask in front of them, talk about emotions and show them how to treat yourself with compassion.</p></div>
-    <div class="card card--peach"><h3>For schools</h3><p>Sessions for pupils, parents or staff on self-esteem, rejection sensitivity, imposter syndrome, perfectionism and masking.</p></div>
+    <div class="card card--lilac"><h3>For Parents</h3><p>Neurodivergence is genetic. Unmask in front of them, talk about emotions and show them how to treat yourself with compassion.</p></div>
+    <div class="card card--peach"><h3>For Schools</h3><p>Sessions for pupils, parents or staff on self-esteem, rejection sensitivity, imposter syndrome, perfectionism and masking.</p></div>
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for parents.</strong> Mel's picks include Different Minds and Can't Not Won't.</span><span class="more">See the books →</span></a></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for Parents.</strong> Mel's picks include Different Minds and Can't Not Won't.</span><span class="more">See the books →</span></a></div></section>
 
 <section class="section section--white">
   <div class="wrap stack" style="gap:32px">
-    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What parents say</h2>{RATING}</div>
-    <div class="grid2">{review_cards([GOOGLE_KIDS[1], GOOGLE[2]], light=True)}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What Parents Say</h2>{RATING}</div>
+    <div class="grid2">{review_cards([GOOGLE_KIDS[1]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--lilac)"')}{review_cards([GOOGLE[2]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--peach)"')}</div>
   </div>
 </section>
 
