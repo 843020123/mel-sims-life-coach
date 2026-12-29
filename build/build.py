@@ -894,7 +894,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
   </div>
 </section>
 
-{cta(title='Parenting is exhausting work', text='Let 1:1 Coaching make it easier for everyone. Start with a free discovery call.')}''')
+{cta(title='Parenting can be exhausting work', text='Let 1:1 Coaching make it easier for everyone. Start with a free discovery call.')}''')
 
 
 # ---------------- Menopause ----------------
