@@ -21,7 +21,7 @@ SERVICES = [
     ('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD'),
     ('workplace.html', 'Workplace &amp; Access to Work'),
     ('couples.html', 'Neurodivergent couples'),
-    ('kids.html', 'ADHD coaching for kids'),
+    ('kids.html', 'ADHD Coaching for kids'),
     ('menopause.html', 'Menopause &amp; your ND brain'),
 ]
 
@@ -87,7 +87,7 @@ FOOTER = f'''<footer class="site-footer">
 
 
 def cta(dark=False, title='Not sure where to start?',
-        text="Book a free 20-minute call. We'll talk about what's going on and whether coaching could help."):
+        text="Book a free 20-minute call. We'll talk about what's going on and whether Coaching could help."):
     cls = 'cta-band--dark' if dark else 'cta-band--coral'
     btn = 'btn--coral' if dark else 'btn--dark'
     return f'''<section class="section" style="padding-top:0">
@@ -106,14 +106,14 @@ def cta(dark=False, title='Not sure where to start?',
 
 CRUMB = {
     'about.html': 'About Mel', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
-    'couples.html': 'Couples coaching', 'kids.html': 'Coaching for kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
+    'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
     'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND brain',
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
-    'adhd-autism-audhd.html': ['One-to-one coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
-    'workplace.html': ['Training, coaching and co-coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
-    'kids.html': ['One-to-one coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
+    'adhd-autism-audhd.html': ['One-to-one Coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
+    'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
+    'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
     'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Art group in Sway and paddleboarding socials', 'Talks for schools, colleges and workplaces'],
 }
@@ -160,7 +160,7 @@ def page(filename, title, description, body):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="claude:search" content="A multi-page website for an ADHD, Autism and AuDHD life coach in Lymington, Hampshire. Visitors read about coaching for adults, couples, children and workplaces, see pricing, events and client reviews, and book a free discovery call. Calm sage, lilac and coral cards with large readable type.">
+<meta name="claude:search" content="A multi-page website for an ADHD, Autism and AuDHD life Coach in Lymington, Hampshire. Visitors read about Coaching for adults, couples, children and workplaces, see pricing, events and client reviews, and book a free discovery call. Calm sage, lilac and coral cards with large readable type.">
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
@@ -200,10 +200,10 @@ def icon(name):
 
 
 SERVICE_CARDS = f'''<div class="grid5">
-  <a class="card card--sage" href="adhd-autism-audhd.html">{icon('person')}<h3>ADHD, Autism &amp; AuDHD</h3><p>One-to-one coaching for adults and teens — overwhelm, masking, RSD, burnout and self-trust.</p><span class="more">Learn more →</span></a>
+  <a class="card card--sage" href="adhd-autism-audhd.html">{icon('person')}<h3>ADHD, Autism &amp; AuDHD</h3><p>One-to-one Coaching for adults and teens — overwhelm, masking, RSD, burnout and self-trust.</p><span class="more">Learn more →</span></a>
   <a class="card card--lilac" href="workplace.html">{icon('case')}<h3>Workplace &amp; Access to Work</h3><p>Workplace Strategy Coaching for employees, managers and organisations. Access to Work supplier.</p><span class="more">Learn more →</span></a>
-  <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent couples</h3><p>When one or both of you are neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
-  <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD coaching for kids</h3><p>Gentle coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
+  <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent couples</h3><p>When one or both of you are Neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
+  <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD Coaching for kids</h3><p>Gentle Coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
   <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND brain</h3><p>When perimenopause makes ADHD and Autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
 </div>'''
 
@@ -362,7 +362,7 @@ def book_card(b):
     </article>"""
 
 
-def books_section(white=False, only=None, intro='Books Mel recommends to clients, families and anyone curious about neurodivergence.', heading=True):
+def books_section(white=False, only=None, intro='Books Mel recommends to clients, families and anyone curious about Neurodivergence.', heading=True):
     cls = 'section section--white' if white else 'section'
     cards = ''.join(book_card(b) for b in BOOKS if not only or b['key'] in only)
     pad = '' if heading else ' style="padding-top:0"'
@@ -396,11 +396,11 @@ page('index.html',
     <div class="hero-text hero-rest stack">
       <div class="btn-row" style="padding-top:8px">
         <a class="btn btn--dark" href="contact.html">Book your free 20-min call</a>
-        <a class="btn btn--outline" href="#coaching">Find the right coaching</a>
+        <a class="btn btn--outline" href="#coaching">Find the right Coaching</a>
       </div>
-      <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ coaching hours</p>
+      <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ Coaching hours</p>
       <div class="story">
-        <p><strong>I want to help other people avoid what I went through: internalising the shame.</strong> Grief and relief will appear when you realise how hard it has been. As a non-judgemental fellow neurodivergent, I will support you to lose that feeling in the pit of your stomach.</p>
+        <p><strong>I want to help other people avoid what I went through: internalising the shame.</strong> Grief and relief will appear when you realise how hard it has been. As a non-judgemental fellow Neurodivergent, I will support you to lose that feeling in the pit of your stomach.</p>
         <p>I have helped hundreds of adults, teens, parents and couples, as well as HR departments, understand how our brains do not have to hijack our happiness and make things hard.</p>
       </div>
       <p class="lead">I was diagnosed with ADHD at 48, during perimenopause and Covid. Until then, I didn’t know that RSD (Rejection Sensitive Dysphoria) was why I had become a people-pleaser, always masking and regularly burning out, from the age of 13.</p>
@@ -451,7 +451,7 @@ page('index.html',
     <div class="card card--lilac">
       <p class="eyebrow">Watch</p>
       <h3 style="font-size:28px">Talks and videos</h3>
-      <p>Honest talks about the emotions of being neurodivergent, plus short videos on unmasking, boundaries and taming the inner critic.</p>
+      <p>Honest talks about the emotions of being Neurodivergent, plus short videos on unmasking, boundaries and taming the inner critic.</p>
       <div class="btn-row" style="gap:20px;margin-top:8px;font-weight:700"><p>{ext(TALK, 'Watch my talk →')}</p><p>{ext(YOUTUBE, 'YouTube channel →')}</p></div></div>
     </div>
   </div>
@@ -463,7 +463,7 @@ page('index.html',
 
 # ---------------- About ----------------
 page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
-     'Mel Sims was diagnosed with ADHD at 48. An ICF Associate Certified Coach with 1,300+ hours of coaching, she works with all ages, couples and organisations.',
+     'Mel Sims was diagnosed with ADHD at 48. An ICF Associate Certified Coach with 1,300+ hours of Coaching, she works with all ages, couples and organisations.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="media headshot"><img src="images/mel-portrait.jpg" alt="Mel Sims smiling" width="832" height="1040"></div>
@@ -471,7 +471,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
       <p class="eyebrow muted">About Mel</p>
       <h1>I spent 48 years not knowing why my brain and nervous system worked differently</h1>
       <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. My louder Autistic traits mean I can identify as AuDHD.</p>
-      <p>I had always felt different — but I was successful and popular, so how could I moan? And what words would even help me explain it? I didn't know anyone else like me, or have anything to read. Thank goodness this can be different nowadays, with neurodivergent people talking about their experiences.</p>
+      <p>I had always felt different — but I was successful and popular, so how could I moan? And what words would even help me explain it? I didn't know anyone else like me, or have anything to read. Thank goodness this can be different nowadays, with Neurodivergent people talking about their experiences.</p>
       <p>I wish I had known years ago, rather than feeling ‘off’, thinking I was useless at life admin and relationships, and hiding my shame. It turns out I was ADHD, with so many great skills, but being in the dark means you only focus on your flaws.</p>
       <p>Perhaps you've tried CBT or counselling and still feel something is missing, or you found it hard to explain how you felt in certain situations. I also wanted someone to tell me about their own experiences, so I didn't feel so weird and isolated.</p>
       <p>Counselling can be really valuable. Coaching is just different: it's more about working towards a goal than going over the past. My goal would have been to have the Inside and Outside me match.</p>
@@ -482,10 +482,10 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
 
 <section class="section section--white">
   <div class="wrap grid4">
-    <div class="card card--sage stat"><strong>1,300+</strong><span>hours of coaching, hundreds of clients</span></div>
+    <div class="card card--sage stat"><strong>1,300+</strong><span>hours of Coaching, hundreds of clients</span></div>
     <div class="card card--lilac stat"><strong>ICF</strong><span>Associate Certified Coach — the International Gold Standard in Coaching</span></div>
-    <div class="card card--peach stat"><strong>9 – 70</strong><span>years old: I coach people of all ages</span></div>
-    <div class="card card--butter stat"><strong>Access to Work</strong><span>I’m a supplier, so your coaching could be funded</span></div>
+    <div class="card card--peach stat"><strong>9 – 70</strong><span>years old: I Coach people of all ages</span></div>
+    <div class="card card--butter stat"><strong>Access to Work</strong><span>I’m a supplier, so your Coaching could be funded</span></div>
   </div>
 </section>
 
@@ -498,15 +498,15 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
     <div class="grid3">
       <div class="card card--sage story-card">
         <img src="images/mel-school.jpg" alt="Mel as a girl in her red school jumper" width="520" height="650" loading="lazy">
-        <div class="stack-sm"><h3>The good girl</h3><p>I was a confident A-grade pupil, always wanting to please my teachers, but sensitive and awkward at friendships. I disliked groups, small talk and shopping, plus I had a high sensory profile. I liked maths and nature, and was a bookworm.</p><p>Like so many neurodivergent girls, I got bullied, and my first burnout was at 13. The RSD (Rejection Sensitive Dysphoria) feelings were debilitating.</p></div>
+        <div class="stack-sm"><h3>The good girl</h3><p>I was a confident A-grade pupil, always wanting to please my teachers, but sensitive and awkward at friendships. I disliked groups, small talk and shopping, plus I had a high sensory profile. I liked maths and nature, and was a bookworm.</p><p>Like so many Neurodivergent girls, I got bullied, and my first burnout was at 13. The RSD (Rejection Sensitive Dysphoria) feelings were debilitating.</p></div>
       </div>
       <div class="card card--lilac story-card">
         <img src="images/mel-younger.jpg" alt="Mel as a young woman, outdoors in an orange headband" width="520" height="650" loading="lazy">
-        <div class="stack-sm"><h3>The party girl</h3><p>It all fell apart at sixth form and university: body image, boy dopamine, open-ended deadlines, life admin difficulties and booze numbing.</p><p>But my saving grace was foreign languages. Thanks to pattern recognition, I learnt quickly and moved to Spain where, still undiagnosed, my Inside and Outside matched for the first time. Like so many neurodivergent people, I feel safe when I’m travelling.</p></div>
+        <div class="stack-sm"><h3>The party girl</h3><p>It all fell apart at sixth form and university: body image, boy dopamine, open-ended deadlines, life admin difficulties and booze numbing.</p><p>But my saving grace was foreign languages. Thanks to pattern recognition, I learnt quickly and moved to Spain where, still undiagnosed, my Inside and Outside matched for the first time. Like so many Neurodivergent people, I feel safe when I’m travelling.</p></div>
       </div>
       <div class="card card--peach story-card">
         <img src="images/mel-black-and-white.jpg" alt="Mel in a black and white portrait" width="214" height="267" loading="lazy">
-        <div class="stack-sm"><h3>The boss</h3><p>I was a media buyer at London ad agencies, then directed an agency group and large teams. On the outside I was the boss. Inside I was masking, exhausted and burning out.</p><p>In my 40s I opened an under-5s barn with a baby in tow, until Covid ended that. I then threw myself into creating a low-alcohol gin brand. Like many neurodivergent people, I’m a natural entrepreneur.</p></div>
+        <div class="stack-sm"><h3>The boss</h3><p>I was a media buyer at London ad agencies, then directed an agency group and large teams. On the outside I was the boss. Inside I was masking, exhausted and burning out.</p><p>In my 40s I opened an under-5s barn with a baby in tow, until Covid ended that. I then threw myself into creating a low-alcohol gin brand. Like many Neurodivergent people, I’m a natural entrepreneur.</p></div>
       </div>
     </div>
   </div>
@@ -529,13 +529,13 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
 
 # ---------------- ADHD / Autism / AuDHD ----------------
 page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
-     'One-to-one ADHD, Autism and AuDHD coaching for adults and teenagers, diagnosed or not. Emotions first, with an ICF coach who has lived experience.',
+     'One-to-one ADHD, Autism and AuDHD Coaching for adults and teenagers, diagnosed or not. Emotions first, with an ICF Coach who has lived experience.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
-      <p class="pill">ADHD · Autism · AuDHD coaching</p>
+      <p class="pill">ADHD · Autism · AuDHD Coaching</p>
       <h1>Time to rest now and take the mask off — you are not broken</h1>
-      <p class="lead">Coaching someone who is neurodivergent needs a qualified coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side.</p>
+      <p class="lead">Coaching someone who is Neurodivergent needs a qualified Coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
     </div>
     <div class="media"><img src="images/mel-smiling.jpg" alt="Mel Sims" width="372" height="248" style="aspect-ratio:3/2;border-radius:32px;object-position:50% 35%"></div>
@@ -578,7 +578,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
         <h3>Try the feelings wheel</h3>
         <p>Choose the feeling that's closest to how you feel right now — then narrow it down.</p>
       </div>
-      <p class="muted" style="font-size:15px">Inspired by Gloria Willcox's Feelings Wheel (1982), with extra feelings that often come up for neurodivergent people.</p>
+      <p class="muted" style="font-size:15px">Inspired by Gloria Willcox's Feelings Wheel (1982), with extra feelings that often come up for Neurodivergent people.</p>
     </div>
   </div>
 </section>
@@ -588,11 +588,11 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
     <div class="side"><h2>In my own words</h2></div>
     <div class="main stack">
       <figure class="quote quote--light" style="background:var(--ground);padding:36px">
-        <blockquote><p style="font-size:19px">“I always felt different, so without the words to describe my ADHD, I over-compensated at school, university, work, with friends and in relationships. I burnt out. I was so very tired of masking until I realised I was neurodiverse at 48. Now I have come home to myself and it feels amazing. I sit with my feelings unmasked. You can too.”</p></blockquote>
+        <blockquote><p style="font-size:19px">“I always felt different, so without the words to describe my ADHD, I over-compensated at school, university, work, with friends and in relationships. I burnt out. I was so very tired of masking until I realised I was Neurodiverse at 48. Now I have come home to myself and it feels amazing. I sit with my feelings unmasked. You can too.”</p></blockquote>
         <figcaption>Mel</figcaption>
       </figure>
       <p>In our sessions we look at the expectations you live by (are they even yours?), your values, behaviour, interactions and self-beliefs — and what's holding you back from how you'd like to feel. You'll learn self-compassion and stop resisting or over-compensating for who you are.</p>
-      <p style="font-weight:700">{ext(TALK, 'Watch my talk on the emotions of being neurodivergent →')}</p>
+      <p style="font-weight:700">{ext(TALK, 'Watch my talk on the emotions of being Neurodivergent →')}</p>
     </div>
   </div>
 </section>
@@ -601,13 +601,13 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
 
 # ---------------- Workplace ----------------
 page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
-     'Neurodiversity coaching and training for employers, managers and employees, including Access to Work Workplace Strategy Coaching.',
+     'Neurodiversity Coaching and training for employers, managers and employees, including Access to Work Workplace Strategy Coaching.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
       <p class="pill">Corporate · Access to Work</p>
-      <h1>Help neurodivergent talent thrive — not quietly burn out.</h1>
-      <p class="lead">Around 1 in 5 adults is thought to be neurodivergent, so most teams include ND people — whether anyone knows it or not. The Equality Act 2010 means reasonable adjustments are often a legal duty once managers are aware of neurodivergent struggles.</p>
+      <h1>Help Neurodivergent talent thrive — not quietly burn out.</h1>
+      <p class="lead">Around 1 in 5 adults is thought to be Neurodivergent, so most teams include ND people — whether anyone knows it or not. The Equality Act 2010 means reasonable adjustments are often a legal duty once managers are aware of Neurodivergent struggles.</p>
       <div class="btn-row"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Workplace%20coaching%20enquiry">Email Mel about your team</a>{ext(ATW, 'Check Access to Work eligibility', 'btn btn--outline')}</div>
     </div>
     <div class="media" style="flex:0 1 300px"><img src="images/access-to-work.jpeg" alt="Access to Work — making work possible" width="300" height="300" style="aspect-ratio:1/1;border-radius:24px"></div>
@@ -628,9 +628,9 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 <section class="section">
   <div class="wrap grid3">
-    <div class="card card--line"><p class="eyebrow">For managers &amp; teams</p><h3>Online seminar training</h3><p>How a neurodivergent brain works, and how to get the best from ND colleagues.</p></div>
-    <div class="card card--line"><p class="eyebrow">For employees</p><h3>Workplace Strategy Coaching</h3><p>One-to-one coaching, often funded through Access to Work or training budgets.</p></div>
-    <div class="card card--line"><p class="eyebrow">Together</p><h3>Co-coaching</h3><p>Sessions with the employee and their line manager, so the working situation improves for both.</p></div>
+    <div class="card card--line"><p class="eyebrow">For managers &amp; teams</p><h3>Online seminar training</h3><p>How a Neurodivergent brain works, and how to get the best from ND colleagues.</p></div>
+    <div class="card card--line"><p class="eyebrow">For employees</p><h3>Workplace Strategy Coaching</h3><p>One-to-one Coaching, often funded through Access to Work or training budgets.</p></div>
+    <div class="card card--line"><p class="eyebrow">Together</p><h3>Co-Coaching</h3><p>Sessions with the employee and their line manager, so the working situation improves for both.</p></div>
   </div>
 </section>
 
@@ -649,13 +649,13 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 # ---------------- Couples ----------------
 page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
-     'Coaching for couples where one or both partners are neurodivergent — ADHD, Autism or AuDHD. In person in Lymington or by video.',
+     'Coaching for couples where one or both partners are Neurodivergent — ADHD, Autism or AuDHD. In person in Lymington or by video.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
-      <p class="pill">Neurodivergent couples coaching</p>
+      <p class="pill">Neurodivergent couples Coaching</p>
       <h1>Understand each other's brains — and argue less about them.</h1>
-      <p class="lead">For couples where one or both of you are neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
+      <p class="lead">For couples where one or both of you are Neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
     </div>
     <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:50% 50% 32px 32px;object-position:45% 25%"></div>
@@ -665,16 +665,16 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
 <section class="section section--white">
   <div class="wrap grid3">
     <div class="card card--sage"><h3>Emotions first</h3><p>RSD, overwhelm and a flat social battery can look like not caring. We name what's really going on.</p></div>
-    <div class="card card--lilac"><h3>No blame</h3><p>A non-judgemental space for both of you — neurodivergent and neurotypical alike.</p></div>
+    <div class="card card--lilac"><h3>No blame</h3><p>A non-judgemental space for both of you — Neurodivergent and neurotypical alike.</p></div>
     <div class="card card--peach"><h3>Practical changes</h3><p>Agree adjustments at home that work for both brains, not just one.</p></div>
   </div>
 </section>
 
-{cta(title='Start with a free chat', text='Tell me a little about your situation and we\'ll see whether couples coaching could help.')}''')
+{cta(title='Start with a free chat', text='Tell me a little about your situation and we\'ll see whether couples Coaching could help.')}''')
 
 # ---------------- Kids ----------------
 page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
-     'Gentle coaching that helps neurodivergent children understand their emotions and their brains, plus support for parents and schools.',
+     'Gentle Coaching that helps Neurodivergent children understand their emotions and their brains, plus support for parents and schools.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
@@ -702,14 +702,14 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
         <li>Perfectionism, people pleasing, giving up, or struggling with criticism and fear of rejection</li>
         <li>A daughter who seems dreamy, well behaved and bright, but can't regulate her emotions — ND girls often go under the radar</li>
       </ul>
-      <p class="muted">I don't coach children to sit still, stop fidgeting or keep tidier rooms.</p>
+      <p class="muted">I don't Coach children to sit still, stop fidgeting or keep tidier rooms.</p>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap grid3">
-    <div class="card card--sage"><h3>1:1 coaching</h3><p>Email me through the contact page with an overview of the situation and the outcomes you'd like.</p></div>
+    <div class="card card--sage"><h3>1:1 Coaching</h3><p>Email me through the contact page with an overview of the situation and the outcomes you'd like.</p></div>
     <div class="card card--lilac"><h3>For parents</h3><p>Neurodivergence is genetic. Unmask in front of them, talk about emotions and show them how to treat yourself with compassion.</p></div>
     <div class="card card--peach"><h3>For schools</h3><p>Sessions for pupils, parents or staff on self-esteem, rejection sensitivity, imposter syndrome, perfectionism and masking.</p></div>
   </div>
@@ -724,7 +724,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
   </div>
 </section>
 
-{cta(title='Parenting is exhausting work', text='Let 1:1 coaching make it easier for everyone. Start with a free discovery call.')}''')
+{cta(title='Parenting is exhausting work', text='Let 1:1 Coaching make it easier for everyone. Start with a free discovery call.')}''')
 
 
 # ---------------- Menopause ----------------
@@ -736,13 +736,13 @@ KCL = 'https://www.kcl.ac.uk/news/menopausal-difficulties-increase-in-line-with-
 NEWSON = 'https://www.drlouisenewson.co.uk/knowledge/adhd-and-hormones-in-women'
 
 page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching — Mel Sims',
-     'Coaching for neurodivergent women in perimenopause and menopause. Why ADHD and Autistic traits can feel harder in midlife, and how coaching can help alongside medical care.',
+     'Coaching for Neurodivergent women in perimenopause and menopause. Why ADHD and Autistic traits can feel harder in midlife, and how Coaching can help alongside medical care.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
       <p class="pill">Perimenopause · Menopause · ADHD · Autism</p>
       <h1>When the coping strategies that always worked suddenly stop</h1>
-      <p class="lead">Midlife is when many women discover they're neurodivergent — and when those who already know can find everything harder. Brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
+      <p class="lead">Midlife is when many women discover they're Neurodivergent — and when those who already know can find everything harder. Brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
     </div>
     <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:32px;object-position:45% 25%"></div>
@@ -754,9 +754,9 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
     <div class="side stack-sm"><h2>Why it can feel harder now</h2><p class="muted">In plain words, from current research.</p></div>
     <div class="main stack">
       <div class="card card--sage"><h3>Oestrogen and dopamine are linked</h3><p>Oestrogen helps the brain use dopamine, the chemical behind focus, motivation and emotional balance. During perimenopause oestrogen rises and falls unpredictably, then stays low. ADHD brains already run short on dopamine, so attention, memory and emotions can take a bigger hit.</p></div>
-      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and Autism were missed in a lot of girls. Many women only recognise their neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
+      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and Autism were missed in a lot of girls. Many women only recognise their Neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
       <div class="card card--peach"><h3>Autistic traits can intensify</h3><p>Autistic women describe sensory sensitivities, emotional regulation and burnout all becoming more intense during menopause, and research suggests their menopause symptoms are often more severe. Many also say they don't fit into typical menopause groups.</p></div>
-      <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where coaching helps.</p>
+      <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where Coaching helps.</p>
     </div>
   </div>
 </section>
@@ -768,7 +768,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
       <ul class="chips">
         <li style="background:var(--sage)">Brain fog</li><li style="background:var(--sage)">Losing words mid-sentence</li><li style="background:var(--sage)">Forgetting everything</li><li style="background:var(--sage)">Systems that used to work have stopped</li>
         <li style="background:var(--lilac)">Rage and irritability</li><li style="background:var(--lilac)">Feeling “not myself”</li><li style="background:var(--lilac)">Anxiety and low mood</li><li style="background:var(--lilac)">RSD feels louder</li>
-        <li style="background:var(--peach)">Noise, light and clothes are too much</li><li style="background:var(--peach)">Poor sleep</li><li style="background:var(--peach)">Burnout</li><li style="background:var(--peach)">Wondering “am I neurodivergent?”</li>
+        <li style="background:var(--peach)">Noise, light and clothes are too much</li><li style="background:var(--peach)">Poor sleep</li><li style="background:var(--peach)">Burnout</li><li style="background:var(--peach)">Wondering “am I Neurodivergent?”</li>
       </ul>
     </div>
   </div>
@@ -776,7 +776,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
 
 <section class="section section--white">
   <div class="wrap stack" style="gap:40px">
-    <h2>How coaching helps</h2>
+    <h2>How Coaching helps</h2>
     <div class="grid2">
       <div class="card card--line"><h3>Make sense of what's happening</h3><p>Untangle what's ADHD, what's Autism, what's hormones and what's life — so you can stop blaming yourself.</p></div>
       <div class="card card--line"><h3>Emotions first</h3><p>Tools for overwhelm, rage, RSD and the inner critic, and permission to aim for a B minus instead of burning out.</p></div>
@@ -790,7 +790,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
   <div class="wrap split">
     <div class="side stack-sm"><h2>Coaching alongside medical care</h2></div>
     <div class="main stack">
-      <p>I'm a coach, not a doctor. Treatments such as HRT and ADHD medication are for your GP or a menopause specialist to discuss with you, and many women find the two work best together with practical and emotional support.</p>
+      <p>I'm a Coach, not a doctor. Treatments such as HRT and ADHD medication are for your GP or a menopause specialist to discuss with you, and many women find the two work best together with practical and emotional support.</p>
       <ul class="ticks">
         <li>{ext(NHS_MENO, 'NHS: menopause')}</li>
         <li>{ext(ADHD_FOUNDATION, 'ADHD Foundation: ADHD and the perimenopause (guide)')}</li>
@@ -812,17 +812,17 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
   </div>
 </section>
 
-{cta(dark=True, title='You don\'t have to work this out alone', text='Six sessions, in Lymington or on video, with a coach who was diagnosed with ADHD at 48. Start with a free 20-minute call.')}''')
+{cta(dark=True, title='You don\'t have to work this out alone', text='Six sessions, in Lymington or on video, with a Coach who was diagnosed with ADHD at 48. Start with a free 20-minute call.')}''')
 
 
 # ---------------- Books ----------------
 page('books.html', 'Recommended Books on ADHD, Autism, RSD &amp; PDA — Mel Sims',
-     'Books Mel Sims recommends on ADHD, Autism, AuDHD, rejection sensitivity (RSD), PDA and supporting neurodivergent children.',
+     'Books Mel Sims recommends on ADHD, Autism, AuDHD, rejection sensitivity (RSD), PDA and supporting Neurodivergent children.',
      f"""<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
       <p class="pill">Mel’s recommended reading</p>
-      <h1>Books that help neurodivergent brains make sense</h1>
+      <h1>Books that help Neurodivergent brains make sense</h1>
       <p class="lead">The books Mel recommends to clients, parents and anyone wondering “is this me?” — on ADHD, Autism, rejection sensitivity and PDA. Not sure where to start? Ask Mel on your free call.</p>
     </div>
   </div>
@@ -832,13 +832,13 @@ page('books.html', 'Recommended Books on ADHD, Autism, RSD &amp; PDA — Mel Sim
 
 # ---------------- Events ----------------
 page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp; Sway',
-     'Monthly neurodivergent Q&amp;A support group in Lymington, the Different Minds art group in Sway and paddleboarding socials. All ages, diagnosed or not.',
+     'Monthly Neurodivergent Q&amp;A support group in Lymington, the Different Minds art group in Sway and paddleboarding socials. All ages, diagnosed or not.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
       <p class="pill">Events &amp; community</p>
       <h1>Non-judgemental spaces for all ages.</h1>
-      <p class="lead">Curious about neurodiversity — for yourself, your child, your partner, your students or your staff? Come along. Diagnosed or undiagnosed, we share information and grow together.</p>
+      <p class="lead">Curious about Neurodiversity — for yourself, your child, your partner, your students or your staff? Come along. Diagnosed or undiagnosed, we share information and grow together.</p>
       <p class="muted">Follow {ext(INSTAGRAM, '@theadhdhummingbirdcoach')} on Instagram for the next dates.</p>
     </div>
     <div class="media" style="flex:0 1 340px"><img src="images/bbc-solent-nominated.jpg" alt="Nominated — BBC Radio Solent Make a Difference Awards" width="1024" height="1024" style="aspect-ratio:1/1;border-radius:24px"></div>
@@ -848,7 +848,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 <section class="section section--white">
   <div class="wrap grid3">
     <div class="card card--sage"><p class="eyebrow">Monthly · Lymington</p><h3>Q&amp;A support group</h3><p>At Lymington Community Centre. £5 at reception on the day, tea and coffee included. It doesn't matter if you can't stay for the whole session. All proceeds go to the Community Centre charity.</p></div>
-    <div class="card card--lilac"><p class="eyebrow">Sway</p><h3>Different Minds art group</h3><p>A neurodivergent art group at Spud Art, Sway.</p></div>
+    <div class="card card--lilac"><p class="eyebrow">Sway</p><h3>Different Minds art group</h3><p>A Neurodivergent art group at Spud Art, Sway.</p></div>
     <div class="card card--peach"><p class="eyebrow">Random local dates</p><h3>Paddleboarding social</h3><p>{ext(INSTAGRAM, 'Message me on Instagram')} to be added to the list.</p></div>
   </div>
 </section>
@@ -873,7 +873,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 
 # ---------------- Pricing ----------------
 page('pricing.html', 'Pricing — Mel Sims Life Coach',
-     'ADHD, Autism and AuDHD coaching in blocks of 6 sessions: £540 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
+     'ADHD, Autism and AuDHD Coaching in blocks of 6 sessions: £540 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
      f'''<section class="page-hero">
   <div class="wrap centered stack">
     <h1>Simple, upfront pricing</h1>
@@ -910,10 +910,10 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
 <section class="section section--white">
   <div class="wrap split">
     <div class="side card card--lilac">
-      <p class="eyebrow">Funded coaching</p>
+      <p class="eyebrow">Funded Coaching</p>
       <h2 style="font-size:30px">Access to Work</h2>
       <p>Awarded Workplace Strategy funding? I'm a supplier and will match any quotes.</p>
-      <p style="font-weight:700"><a href="workplace.html">About workplace coaching →</a></p>
+      <p style="font-weight:700"><a href="workplace.html">About workplace Coaching →</a></p>
     </div>
     <div class="main stack">
       <h2 style="font-size:36px">Good to know</h2>
@@ -926,7 +926,7 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
 
 # ---------------- Contact ----------------
 page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
-     'Book a free 20-minute discovery call with Mel Sims, ADHD and Autism coach in Lymington and online.',
+     'Book a free 20-minute discovery call with Mel Sims, ADHD and Autism Coach in Lymington and online.',
      f'''<section class="page-hero">
   <div class="wrap" style="align-items:flex-start">
     <div class="text stack" style="flex:1 1 400px">
