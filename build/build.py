@@ -567,7 +567,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
       <p class="lead">Coaching someone who is Neurodivergent needs a qualified Coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side. I get the language. I see you.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
-    <div class="media media--photo"><p class="photo-note">Note my non-perfect plants <span aria-hidden="true">↓</span></p><img src="images/mel-jumper.jpg" alt="Mel Sims smiling, in a patterned jumper" width="450" height="450" style="border-radius:32px;object-position:50% 40%"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/busy-brain.svg" alt="Drawing of a person at a laptop with a busy cloud of thoughts above their head" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 
@@ -831,7 +831,7 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
       <p class="lead">For couples where one or both of you are Neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a></div>
     </div>
-    <div class="media"><img src="images/couples-heart.svg" alt="Drawing of two people’s hands holding one red heart together" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px;max-width:480px"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/couples-heart.svg" alt="Drawing of two people’s hands holding one red heart together" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 
