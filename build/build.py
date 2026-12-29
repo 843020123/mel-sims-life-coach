@@ -604,7 +604,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
 
 <section class="section" id="history">
   <div class="wrap"><div class="history-box stack" style="gap:28px">
-    <div class="stack-sm"><h2>A bit of History</h2><p class="lead">What we know about ADHD and Autism keeps changing. These dates show how we are still constantly learning, and how so many of us might have been misdiagnosed with anxiety or depression.</p></div>
+    <div class="stack-sm"><h2>A bit of History</h2><p class="lead">What we know about ADHD and Autism keeps evolving. These dates show how we are still constantly learning, and how so many of us might have been misdiagnosed with anxiety or depression.</p></div>
     <div class="stack-sm dsm-box"><h3>What is the DSM?</h3>
       <p>DSM stands for the Diagnostic and Statistical Manual of Mental Disorders. It's a book written by the American Psychiatric Association. It lists the signs a Doctor or specialist looks for before they give a diagnosis.</p>
       <p>It's updated as understanding grows, and each new version gets a number. The first was DSM-I in 1952. The one used now is DSM-5, from 2013, with a text update in 2022 called DSM-5-TR.</p>
