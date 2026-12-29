@@ -650,3 +650,7 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 .poster img { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--sage); }
 .poster figcaption { padding-top: 24px; }
 .poster figcaption h2 { font-size: 28px; }
+
+/* Keep the menu, long booking button and Reading settings on one line */
+@media (min-width: 1281px) { .nav { gap: 4px 15px; } .nav .btn { padding: 10px 16px; } }
+@media (min-width: 961px) and (max-width: 1100px) { .nav { gap: 4px 11px; font-size: 15px; } .nav .btn { font-size: 15px; padding: 10px 12px; } .nav a, .nav summary { white-space: nowrap; } }

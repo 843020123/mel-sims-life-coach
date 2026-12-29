@@ -115,7 +115,6 @@ CRUMB = {
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
     'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
-    'adhd-autism-audhd.html': ['One-to-one Coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £570, in Lymington or on video'],
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
@@ -183,7 +182,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=48">
+<link rel="stylesheet" href="css/style.css?v=49">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
