@@ -342,12 +342,19 @@ BOOKS = [
         'mel': '', 'why': 'A funny, honest illustrated story of a family navigating school avoidance and PDA, and the systems around it.',
         'post': '', 'colour': '#3E7C6B', 'accent': '#F3EDC8',
     },
+    {
+        'key': 'adhd-body-mind', 'title': 'ADHD Body and Mind', 'subtitle': 'A Compassionate Guide to Rewilding Your Nervous System with Neuroscience, Nutrition, and Gut-Brain Health',
+        'author': 'Dr Miguel Toribio-Mateas', 'meta': 'Jessica Kingsley, 2026',
+        'for': 'Anyone with ADHD who wants to understand how it affects their body as well as their brain',
+        'mel': '', 'why': 'A clinical neuroscientist with ADHD explains how the brain, gut and nervous system work together, with kind and flexible ideas to try.',
+        'post': '', 'colour': '#1E2B57', 'accent': '#FBE3D6',
+    },
 ]
 
 
 def bookshop(q):
     from urllib.parse import quote_plus
-    return 'https://uk.bookshop.org/search?keywords=' + quote_plus(q)
+    return 'https://uk.bookshop.org/search?keywords=' + quote_plus(q.replace('Dr ', ''))
 
 
 def book_card(b):
@@ -535,7 +542,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Eight books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Nine books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
 
 {cta(dark=True, title="Let's have a chat", text='20 minutes, free, no pressure. See if we click.')}''')
 
