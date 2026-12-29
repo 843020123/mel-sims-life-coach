@@ -643,3 +643,9 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 .beat-quote h2 { color: #fff; font-size: clamp(34px, 4vw, 48px); line-height: 1.1; }
 .beat-quote p { color: #fff; font-size: 20px; }
 @media (max-width: 760px) { .beat-quote { padding: 28px 20px; margin-top: 32px; justify-content: flex-start; } .beat-quote > div { flex-basis: 100%; } }
+
+/* Events page: posters with the details typed underneath */
+.poster { margin: 0; }
+.poster img { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--sage); }
+.poster figcaption { padding-top: 24px; }
+.poster figcaption h2 { font-size: 28px; }

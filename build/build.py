@@ -119,7 +119,7 @@ SUMMARIES = {
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
-    'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Different Minds art group in Sway', 'Talks for schools, colleges and workplaces'],
+    'events.html': ['Monthly Q&amp;A support group in Lymington, no booking required, £5 on the door', 'Different Minds art group in Sway', 'Talks for schools, colleges and workplaces'],
 }
 
 
@@ -179,7 +179,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=46">
+<link rel="stylesheet" href="css/style.css?v=47">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -1016,8 +1016,22 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 
 <section class="section section--white">
   <div class="wrap grid2">
-    <div class="card card--sage"><p class="eyebrow">Monthly · Lymington</p><h3>Q&amp;A support group</h3><p>At Lymington Community Centre. £5 at reception on the day, tea and coffee included. It doesn't matter if you can't stay for the whole session. All proceeds go to the Community Centre charity.</p></div>
-    <div class="card card--lilac"><p class="eyebrow">Sway</p><h3>Different Minds art group</h3><p>A Neurodivergent art group at Spud Art, Sway.</p></div>
+    <figure class="poster">
+      <a href="images/poster-support-group.jpg" aria-label="Open the Neurodiversity support group poster full size"><img src="images/poster-support-group.jpg" alt="Poster for the monthly Neurodiversity support group with Mel Sims at Lymington Community Centre. Details are below." width="1200" height="1697" loading="lazy"></a>
+      <figcaption class="stack-sm"><h2>Neurodiversity support group</h2>
+        <p><strong>Next one:</strong> Tuesday 26 January 2027, 6.30pm to 8pm</p>
+        <p><strong>Where:</strong> McLellan, Lymington Community Centre, New Street, SO41 9BQ</p>
+        <p><strong>Cost:</strong> £5 on the day, including refreshments. All proceeds go to the Community Centre.</p>
+        <p><strong>No booking required.</strong> It doesn't matter if you can't stay for the whole session.</p></figcaption>
+    </figure>
+    <figure class="poster">
+      <a href="images/poster-different-minds.jpg" aria-label="Open the Different Minds art group poster full size"><img src="images/poster-different-minds.jpg" alt="Poster for Different Minds, a Neurodivergent art group with Mel Sims and Jane Corner at spudWORKS in Sway. Details are below." width="1200" height="1697" loading="lazy"></a>
+      <figcaption class="stack-sm"><h2>Different Minds art group</h2>
+        <p><strong>When:</strong> monthly on Mondays, 6pm to 7.30pm</p>
+        <p><strong>Where:</strong> spudWORKS, Station Road, Sway, SO41 6BA</p>
+        <p><strong>Cost:</strong> £40 for 4 sessions. No experience needed.</p>
+        <p style="font-weight:700">{ext('https://www.spud.org.uk/different-minds', 'Art group page on the spud website →')}</p></figcaption>
+    </figure>
   </div>
 </section>
 
