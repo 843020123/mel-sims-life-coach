@@ -176,7 +176,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=54">
+<link rel="stylesheet" href="css/style.css?v=55">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -397,6 +397,26 @@ def books_section(white=False, only=None, intro='Books Mel recommends to clients
   </div>
 </section>"""
 
+def old_new(extra=''):
+    """Old and new ways of thinking about Neurodivergence. Used on The Emotional Brain and The Physical Body."""
+    sv = '<svg width="52" height="52" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    head = sv + '<path d="M18 43v-7h-4c-3 0-4-2-4-5v-4l-4-2 4-7C10 9 17 5 25 5c10 0 17 7 17 16 0 6-3 10-7 13v9"/><path d="M20 20c0-4 3-6 6-6s6 2 6 6-6 4-6 9M26 33v.1"/></svg>'
+    body = sv + '<circle cx="24" cy="9" r="5"/><path d="M24 14v17M24 19l-11 7M24 19l11 7M24 31l-7 13M24 31l7 13"/><path d="M6 14c-2 4-2 8 0 12M42 14c2 4 2 8 0 12"/></svg>'
+    return f"""<section class="section section--white" id="old-and-new">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm"><h2>Old thinking, new thinking</h2><p class="lead">Your brain, your emotions and your body are all connected.</p></div>
+    <div class="grid2 old-new">
+      <div class="on-card on-old"><div class="on-head">{head}<div><p>The old way</p><h3>“It's all in your head”</h3></div></div>
+        <ul><li><strong>Only looks at behaviour</strong> and social traits, and forgets the body</li><li><strong>Pain and tiredness are brushed off</strong> as “just anxiety”</li><li><strong>Every symptom is treated separately,</strong> by people who don't talk to each other</li></ul></div>
+      <div class="on-card on-new"><div class="on-head">{body}<div><p>The new way</p><h3>It's your whole nervous system</h3></div></div>
+        <ul><li><strong>Masking and sensory overload</strong> can drain your body as well as your mind</li><li><strong>Long-term stress can show up physically,</strong> and can set off problems like IBS</li><li><strong>Your brain, emotions and body</strong> are looked at together</li></ul></div>
+    </div>{extra}
+  </div>
+</section>
+
+"""
+
+
 # ---------------- Home ----------------
 page('index.html',
      'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington, New Forest &amp; online',
@@ -605,7 +625,7 @@ page('neurodivergence.html', 'The Emotional Brain: Neurodivergent traits and fee
   </div>
 </section>
 
-<section class="section section--white" id="rsd">
+{old_new()}<section class="section section--white" id="rsd">
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm">
       <h2>What can set off RSD?</h2>
@@ -672,7 +692,7 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   </div>
 </section>
 
-<section class="section section--white">
+{old_new()}<section class="section section--white">
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm">
       <h2>What the research shows</h2>
@@ -749,6 +769,8 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
         <li>{ext('https://link.springer.com/doi/10.1186/s13229-023-00565-2', 'University of Cambridge: long-term physical conditions in Autistic people (2023)')}</li>
         <li>{ext('https://pubmed.ncbi.nlm.nih.gov/27664125/', 'Review of physical conditions in adults with ADHD')}</li>
         <li>{ext('https://www.qmul.ac.uk/sbbs/news/items/researchers-uncover-link-between-adhd-and-severe-premenstrual-disorder-in-women.html', 'Queen Mary University of London: ADHD and PMDD (2025)')}</li>
+        <li>{ext('https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/', 'NHS: IBS symptoms and what can set them off, including stress')}</li>
+        <li>{ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC9135388', 'Autistic adults report poorer healthcare than others (study of 4,158 people)')}</li>
       </ul>
     </div>
   </div>
