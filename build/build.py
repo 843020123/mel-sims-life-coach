@@ -389,7 +389,7 @@ page('index.html',
       </div>
       <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ coaching hours</p>
       <div class="story">
-        <p><strong>I want to help other people avoid what I went through: internalising the shame.</strong> There will be grief and relief when you realise how hard it has been, but I will support you, as a non-judgemental fellow neurodivergent.</p>
+        <p><strong>I want to help other people avoid what I went through: internalising the shame.</strong> Grief and relief will appear when you realise how hard it has been, but I will support you, as a non-judgemental fellow neurodivergent, to lose that feeling in the pit of your stomach.</p>
         <p>I have helped hundreds of adults, teens, parents and couples, as well as HR departments, understand how our brains do not have to hijack our happiness and make things hard.</p>
       </div>
       <p class="lead">I was diagnosed with ADHD at 48, during perimenopause and Covid. Until then, I didn’t know that RSD (Rejection Sensitive Dysphoria) was why I had become a people-pleaser, always masking and regularly burning out, from the age of 13.</p>
