@@ -789,8 +789,8 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 <section class="section section--white">
   <div class="wrap split">
-    <div class="side stack-sm"><h2>Simple adjustments that cost little or nothing</h2><p class="muted">Small changes can remove daily barriers for staff with ADHD, Autism, dyslexia, dyspraxia, Tourette's and more.</p></div>
-    <div class="main grid2">
+    <div class="side stack-sm"><h2>Simple adjustments that cost little or nothing</h2><p class="muted">Small changes can remove daily barriers for staff with ADHD, Autism, dyslexia, dyspraxia, Tourette's and more.</p><img src="images/busy-brain.svg" alt="Drawing of a person at a laptop with a busy cloud of thoughts above their head" width="600" height="600" loading="lazy" style="width:100%;max-width:240px;height:auto;border-radius:28px;margin-top:12px"></div>
+    <div class="main grid2" style="align-content:start">
       <div class="card card--sage"><h3>Predictable hours</h3><p>Plan regular shifts in advance and make sure breaks are taken. Shorter shifts can help too.</p></div>
       <div class="card card--lilac"><h3>Protected focus time</h3><p>Block out quiet time each day, with no meetings, calls or messages.</p></div>
       <div class="card card--peach"><h3>Clear communication</h3><p>Follow up chats in writing, with short bullet points, priorities and deadlines.</p></div>
