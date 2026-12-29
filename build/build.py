@@ -392,7 +392,7 @@ page('index.html',
         <p><strong>I want to help other people avoid what I went through.</strong> There will be grief and relief when you realise how hard it has been.</p>
         <p>I have helped hundreds of adults, teens, parents and couples, as well as HR departments, understand how our brains do not have to hijack our happiness and make things hard.</p>
       </div>
-      <p class="lead">I was diagnosed with ADHD at 48, during perimenopause and Covid. I had been to counselling many times, but something was still missing. None of us knew about RSD (Rejection Sensitive Dysphoria), and that was why I had become a people-pleaser, to stay safe and keep up my mask — but I was so tired, with regular burnouts.</p>
+      <p class="lead">I was diagnosed with ADHD at 48, during perimenopause and Covid. Until then, I didn’t know that RSD (Rejection Sensitive Dysphoria) was why I had become a people-pleaser, always masking and regularly burning out.</p>
       <p class="more"><a href="about.html">More about Mel →</a></p>
     </div>
     <div class="hero-media">
