@@ -492,7 +492,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
       </div>
       <div class="card card--lilac story-card">
         <img src="images/mel-younger.jpg" alt="Mel as a young woman, outdoors in an orange headband" width="520" height="650" loading="lazy">
-        <div class="stack-sm"><h3>The party girl</h3><p>It all fell apart at sixth form and university: body image, boy dopamine, open-ended deadlines, life admin difficulties and booze numbing.</p><p>But my saving grace was foreign languages. Thanks to pattern recognition, I learnt quickly and moved to Spain where, still undiagnosed, my Inside and Outside matched for the first time.</p></div>
+        <div class="stack-sm"><h3>The party girl</h3><p>It all fell apart at sixth form and university: body image, boy dopamine, open-ended deadlines, life admin difficulties and booze numbing.</p><p>But my saving grace was foreign languages. Thanks to pattern recognition, I learnt quickly and moved to Spain where, still undiagnosed, my Inside and Outside matched for the first time. Like so many neurodivergent people, I feel safe when I’m travelling.</p></div>
       </div>
       <div class="card card--peach story-card">
         <img src="images/mel-black-and-white.jpg" alt="Mel in a black and white portrait" width="214" height="267" loading="lazy">
