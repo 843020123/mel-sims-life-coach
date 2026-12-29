@@ -532,3 +532,7 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
   .story-card { flex-direction: row; align-items: center; gap: 18px; }
   .story-card img { flex: 0 0 112px; width: 112px; }
 }
+@media (max-width: 600px) {
+  .story-card { flex-direction: column; align-items: flex-start; }
+  .story-card img { flex: none; width: 150px; }
+}
