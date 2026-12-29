@@ -1014,7 +1014,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 
 # ---------------- Pricing ----------------
 page('pricing.html', 'Pricing — Mel Sims Life Coach',
-     'ADHD, Autism and AuDHD Coaching in blocks of 6 sessions: £570 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
+     'ADHD, Autism and AuDHD Coaching in blocks of 6 sessions: £570 daytime 75 min, £870 daytime 120 min, £870 evening 75 min. Free 20-minute discovery call.',
      f'''<section class="page-hero">
   <div class="wrap centered stack">
     <h1>Simple, upfront pricing</h1>
@@ -1040,8 +1040,8 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
     </div>
     <div class="card card--line">
       <h2 style="font-size:24px">Evening · 75 min</h2>
-      <p class="price"><strong>£810</strong><span class="muted">for 6 sessions</span></p>
-      <p class="muted">£135 a session</p>
+      <p class="price"><strong>£870</strong><span class="muted">for 6 sessions</span></p>
+      <p class="muted">£145 a session</p>
       <ul class="ticks"><li>6 × 75-minute sessions after 5pm</li><li>Only 2 evenings a week</li><li>Waiting list — ask about availability</li></ul>
       <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Join the waiting list</a>
     </div>
