@@ -308,11 +308,11 @@ BOOKS = [
         'post': '', 'colour': '#C05A2E', 'accent': '#F3EDC8', 'img': 'images/cover-driven-to-distraction.jpg',
     },
     {
-        'key': 'scattered', 'title': 'Scattered Minds', 'subtitle': 'The Origins and Healing of Attention Deficit Disorder',
-        'author': 'Gabor Maté', 'meta': '1999',
-        'for': 'Anyone wanting to understand the emotional side of ADHD',
-        'mel': '', 'why': 'A compassionate look at how early life and emotions shape ADHD — thoughtful rather than tips-based.',
-        'post': '', 'colour': '#2F6B5E', 'accent': '#DCE8E1', 'img': 'images/cover-scattered-minds.jpg',
+        'key': 'girl-unmasked', 'title': 'Girl Unmasked', 'subtitle': 'How Uncovering My Autism Saved My Life',
+        'author': 'Emily Katy', 'meta': 'Monoray, 2024',
+        'for': 'Autistic women and girls, and the people who love them',
+        'mel': '', 'why': 'Emily’s honest memoir of growing up feeling different, until she found out at 16 that she is Autistic. It covers some very hard times with mental health, so go gently.',
+        'post': '', 'colour': '#2F6B5E', 'accent': '#DCE8E1',
     },
     {
         'key': 'rsd', 'title': 'Why Does Everybody Hate Me?', 'subtitle': 'Living and Loving with Rejection Sensitivity Dysphoria',
@@ -657,7 +657,7 @@ page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims'
   </div>
 </section>
 
-{books_section(only=('untypical', 'scattered', 'rsd', 'women-add'), intro='Four good places to start if you are Neurodivergent, or wondering whether you might be.', more=True)}
+{books_section(only=('untypical', 'girl-unmasked', 'rsd', 'women-add'), intro='Four good places to start if you are Neurodivergent, or wondering whether you might be.', more=True)}
 
 {cta()}''')
 
