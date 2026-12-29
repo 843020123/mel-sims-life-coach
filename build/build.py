@@ -329,10 +329,10 @@ BOOKS = [
         'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6',
     },
     {
-        'key': 'could-try-harder', 'title': 'Could Try Harder', 'subtitle': 'An illustrated journey through an undiagnosed autistic adolescence',
-        'author': 'Eliza Fricker', 'meta': '2026',
-        'for': 'Autistic teenagers, their parents and teachers',
-        'mel': '', 'why': 'An illustrated look back at growing up Autistic without anyone knowing — the masking, the meltdowns and being told to try harder.',
+        'key': 'explaining-audhd', 'title': 'Explaining AuDHD', 'subtitle': 'The Expert-Led Guide to Autism and ADHD Co-concurrence',
+        'author': 'Dr Khurram Sadiq', 'meta': '2025',
+        'for': 'Anyone who is both Autistic and ADHD, or thinks they might be',
+        'mel': '', 'why': 'A consultant psychiatrist explains in plain language what happens when Autism and ADHD overlap, with real-life stories and advice on making sense of a diagnosis.',
         'post': '', 'colour': '#E0A526', 'accent': '#17322D', 'ink': '#17322D',
     },
     {
@@ -885,7 +885,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for parents.</strong> Mel's picks include Different Minds, Can't Not Won't and Could Try Harder.</span><span class="more">See the books →</span></a></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for parents.</strong> Mel's picks include Different Minds and Can't Not Won't.</span><span class="more">See the books →</span></a></div></section>
 
 <section class="section section--white">
   <div class="wrap stack" style="gap:32px">
