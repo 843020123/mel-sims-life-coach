@@ -176,7 +176,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=57">
+<link rel="stylesheet" href="css/style.css?v=58">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -603,10 +603,9 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
 </section>
 
 <section class="section" id="history">
-  <div class="wrap stack" style="gap:32px">
-    <div class="stack-sm"><h2>This is all still relatively new</h2><p class="lead">So there's no need to blame anyone, including yourself, if you were diagnosed late.</p>
-    <p>Until 2013, the main diagnosis guide said you couldn't have both Autism and ADHD.</p></div>
-    <div class="card card--lilac stack-sm dsm-box"><h3>What is the DSM?</h3>
+  <div class="wrap"><div class="history-box stack" style="gap:28px">
+    <div class="stack-sm"><h2>A bit of History</h2><p class="lead">What we know about ADHD and Autism keeps changing. These dates show how we are still constantly learning.</p></div>
+    <div class="stack-sm dsm-box"><h3>What is the DSM?</h3>
       <p>DSM stands for the Diagnostic and Statistical Manual of Mental Disorders. It's a book written by the American Psychiatric Association. It lists the signs a Doctor or specialist looks for before they give a diagnosis.</p>
       <p>It's updated as understanding grows, and each new version gets a number. The first was DSM-I in 1952. The one used now is DSM-5, from 2013, with a text update in 2022 called DSM-5-TR.</p>
       <p>In the UK, specialists use the DSM or a similar guide from the World Health Organization, called the ICD.</p></div>
@@ -626,7 +625,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
     </ol>
     <p class="muted">AuDHD is the everyday word for having both. It isn't a separate diagnosis in the DSM.</p>
     <p class="muted">Where this comes from: {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC5724393', 'history of ADHD')}, {ext('https://blogs.uoregon.edu/autismhistoryproject/?p=211', 'Autism in the DSM')}, {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC11327143/', 'ADHD in adults')}, {ext('https://www.ldonline.org/getting-started/adhd-basics/adults-adhd', 'first adult ADHD studies')}, {ext('https://www.gu.se/en/gnc/adhd-in-girls-an-historical-review-focusing-on-the-1990s', 'ADHD in girls')}, {ext('https://www.nice.org.uk/cg72', 'NICE 2008')}, {ext('https://www.nice.org.uk/guidance/cg142', 'NICE 2012')}, {ext('https://www.thetransmitter.org/spectrum/evolution-autism-diagnosis-explained/', 'the end of Asperger\'s')}, {ext('https://thetransmitter.org/spectrum/dsm-5-guidance-girls-autism-short-savvy', 'Autism in girls')} and {ext('https://bps.org.uk/psychologist/times-they-are-changin', 'Autism and ADHD together')}.</p>
-  </div>
+  </div></div>
 </section>
 
 {cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes.")}''')

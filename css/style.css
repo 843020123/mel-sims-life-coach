@@ -711,3 +711,12 @@ html.calm .review-bar .stars { color: var(--ink); }
 #history .dsm-box p { max-width: none; }
 #history .dates li, #history .dates p { max-width: none; }
 @media (max-width: 640px) { #history .wrap > .dsm-box { margin: 0; width: auto; left: 0; transform: none; } }
+
+/* A bit of History: everything sits in one pink box */
+.history-box { background: #F9DCE3; border-radius: 32px; padding: 44px; }
+.history-box .dsm-box { background: var(--white); border-radius: 20px; padding: 24px 28px; }
+.history-box .muted, .history-box .lead { color: var(--ink); }
+.history-box .dates li { border-left-color: #D9849A; }
+.history-box .dates .tl-now { border-left-color: var(--coral); }
+html.calm .history-box { background: #F3E9EB; }
+@media (max-width: 640px) { .history-box { margin: 0 -20px; padding: 28px 20px; border-radius: 24px; } .history-box .dsm-box { padding: 20px; } }
