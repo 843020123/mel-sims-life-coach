@@ -114,7 +114,7 @@ CRUMB = {
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
-    'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
+    'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a Doctor, so please talk to your GP about symptoms'],
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
     'events.html': ['Neurodiversity Celebration Week: 15 to 19 March 2027', 'World Autism Acceptance Month: April', 'ADHD Awareness Month: October'],
 }
@@ -742,7 +742,7 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   <div class="wrap grid2">
     <div class="card card--line">
       <h2 style="font-size:28px">Talking to your GP</h2>
-      <p>I'm a Coach, not a doctor, and this page can't tell you what is causing your symptoms. Please see your GP about anything new, painful or worrying.</p>
+      <p>I'm a Coach, not a Doctor, and this page can't tell you what is causing your symptoms. Please see your GP about anything new, painful or worrying.</p>
       <p>It can help to write all your symptoms in one list, and to say that you're Neurodivergent or think you might be.</p>
       <p>If you need help urgently, call <a href="tel:111">NHS 111</a>. In an emergency, call <a href="tel:999">999</a>.</p>
     </div>
@@ -964,7 +964,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
   <div class="wrap split">
     <div class="side stack-sm"><h2>Coaching alongside medical care</h2></div>
     <div class="main stack">
-      <p>I'm a Coach, not a doctor. Treatments such as HRT and ADHD medication are for your GP or a menopause specialist to discuss with you, and many women find the two work best together with practical and emotional support.</p>
+      <p>I'm a Coach, not a Doctor. Treatments such as HRT and ADHD medication are for your GP or a menopause specialist to discuss with you, and many women find the two work best together with practical and emotional support.</p>
       <ul class="ticks">
         <li>{ext(NHS_MENO, 'NHS: menopause')}</li>
         <li>{ext(ADHD_FOUNDATION, 'ADHD Foundation: ADHD and the perimenopause (guide)')}</li>
