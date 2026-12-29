@@ -96,7 +96,7 @@ def cta(dark=False, title='Not sure where to start?',
     return f'''<section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="cta-band {cls}">
-      <img class="avatar" src="images/mel-smiling.jpg" alt="Mel Sims" width="120" height="120" loading="lazy">
+      <img class="avatar" src="images/mel-avatar.jpg" alt="Mel Sims" width="120" height="120" loading="lazy">
       <div class="text stack-sm">
         <h2 style="font-size:clamp(28px,3.2vw,40px)">{title}</h2>
         <p class="{'muted' if dark else ''}" style="font-size:19px">{text}</p>

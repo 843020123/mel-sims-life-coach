@@ -28,7 +28,6 @@ Accessibility extras for ADHD and autistic visitors: "In short" summaries, bread
 ## Still to do
 - **Contact form:** sends to Mel's inbox through FormSubmit (formsubmit.co, free, no account), using the private alias set as `FORM_ID` in `build/build.py`, so her email address isn't in the form code.
 - **Couples page:** written from a short summary, as the current page couldn't be read automatically. Worth checking with Mel.
-- **Photos:** `images/mel-smiling.jpg` is small (372 × 248). A larger copy would look sharper.
 - **Menopause page:** check Mel is happy to offer this and that the wording sounds like her.
 - **Book: Could Try Harder** — confirm this is the Eliza Fricker teen book Mel meant. Four books still use drawn covers (`book-cover` in the page); add real cover images to `images/` to replace them.
 - **Instagram:** the home page shows fixed post tiles; a free feed widget (e.g. Behold or LightWidget) can show live posts with photos.
