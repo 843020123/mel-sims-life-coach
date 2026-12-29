@@ -168,7 +168,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=29">
+<link rel="stylesheet" href="css/style.css?v=30">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=10" defer></script>
 </head>
@@ -389,12 +389,11 @@ page('index.html',
       </div>
       <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ coaching hours</p>
       <div class="story">
-        <p><strong>I was diagnosed with ADHD at 48, during perimenopause and Covid.</strong> I had been to counselling many times, but something was still missing. None of us knew about RSD (Rejection Sensitive Dysphoria), and that was why I had become a people-pleaser, to stay safe and keep up my mask — but I was so tired, with regular burnouts.</p>
-        <p>I wish I had known years ago, rather than feeling ‘off’, thinking I was useless at life admin and relationships, and hiding my shame. It turns out I was ADHD, with so many great skills, but being in the dark means you only focus on your flaws.</p>
-        <p>Then over time I noticed so many Autistic traits I thought were quirks, so I consider myself AuDHD.</p>
+        <p><strong>I want to help other people avoid what I went through.</strong> There will be grief and relief when you realise how hard it has been.</p>
+        <p>I have helped hundreds of adults, teens, parents and couples, as well as HR departments, understand how our brains do not have to hijack our happiness and make things hard.</p>
       </div>
-      <p class="lead">I want to help other people avoid what I went through. There will be grief and relief when you realise how hard it has been.</p>
-      <p class="lead">I have helped hundreds of adults, teens, parents and couples, as well as HR departments, understand how our brains do not have to hijack our happiness and make things hard.</p>
+      <p class="lead">I was diagnosed with ADHD at 48, during perimenopause and Covid. I had been to counselling many times, but something was still missing. None of us knew about RSD (Rejection Sensitive Dysphoria), and that was why I had become a people-pleaser, to stay safe and keep up my mask — but I was so tired, with regular burnouts.</p>
+      <p class="more"><a href="about.html">More about Mel →</a></p>
     </div>
     <div class="hero-media">
       <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
@@ -466,6 +465,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
       <h1>I spent 48 years not knowing why my brain and nervous system worked differently</h1>
       <p class="lead">I was diagnosed with ADHD in 2020, through Right to Choose. My louder Autistic traits mean I can identify as AuDHD.</p>
       <p>I had always felt different — but I was successful and popular, so how could I moan? And what words would even help me explain it? I didn't know anyone else like me, or have anything to read. Thank goodness this can be different nowadays, with neurodivergent people talking about their experiences.</p>
+      <p>I wish I had known years ago, rather than feeling ‘off’, thinking I was useless at life admin and relationships, and hiding my shame. It turns out I was ADHD, with so many great skills, but being in the dark means you only focus on your flaws.</p>
       <p>Perhaps you've tried CBT or counselling and still feel something is missing, or you found it hard to explain how you felt in certain situations. I also wanted someone to tell me about their own experiences, so I didn't feel so weird and isolated.</p>
       <p>Counselling can be really valuable. Coaching is just different: it's more about working towards a goal than going over the past. My goal would have been to have the Inside and Outside me match.</p>
       <p>I'm friendly, warm, direct and intuitive. I help people get to that “oh, that's why” moment a lot sooner, because I have gone through it all myself, so I understand our shame and masking.</p>
