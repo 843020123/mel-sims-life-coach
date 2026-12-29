@@ -496,7 +496,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
       </div>
       <div class="card card--peach story-card">
         <img src="images/mel-black-and-white.jpg" alt="Mel in a black and white portrait" width="214" height="267" loading="lazy">
-        <div class="stack-sm"><h3>The boss</h3><p>I was a media buyer at London ad agencies, then directed an agency group and large teams. On the outside I was the boss. Inside I was masking, exhausted and burning out.</p><p>In my 40s I opened an under-5s barn with a baby in tow, until Covid closed it. Very ADHD style, I threw myself into creating a low-alcohol gin brand.</p></div>
+        <div class="stack-sm"><h3>The boss</h3><p>I was a media buyer at London ad agencies, then directed an agency group and large teams. On the outside I was the boss. Inside I was masking, exhausted and burning out.</p><p>In my 40s I opened an under-5s barn with a baby in tow, until Covid ended that. I then threw myself into creating a low-alcohol gin brand. Like many neurodivergent people, I’m a natural entrepreneur.</p></div>
       </div>
     </div>
     <div class="stack-sm" style="max-width:820px">
