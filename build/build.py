@@ -763,6 +763,7 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
       <div class="stack-sm">
         <h2>I will beat any quote you show me</h2>
         <p>Been awarded Access to Work funding? Send me the quote you've been given and I'll beat it.</p>
+        <p style="font-size:16px;color:var(--on-navy-muted)">For like-for-like Coaching, with a written quote.</p>
       </div>
       <a class="btn btn--coral" href="mailto:{EMAIL}?subject=Access%20to%20Work%20quote">Send me your quote</a>
     </div>
@@ -1069,6 +1070,7 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
       <h2 style="font-size:30px">Access to Work</h2>
       <p>Awarded Workplace Strategy funding? I'm a supplier.</p>
       <p style="font-size:24px;line-height:1.3;font-weight:700">I will beat any quote you show me.</p>
+      <p class="muted" style="font-size:16px">For like-for-like Coaching, with a written quote.</p>
       <p style="font-weight:700"><a href="workplace.html">About workplace Coaching →</a></p>
     </div>
     <div class="main stack">
