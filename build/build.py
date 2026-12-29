@@ -77,7 +77,7 @@ FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
     <div class="stack-sm">
       <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
-      <p>ICF Associate Certified Coach · Lymington, Hampshire</p>
+      <p>ICF Associate Certified Coach · Lymington, New Forest, Hampshire</p>
       <p><a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
       <p>© 2027 Mel Sims Life Coach. All rights reserved.</p>
       <p><a href="#main">Back to top ↑</a></p>
@@ -179,7 +179,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=44">
+<link rel="stylesheet" href="css/style.css?v=45">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=11" defer></script>
 </head>
@@ -388,8 +388,8 @@ def books_section(white=False, only=None, intro='Books Mel recommends to clients
 
 # ---------------- Home ----------------
 page('index.html',
-     'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington &amp; online',
-     'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
+     'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington, New Forest &amp; online',
+     'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, New Forest, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
      f'''<section class="hero">
   <div class="wrap">
     <div class="hero-text hero-lead stack">
@@ -1066,8 +1066,8 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
 </section>''')
 
 # ---------------- Contact ----------------
-page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
-     'Book a free 20-minute discovery call with Mel Sims, ADHD and Autism Coach in Lymington and online.',
+page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington, New Forest',
+     'Book a free 20-minute call with Mel Sims, ADHD and Autism Coach in Lymington, New Forest, Hampshire. Easy to reach from Brockenhurst, New Milton, Christchurch, Bournemouth and Southampton, or online.',
      f'''<section class="page-hero">
   <div class="wrap" style="align-items:flex-start">
     <div class="text stack" style="flex:1 1 400px">
@@ -1082,7 +1082,7 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
       <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. Choose email or text in the form, and the call itself can be on video with your camera off if you prefer.</p></details>
       <div class="stack-sm">
         <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
-        <p><strong>Where:</strong> Lymington, Hampshire · video UK &amp; worldwide</p>
+        <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
         <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')}</p>
       </div>
     </div>
@@ -1130,6 +1130,31 @@ page('contact.html', 'Contact Mel Sims — Book a Free 20-Minute Call',
       <p class="form-note">If you get distracted, don't worry — what you've typed is saved on this device until you send it.</p>
       <p class="form-note" id="form-status" role="status"></p>
     </form>
+  </div>
+</section>
+
+<section class="section section--white" id="getting-here">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>ADHD and Autism Coaching in Lymington, New Forest</h2>
+      <p class="lead">I'm based in Lymington, on the outskirts of the New Forest in Hampshire. You can drive, come by train or meet me on video.</p>
+    </div>
+    <div class="travel">
+      <figure class="travel-fig"><svg class="travel-map" viewBox="82 40 640 620" role="img" aria-labelledby="map-title map-desc"><title id="map-title">Drive times to Mel in Lymington</title><desc id="map-desc">Approximate drive times: Brockenhurst 10 minutes, New Milton 15, Christchurch 25, Bournemouth 35 and Southampton 35. The railway links all five through Brockenhurst to Lymington Town.</desc><circle cx="404" cy="352" r="290" fill="#F5F7F4" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><circle cx="404" cy="352" r="218" fill="#EAF1EC" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><circle cx="404" cy="352" r="145" fill="#DCE8E1" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><circle cx="404" cy="352" r="72" fill="#C9DBD0" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><text x="507" y="461" class="m-ring">20 min</text><text x="558" y="512" class="m-ring">30 min</text><text x="609" y="563" class="m-ring">40 min</text><polyline points="523,128 376,285 295,359 225,378 154,393" class="m-rail"/><polyline points="376,285 404,352" class="m-rail"/><rect x="514" y="119" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="523" y="82" text-anchor="middle" class="m-town">Southampton<tspan x="523" dy="24" class="m-min">35 min</tspan></text><rect x="367" y="276" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="358" y="263" text-anchor="end" class="m-town">Brockenhurst<tspan x="358" dy="24" class="m-min">10 min</tspan></text><rect x="286" y="350" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="300" y="397" text-anchor="middle" class="m-town">New Milton<tspan x="300" dy="24" class="m-min">15 min</tspan></text><rect x="216" y="369" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="222" y="334" text-anchor="middle" class="m-town">Christchurch<tspan x="222" dy="24" class="m-min">25 min</tspan></text><rect x="145" y="384" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="156" y="431" text-anchor="middle" class="m-town">Bournemouth<tspan x="156" dy="24" class="m-min">35 min</tspan></text><circle cx="404" cy="352" r="15" fill="#F08A5D" stroke="#0F1A3D" stroke-width="4"/><text x="428" y="356" class="m-home">Lymington</text><text x="250" y="205" text-anchor="middle" class="m-area">New Forest</text><text x="384" y="517" text-anchor="middle" class="m-area m-sea">The Solent</text></svg><figcaption class="muted">Each ring is about 10 minutes further by car. The dashed line is the railway.</figcaption></figure>
+      <div class="stack">
+        <div class="card card--sage">
+          <h3>By car</h3>
+          <ul class="times"><li><span>Brockenhurst</span><strong>about 10 min</strong></li><li><span>New Milton</span><strong>about 15 min</strong></li><li><span>Christchurch</span><strong>about 25 min</strong></li><li><span>Bournemouth</span><strong>about 35 min</strong></li><li><span>Southampton</span><strong>about 35 min</strong></li></ul>
+          <p class="muted">Allow longer in summer and at busy times.</p>
+        </div>
+        <div class="card card--lilac">
+          <h3>By train</h3>
+          <p>I'm a 10-minute walk from <strong>Lymington Town</strong> station.</p>
+          <p>Change at <strong>Brockenhurst</strong>, where the train to Lymington takes about 8 minutes. You can reach Brockenhurst from Southampton Central, New Milton, Christchurch and Bournemouth.</p>
+          <p style="font-weight:700">{ext('https://www.nationalrail.co.uk/', 'Check train times →')}</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>''')
 
