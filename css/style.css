@@ -540,3 +540,16 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
 /* Home page: link from the short story to the About page */
 .hero-text .more { font-weight: 700; order: 6; }
 @media (min-width: 761px) { .hero-text .more { order: 0; } }
+
+/* Home page: "I'm Mel" box in navy, matching Mel's top in the photo */
+.hero-media .float-card { background: #0F1A3D; color: #FFFFFF; }
+@media (max-width: 760px) {
+  .hero-media { background: #0F1A3D; }
+  .hero-media .float-card { background: none; }
+}
+/* Calm colours setting: plain white box with dark text */
+html.calm .hero-media .float-card { background: var(--white); color: var(--ink); border: 2px solid var(--sage); }
+@media (max-width: 760px) {
+  html.calm .hero-media { background: var(--white); border: 2px solid var(--sage); }
+  html.calm .hero-media .float-card { background: none; border: 0; }
+}
