@@ -109,7 +109,7 @@ def cta(dark=False, title='Not sure where to start?',
 
 CRUMB = {
     'about.html': 'About Mel', 'neurodivergence.html': 'Neurodivergence', 'the-physical-body.html': 'The Physical Body', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
-    'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
+    'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for Kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
     'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND brain',
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
