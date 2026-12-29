@@ -142,10 +142,15 @@ def summary_box(filename, body):
     if not pts:
         return ''
     lis = ''.join(f'<li>{p}</li>' for p in pts)
+    extra = ''
+    if filename == 'events.html':  # talk invitation and buttons sit inside the box
+        extra = f"""
+    <p style="margin-top:20px">I talk openly about life with ADHD and other ND traits, how we find it harder to regulate emotions, attention and time — and how we can learn strategies and accept ourselves.</p>
+    <div class="btn-row" style="margin-top:20px"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Talk%20enquiry">Email Mel about a talk</a>{ext(TALK, 'Watch a previous talk', 'btn btn--outline')}</div>"""
     return f"""<section class="in-short-wrap"><div class="wrap">
   <aside class="in-short" aria-label="In short">
     <div class="in-short-head"><h2>In short</h2><span>About {read_minutes(body)} min read</span></div>
-    <ul class="ticks">{lis}</ul>
+    <ul class="ticks">{lis}</ul>{extra}
   </aside>
 </div></section>"""
 
@@ -1033,16 +1038,6 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
         <p><strong>Cost:</strong> £40 for 4 sessions</p>
         <p style="font-weight:700">{ext('https://www.spud.org.uk/different-minds', 'Art group page on the spud website →')}</p></figcaption>
     </figure>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap split">
-    <div class="side"><h2>Talks for your organisation</h2></div>
-    <div class="main stack">
-      <p>I talk openly about life with ADHD and other ND traits, how we find it harder to regulate emotions, attention and time — and how we can learn strategies and accept ourselves.</p>
-      <div class="btn-row"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Talk%20enquiry">Email Mel about a talk</a>{ext(TALK, 'Watch a previous talk', 'btn btn--outline')}</div>
-    </div>
   </div>
 </section>
 
