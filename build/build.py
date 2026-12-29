@@ -871,7 +871,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
         <li><strong>PDA (Persistent Drive for Autonomy):</strong> hates being told what to do, and says “No” to everything when asked</li>
         <li>Few friends, or overlooked when it comes to parties and social events</li>
         <li>Can't focus at school, or often in trouble because of big emotions — without understanding what went wrong</li>
-        <li><strong>RSD (Rejection Sensitive Dysphoria):</strong> struggles with criticism and fears rejection, which can look like perfectionism, people pleasing or giving up</li>
+        <li><strong>RSD (Rejection Sensitive Dysphoria):</strong> struggles with criticism, so tries to avoid it through perfectionism, people pleasing or giving up early</li>
         <li>A daughter who seems dreamy, well behaved and bright, but can't regulate her emotions — ND girls often go under the radar</li>
       </ul>
       <p style="font-weight:700;margin-top:8px">Please note, I don't coach children to sit still, stop fidgeting or keep tidier rooms.</p>
