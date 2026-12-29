@@ -571,7 +571,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
   </div>
 </section>
 
-{cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes. Access to Work grants can help here too.")}''')
+{cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes.")}''')
 
 # ---------------- Neurodivergence ----------------
 page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims',
