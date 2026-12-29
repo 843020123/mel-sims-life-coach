@@ -559,3 +559,19 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 
 /* Home page: photo starts level with the top of the text */
 @media (min-width: 1101px) { .hero .wrap { align-items: flex-start; } }
+
+/* Home page: navy box ends level with the bottom of the photo, with larger writing */
+@media (min-width: 761px) {
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 34%; gap: 28px 36px; align-items: stretch; }
+  .hero-lead { grid-column: 1; grid-row: 1; }
+  .hero-media { grid-column: 2; grid-row: 1; }
+  .hero-rest { grid-column: 1; grid-row: 2; }
+  .hero-media::before { content: ''; display: block; padding-top: 125%; }
+  .hero-media img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+  .intro-card { flex: 1 1 auto; max-width: none; display: flex; flex-direction: column; justify-content: center; }
+}
+@media (min-width: 1101px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr); column-gap: 56px; }
+  .intro-card { font-size: clamp(20px, 1.65vw, 24px); }
+  .intro-card strong { font-size: 40px; }
+}

@@ -168,7 +168,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=34">
+<link rel="stylesheet" href="css/style.css?v=35">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=10" defer></script>
 </head>
@@ -380,7 +380,7 @@ page('index.html',
      'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
      f'''<section class="hero">
   <div class="wrap">
-    <div class="hero-text stack">
+    <div class="hero-text hero-lead stack">
       <h1>Coaching for ADHD, Autistic and AuDHD minds<span class="sub">from someone who gets it</span></h1>
       <div class="intro-card">
         <div class="intro-top">
@@ -389,6 +389,11 @@ page('index.html',
         </div>
         <p>I help those with ADHD &amp; Autism understand themselves and their emotions to live a richer life with more real friends and less overwhelm. In person in Lymington or online.</p>
       </div>
+    </div>
+    <div class="hero-media">
+      <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
+    </div>
+    <div class="hero-text hero-rest stack">
       <div class="btn-row" style="padding-top:8px">
         <a class="btn btn--dark" href="contact.html">Book your free 20-min call</a>
         <a class="btn btn--outline" href="#coaching">Find the right coaching</a>
@@ -400,9 +405,6 @@ page('index.html',
       </div>
       <p class="lead">I was diagnosed with ADHD at 48, during perimenopause and Covid. Until then, I didn’t know that RSD (Rejection Sensitive Dysphoria) was why I had become a people-pleaser, always masking and regularly burning out, from the age of 13.</p>
       <p class="more"><a href="about.html">More about Mel →</a></p>
-    </div>
-    <div class="hero-media">
-      <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
     </div>
   </div>
 </section>
