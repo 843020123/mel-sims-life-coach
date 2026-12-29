@@ -1081,7 +1081,7 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
       <p class="lead">Fill in the form or email me to book your free 20-minute discovery call. The form takes about a minute, and only your name and email are needed.</p>
       <div class="card card--sage">
         <h2 style="font-size:20px">What happens next</h2>
-        <ol style="margin:0;padding-left:22px"><li>I'll get in touch the way you prefer to arrange a time.</li><li>We chat for 20 minutes.</li><li>You decide — no pressure at all.</li></ol>
+        <ol style="margin:0;padding-left:22px"><li>I'll reply by email or text to arrange a time.</li><li>We chat for 20 minutes.</li><li>You decide — no pressure at all.</li></ol>
       </div>
       <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
       <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. Choose email or text in the form, and the call itself can be on video with your camera off if you prefer.</p></details>
@@ -1108,8 +1108,6 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
           <label><input type="checkbox" name="help" value="Access to Work">Access to Work</label>
           <label><input type="checkbox" name="help" value="Couples">Couples</label>
           <label><input type="checkbox" name="help" value="My child">My child</label>
-          <label><input type="checkbox" name="help" value="My organisation">My organisation</label>
-          <label><input type="checkbox" name="help" value="Not sure yet">Not sure yet</label>
         </div>
       </fieldset>
       <fieldset>
@@ -1117,9 +1115,8 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
         <div class="check-chips">
           <label><input type="radio" name="contact_by" value="Email" checked>Email</label>
           <label><input type="radio" name="contact_by" value="Text message">Text message</label>
-          <label><input type="radio" name="contact_by" value="Phone call">Phone call</label>
         </div>
-        <label class="field" style="margin-top:14px">Phone number <span class="hint">Only if you'd like a text or call</span><input type="tel" name="phone" autocomplete="tel"></label>
+        <label class="field" style="margin-top:14px">Phone number <span class="hint">Only if you'd like a text</span><input type="tel" name="phone" autocomplete="tel"></label>
       </fieldset>
       <fieldset>
         <legend>Session preferences <span style="font-weight:400;color:var(--muted)">(optional)</span></legend>
