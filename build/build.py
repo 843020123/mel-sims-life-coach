@@ -877,6 +877,13 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
   </div>
 </section>
 
+<section class="section section--white" style="padding-top:0">
+  <div class="wrap stack" style="gap:32px">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What Parents Say</h2>{RATING}</div>
+    <div class="grid3">{review_cards([GOOGLE_KIDS[0]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--butter)"')}{review_cards([GOOGLE_KIDS[1]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--lilac)"')}{review_cards([GOOGLE[2]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--peach)"')}</div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap grid3">
     <div class="card card--sage"><h3>1:1 Coaching</h3><p>Email me through the contact page with an overview of the situation and the outcomes you'd like.</p></div>
@@ -886,13 +893,6 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 </section>
 
 <section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for Parents.</strong> Mel's picks include Different Minds and Can't Not Won't.</span><span class="more">See the books →</span></a></div></section>
-
-<section class="section section--white">
-  <div class="wrap stack" style="gap:32px">
-    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What Parents Say</h2>{RATING}</div>
-    <div class="grid3">{review_cards([GOOGLE_KIDS[0]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--butter)"')}{review_cards([GOOGLE_KIDS[1]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--lilac)"')}{review_cards([GOOGLE[2]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--peach)"')}</div>
-  </div>
-</section>
 
 {cta(title='Parenting can be exhausting work', text='Let 1:1 Coaching make it easier for everyone. Start with a free discovery call.')}''')
 
