@@ -349,6 +349,13 @@ BOOKS = [
         'mel': '', 'why': 'A clinical neuroscientist with ADHD explains how the brain, gut and nervous system work together, with kind and flexible ideas to try.',
         'post': '', 'colour': '#1E2B57', 'accent': '#FBE3D6',
     },
+    {
+        'key': 'unmasked', 'title': 'Unmasked', 'subtitle': 'The Ultimate Guide to ADHD, Autism and Neurodivergence',
+        'author': 'Ellie Middleton', 'meta': 'Penguin Life, 2023',
+        'for': 'Anyone newly diagnosed, wondering if they are Neurodivergent, or supporting someone who is',
+        'mel': '', 'why': 'Diagnosed with ADHD and Autism at 24, Ellie mixes her own story with friendly guidance on masking, getting a diagnosis, sensory overload and work.',
+        'post': '', 'colour': '#C05A2E', 'accent': '#F3EDC8',
+    },
 ]
 
 
@@ -542,7 +549,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Nine books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Ten books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
 
 {cta(dark=True, title="Let's have a chat", text='20 minutes, free, no pressure. See if we click.')}''')
 
