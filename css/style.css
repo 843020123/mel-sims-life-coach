@@ -591,3 +591,9 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 /* Simple bulleted list inside a card */
 .plain-list { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
 @media (max-width: 760px) { #feelings-wheel { padding-top: 36px; } }
+
+/* ADHD, Autism and AuDHD page: photo stays beside the text on tablets */
+@media (min-width: 761px) {
+  .page-hero .text--beside-photo { flex: 1 1 0; min-width: 0; }
+  .page-hero .media--photo { flex: 0 0 36%; max-width: 440px; }
+}
