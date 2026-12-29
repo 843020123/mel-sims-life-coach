@@ -1066,6 +1066,7 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
 <section class="section section--white">
   <div class="wrap split">
     <div class="side card card--lilac">
+      <img src="images/access-to-work.jpeg" alt="Access to Work — making work possible" width="150" height="150" loading="lazy" style="width:150px;height:150px;border-radius:18px">
       <p class="eyebrow">Funded Coaching</p>
       <h2 style="font-size:30px">Access to Work</h2>
       <p>Awarded Workplace Strategy funding? I'm a supplier.</p>
