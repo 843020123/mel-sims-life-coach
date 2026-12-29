@@ -53,7 +53,7 @@ def header(current):
       </details>
       <details class="nav-dropdown nav-dropdown--about">
         <summary{' style="font-weight:700"' if current in ('about.html', 'neurodivergence.html', 'the-physical-body.html') else ''}>About</summary>
-        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>Neurodivergence</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body</a></div>
+        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>The Emotional Brain</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body</a></div>
       </details>
       <a href="events.html"{cur('events.html')}>Events</a>
       <a href="books.html"{cur('books.html')}>Books</a>
@@ -109,7 +109,7 @@ def cta(dark=False, title='Not sure where to start?',
 
 
 CRUMB = {
-    'about.html': 'About Mel', 'neurodivergence.html': 'Neurodivergence', 'the-physical-body.html': 'The Physical Body', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
+    'about.html': 'About Mel', 'neurodivergence.html': 'The Emotional Brain', 'the-physical-body.html': 'The Physical Body', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
     'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for Kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
     'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND Brain',
 }
@@ -158,7 +158,7 @@ def page(filename, title, description, body):
         body = body[:i] + '\n' + box + body[i:]
     here = lambda f: ' aria-current="page"' if f == filename else ''
     about_links = (f'<nav class="about-links" aria-label="Read more about being Neurodivergent"><span class="ab-label">Read here for more on</span>'
-                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>Being Neurodivergent<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
+                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>The Emotional Brain<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
     body = f'<div class="wrap top-row">{crumbs(filename)}{about_links}</div>\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
@@ -585,12 +585,12 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
 {cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes.")}''')
 
 # ---------------- Neurodivergence ----------------
-page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims',
+page('neurodivergence.html', 'The Emotional Brain: Neurodivergent traits and feelings — Mel Sims',
      'Does any of this sound familiar? Common ADHD, Autism and AuDHD traits, an interactive feelings wheel, and Mel’s own words on being Neurodivergent.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
-      <p class="pill">About Neurodivergence</p>
+      <p class="pill">The Emotional Brain</p>
       <div class="card stack-sm" style="background:var(--navy);color:#fff">
         <p class="lead" style="color:#fff">Being Neurodivergent affects our entire central nervous system, which includes our brain, and affects our body.</p>
         <p><a href="the-physical-body.html" style="color:#fff;font-weight:700">Read more about The Physical Body →</a></p>
