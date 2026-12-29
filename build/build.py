@@ -51,8 +51,8 @@ def header(current):
         <div class="menu">{items}</div>
       </details>
       <details class="nav-dropdown nav-dropdown--about">
-        <summary{' style="font-weight:700"' if current in ('about.html', 'neurodivergence.html') else ''}>About</summary>
-        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>Neurodivergence</a></div>
+        <summary{' style="font-weight:700"' if current in ('about.html', 'neurodivergence.html', 'the-physical-body.html') else ''}>About</summary>
+        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>Neurodivergence</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body</a></div>
       </details>
       <a href="events.html"{cur('events.html')}>Events</a>
       <a href="books.html"{cur('books.html')}>Books</a>
@@ -108,12 +108,13 @@ def cta(dark=False, title='Not sure where to start?',
 
 
 CRUMB = {
-    'about.html': 'About Mel', 'neurodivergence.html': 'Neurodivergence', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
+    'about.html': 'About Mel', 'neurodivergence.html': 'Neurodivergence', 'the-physical-body.html': 'The Physical Body', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
     'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
     'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND brain',
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
+    'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
     'adhd-autism-audhd.html': ['One-to-one Coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
@@ -636,6 +637,76 @@ page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims'
 {books_section(only=('untypical', 'scattered', 'rsd', 'women-add'), intro='Four good places to start if you are Neurodivergent, or wondering whether you might be.', more=True)}
 
 {cta()}''')
+
+# ---------------- The Physical Body ----------------
+# Health claims on this page come only from the studies linked in "Where this comes from". Check any new claim before adding it.
+page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Sims',
+     'Pain, sleep, gut problems, migraine, hormones and sensory overload: physical conditions that are more common in Neurodivergent people, with links to the research.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">The Physical Body</p>
+      <h1>Being Neurodivergent can affect your body too</h1>
+      <p class="lead">ADHD and Autism aren't only about how you think and feel. If you've had lots of separate symptoms over the years, it may help to see them side by side.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>What the research shows</h2>
+      <p class="lead">These are more common in people with ADHD, Autistic people, or both. Nobody has found one single cause.</p>
+    </div>
+    <div class="grid3">
+      <div class="card card--sage"><h3>Joints, pain and dizziness</h3><p>Very bendy joints (hypermobility) are more common in Neurodivergent adults. They can come with pain, and with feeling dizzy when you stand up.</p></div>
+      <div class="card card--lilac"><h3>Sleep</h3><p>Sleep problems are well documented in adults with ADHD.</p></div>
+      <div class="card card--peach"><h3>Gut and digestion</h3><p>Autistic people report more long-term gut conditions than non-Autistic people.</p></div>
+      <div class="card card--butter"><h3>Migraine</h3><p>Migraine is more common in Autistic people. There may be a link with ADHD too, but it is less certain.</p></div>
+      <div class="card card--sage"><h3>Asthma and skin</h3><p>Asthma is more common in adults with ADHD, and Autistic people report more long-term skin conditions.</p></div>
+      <div class="card card--lilac"><h3>Hormones</h3><p>In a UK study, women with ADHD were over three times as likely to have signs of PMDD (severe premenstrual symptoms). <a href="menopause.html">Read about menopause →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>When your senses are overloaded</h2>
+      <p class="lead">Many Neurodivergent people take in sights, sounds, smells and touch more strongly. It might look like this.</p>
+    </div>
+    <div class="grid3">
+      <div class="card card--peach"><h3>Sights and sounds</h3><p>Bright lights, clutter, traffic or a noisy office can wear you out.</p></div>
+      <div class="card card--butter"><h3>Busy places</h3><p>Supermarkets, trains and parties can quickly become too much.</p></div>
+      <div class="card card--sage"><h3>Smells</h3><p>Perfume, cleaning products or food smells can feel unbearable.</p></div>
+      <div class="card card--lilac"><h3>Touch and closeness</h3><p>Some touch can feel uncomfortable, even with someone you love.</p></div>
+      <div class="card card--peach"><h3>Parenting</h3><p>Constant noise, mess and being climbed on can leave you with nothing left.</p></div>
+      <div class="card card--butter"><h3>Tiredness</h3><p>Taking in all that information all day is exhausting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap grid2">
+    <div class="card card--line">
+      <h2 style="font-size:28px">Talking to your GP</h2>
+      <p>I'm a Coach, not a doctor, and this page can't tell you what is causing your symptoms. Please see your GP about anything new, painful or worrying.</p>
+      <p>It can help to write all your symptoms in one list, and to say that you're Neurodivergent or think you might be.</p>
+      <p>If you need help urgently, call <a href="tel:111">NHS 111</a>. In an emergency, call <a href="tel:999">999</a>.</p>
+    </div>
+    <div class="card card--line">
+      <h2 style="font-size:28px">Where this comes from</h2>
+      <ul class="plain-list">
+        <li>{ext('https://pubmed.ncbi.nlm.nih.gov/35185636/', 'Brighton and Sussex Medical School: hypermobility, pain and dizziness (2022)')}</li>
+        <li>{ext('https://link.springer.com/doi/10.1186/s13229-023-00565-2', 'University of Cambridge: long-term physical conditions in Autistic people (2023)')}</li>
+        <li>{ext('https://pubmed.ncbi.nlm.nih.gov/27664125/', 'Review of physical conditions in adults with ADHD')}</li>
+        <li>{ext('https://www.qmul.ac.uk/sbbs/news/items/researchers-uncover-link-between-adhd-and-severe-premenstrual-disorder-in-women.html', 'Queen Mary University of London: ADHD and PMDD (2025)')}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{cta(title='Worn out by it all?', text="Coaching can't treat a physical condition, but it can help with overwhelm, masking and being kinder to yourself. Start with a free 20-minute call.")}''')
 
 # ---------------- Workplace ----------------
 page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
