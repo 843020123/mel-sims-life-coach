@@ -119,7 +119,7 @@ SUMMARIES = {
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
-    'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Art group in Sway and paddleboarding socials', 'Talks for schools, colleges and workplaces'],
+    'events.html': ['Monthly Q&amp;A support group in Lymington, £5 on the door', 'Different Minds art group in Sway', 'Talks for schools, colleges and workplaces'],
 }
 
 
@@ -1002,7 +1002,7 @@ page('books.html', 'Recommended Books on ADHD, Autism, RSD &amp; PDA — Mel Sim
 
 # ---------------- Events ----------------
 page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp; Sway',
-     'Monthly Neurodivergent Q&amp;A support group in Lymington, the Different Minds art group in Sway and paddleboarding socials. All ages, diagnosed or not.',
+     'Monthly Neurodivergent Q&amp;A support group in Lymington and the Different Minds art group in Sway. All ages, diagnosed or not.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
@@ -1015,10 +1015,9 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 </section>
 
 <section class="section section--white">
-  <div class="wrap grid3">
+  <div class="wrap grid2">
     <div class="card card--sage"><p class="eyebrow">Monthly · Lymington</p><h3>Q&amp;A support group</h3><p>At Lymington Community Centre. £5 at reception on the day, tea and coffee included. It doesn't matter if you can't stay for the whole session. All proceeds go to the Community Centre charity.</p></div>
     <div class="card card--lilac"><p class="eyebrow">Sway</p><h3>Different Minds art group</h3><p>A Neurodivergent art group at Spud Art, Sway.</p></div>
-    <div class="card card--peach"><p class="eyebrow">Random local dates</p><h3>Paddleboarding social</h3></div>
   </div>
 </section>
 
