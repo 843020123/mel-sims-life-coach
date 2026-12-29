@@ -863,7 +863,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 
 <section class="section section--white">
   <div class="wrap stack" style="gap:32px">
-    <h2>Does this sound like your child?</h2>
+    <div class="stack-sm"><h2>Does this sound like your child?</h2><p class="lead" style="color:var(--ink);font-weight:700">Or maybe you, when you were little?</p></div>
     <div class="grid2">
       <div class="card card--sage">
       <ul class="ticks">
