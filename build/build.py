@@ -155,9 +155,9 @@ def page(filename, title, description, body):
     if box:
         i = body.index('</section>') + len('</section>')
         body = body[:i] + '\n' + box + body[i:]
-    if filename in SERVICE_FILES:  # link to the Neurodivergence page, just above the "book a call" banner
+    if filename in SERVICE_FILES:  # links to the Neurodivergence and Physical Body pages, just above the "book a call" banner
         i = body.rindex('<section class="section" style="padding-top:0">')
-        body = body[:i] + '<section class="section nd-link"><div class="wrap"><a class="btn btn--outline" href="neurodivergence.html">Read here for more on Being Neurodivergent →</a></div></section>\n\n' + body[i:]
+        body = body[:i] + '<section class="section nd-link"><div class="wrap btn-row"><a class="btn btn--outline" href="neurodivergence.html">Read here for more on Being Neurodivergent →</a><a class="btn btn--outline" href="the-physical-body.html">Read here for more on The Physical Body →</a></div></section>\n\n' + body[i:]
     body = crumbs(filename) + '\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
