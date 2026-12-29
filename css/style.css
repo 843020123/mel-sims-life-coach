@@ -614,3 +614,6 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 @media (max-width: 760px) {
   .page-hero .media--photo img[alt*="Mel"] { width: 100%; max-width: 300px; height: auto; border-radius: 28px !important; }
 }
+
+/* Small drawings at the top of the RSD boxes */
+.box-art { width: 132px; height: 88px; color: var(--navy); }
