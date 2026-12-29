@@ -832,7 +832,7 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
       <p class="lead">For couples where one or both of you are Neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
     </div>
-    <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:50% 50% 32px 32px;object-position:45% 25%"></div>
+    <div class="media"><img src="images/couples-heart.svg" alt="Drawing of two people’s hands holding one red heart together" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px;max-width:480px"></div>
   </div>
 </section>
 
