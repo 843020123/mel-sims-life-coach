@@ -95,7 +95,7 @@ def cta(dark=False, title='Not sure where to start?',
         text="Book a free 20-minute call. We'll talk about what's going on and whether Coaching could help."):
     cls = 'cta-band--dark' if dark else 'cta-band--coral'
     btn = 'btn--coral' if dark else 'btn--dark'
-    return f'''<section class="section" style="padding-top:0">
+    return f'''<section class="section cta-wrap">
   <div class="wrap">
     <div class="cta-band {cls}">
       <img class="avatar" src="images/mel-avatar.jpg" alt="Mel Sims" width="120" height="120" loading="lazy">
@@ -158,12 +158,9 @@ def page(filename, title, description, body):
     if box:
         i = body.index('</section>') + len('</section>')
         body = body[:i] + '\n' + box + body[i:]
-    if filename in SERVICE_FILES:  # links to the Neurodivergence and Physical Body pages, just above the "book a call" banner
-        i = body.rindex('<section class="section" style="padding-top:0">')
-        body = body[:i] + '<section class="section nd-link"><div class="wrap btn-row"><a class="btn btn--outline" href="neurodivergence.html">Read here for more on Being Neurodivergent →</a><a class="btn btn--outline" href="the-physical-body.html">Read here for more on The Physical Body →</a></div></section>\n\n' + body[i:]
     sister = {'neurodivergence.html': ('the-physical-body.html', 'The Physical Body'), 'the-physical-body.html': ('neurodivergence.html', 'Being Neurodivergent')}.get(filename)
     if sister:  # the two About pages link to each other
-        i = body.rindex('<section class="section" style="padding-top:0">')
+        i = body.rindex('<section class="section cta-wrap">')
         body = body[:i] + f'<section class="section nd-link"><div class="wrap"><a class="btn btn--outline" href="{sister[0]}">Read here for more on {sister[1]} →</a></div></section>\n\n' + body[i:]
     body = crumbs(filename) + '\n' + body
     import re as _re
@@ -182,7 +179,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=51">
+<link rel="stylesheet" href="css/style.css?v=52">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -552,7 +549,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Ten books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
+<section class="section"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Ten books on ADHD, Autism, RSD and PDA that Mel recommends to clients and families.</span><span class="more">See the books →</span></a></div></section>
 
 {cta(dark=True, title="Let's have a chat", text='20 minutes, free, no pressure. See if we click.')}''')
 
@@ -729,7 +726,7 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   </div>
 </section>
 
-<section class="section section--white" id="spoons" style="padding-top:0">
+<section class="section section--white" id="spoons">
   <div class="wrap">
     <figure class="quote quote--light" style="background:var(--ground);padding:36px">
       <blockquote><p style="font-size:24px;font-weight:700">“I regularly check in on how my spoons are doing, and if I need to slow down or cancel anything.”</p></blockquote>
@@ -881,7 +878,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
   </div>
 </section>
 
-<section class="section section--white" style="padding-top:0">
+<section class="section section--white">
   <div class="wrap stack" style="gap:32px">
     <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What Parents Say</h2>{RATING}</div>
     <div class="grid3">{review_cards([GOOGLE_KIDS[0]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--butter)"')}{review_cards([GOOGLE_KIDS[1]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--lilac)"')}{review_cards([GOOGLE[2]], light=True).replace('class="quote quote--light"', 'class="quote quote--light" style="background:var(--peach)"')}</div>
@@ -896,7 +893,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
   </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for Parents.</strong> Mel's picks include Different Minds and Can't Not Won't.</span><span class="more">See the books →</span></a></div></section>
+<section class="section"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Books for Parents.</strong> Mel's picks include Different Minds and Can't Not Won't.</span><span class="more">See the books →</span></a></div></section>
 
 {cta(title='Parenting can be exhausting work', text='Let 1:1 Coaching make it easier for everyone. Start with a free discovery call.')}''')
 
@@ -1059,7 +1056,7 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
+<section class="section">
   <div class="wrap grid3" style="align-items:stretch">
     <div class="card card--line">
       <h2 style="font-size:24px">Daytime · 75 min</h2>

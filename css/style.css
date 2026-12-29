@@ -670,3 +670,15 @@ html.calm .review-bar .stars { color: var(--ink); }
 @media (max-width: 760px) { .about-bar { gap: 0 18px; padding: 0 8px; font-size: 15px; } .about-bar .ab-label { display: none; } }
 @media (max-width: 380px) { .about-bar { gap: 0 12px; font-size: 14px; } }
 html.calm .about-bar { background: var(--white); border-bottom: 2px solid var(--sage); }
+
+/* One consistent gap between sections, on every page */
+:root { --gap: 48px; }
+@media (max-width: 900px) { :root { --gap: 40px; } }
+@media (max-width: 640px) { :root { --gap: 32px; } }
+.section, .section.nd-link { padding-top: var(--gap); padding-bottom: var(--gap); }
+.hero, .page-hero, .in-short-wrap { padding-bottom: var(--gap); }
+.section--white + .section--white,
+.section:not(.section--white):not(.section--dark) + .section:not(.section--white):not(.section--dark),
+.hero + .section:not(.section--white):not(.section--dark),
+.page-hero + .section:not(.section--white):not(.section--dark),
+.in-short-wrap + .section:not(.section--white):not(.section--dark) { padding-top: 0; }
