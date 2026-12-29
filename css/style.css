@@ -597,3 +597,7 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
   .page-hero .text--beside-photo { flex: 1 1 0; min-width: 0; }
   .page-hero .media--photo { flex: 0 0 36%; max-width: 440px; }
 }
+
+/* Photo under a side heading (children's page) */
+.side-photo { width: 100%; max-width: 300px; height: auto; border-radius: 28px; }
+@media (max-width: 760px) { .side-photo { max-width: 220px; } }
