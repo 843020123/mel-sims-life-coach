@@ -868,7 +868,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
       <div class="card card--sage">
       <ul class="ticks" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 32px">
         <li><strong>Change:</strong> dislikes it, even small changes to the plan</li>
-        <li><strong>PDA (Pathological Demand Avoidance):</strong> hates being told what to do, and says “No” to everything when asked</li>
+        <li><strong>PDA (Persistent Drive for Autonomy):</strong> hates being told what to do, and says “No” to everything when asked</li>
         <li>Few friends, or overlooked when it comes to parties and social events</li>
         <li>Can't focus at school, or often in trouble because of big emotions — without understanding what went wrong</li>
         <li><strong>RSD (Rejection Sensitive Dysphoria):</strong> struggles with criticism and fears rejection, which can look like perfectionism, people pleasing or giving up</li>
