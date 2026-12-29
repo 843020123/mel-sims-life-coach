@@ -1037,10 +1037,10 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
       <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Book a free call first</a>
     </div>
     <div class="card card--feature">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><h2 style="font-size:24px">Daytime · 120 min</h2><span class="tag">Deeper work</span></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><h2 style="font-size:24px">Daytime · 120 min</h2><span class="tag">Longer Sessions</span></div>
       <p class="price"><strong>£870</strong><span class="muted">for 6 sessions</span></p>
       <p class="muted">£145 a session</p>
-      <ul class="ticks"><li>6 × 2-hour sessions</li><li>Time to go deep without rushing</li><li>In person or by video</li></ul>
+      <ul class="ticks"><li>6 × 2-hour sessions</li><li>In person or by video</li></ul>
       <a class="btn btn--coral" href="contact.html" style="margin-top:auto">Book a free call first</a>
     </div>
     <div class="card card--line">
