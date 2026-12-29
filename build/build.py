@@ -21,7 +21,7 @@ SERVICES = [
     ('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD'),
     ('couples.html', 'Neurodivergent Couples'),
     ('kids.html', 'ADHD Coaching for Kids'),
-    ('menopause.html', 'Menopause &amp; your ND brain'),
+    ('menopause.html', 'Menopause &amp; your ND Brain'),
     ('workplace.html', 'Workplace &amp; Access to Work'),
 ]
 
@@ -110,7 +110,7 @@ def cta(dark=False, title='Not sure where to start?',
 CRUMB = {
     'about.html': 'About Mel', 'neurodivergence.html': 'Neurodivergence', 'the-physical-body.html': 'The Physical Body', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
     'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for Kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
-    'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND brain',
+    'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND Brain',
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
@@ -217,7 +217,7 @@ SERVICE_CARDS = f'''<div class="grid5">
   <a class="card card--sage" href="adhd-autism-audhd.html">{icon('person')}<h3>ADHD, Autism &amp; AuDHD</h3><p>One-to-one Coaching for adults and teens — overwhelm, masking, RSD, burnout and self-trust.</p><span class="more">Learn more →</span></a>
   <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent Couples</h3><p>When one or both of you are Neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
   <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD Coaching for Kids</h3><p>Gentle Coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
-  <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND brain</h3><p>When perimenopause makes ADHD and Autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
+  <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND Brain</h3><p>When perimenopause makes ADHD and Autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
   <a class="card card--lilac" href="workplace.html">{icon('case')}<h3>Workplace &amp; Access to Work</h3><p>Workplace Strategy Coaching for employees, managers and organisations. Access to Work supplier.</p><span class="more">Learn more →</span></a>
 </div>'''
 
