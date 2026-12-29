@@ -115,7 +115,7 @@ CRUMB = {
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
     'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
-    'adhd-autism-audhd.html': ['One-to-one Coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £540, in Lymington or on video'],
+    'adhd-autism-audhd.html': ['One-to-one Coaching for adults and teens, diagnosed or not', 'Emotions first: masking, RSD, overwhelm and burnout', '6 sessions from £570, in Lymington or on video'],
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'Mel will match any Access to Work quote'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
@@ -1014,7 +1014,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 
 # ---------------- Pricing ----------------
 page('pricing.html', 'Pricing — Mel Sims Life Coach',
-     'ADHD, Autism and AuDHD Coaching in blocks of 6 sessions: £540 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
+     'ADHD, Autism and AuDHD Coaching in blocks of 6 sessions: £570 daytime 75 min, £870 daytime 120 min, £810 evening 75 min. Free 20-minute discovery call.',
      f'''<section class="page-hero">
   <div class="wrap centered stack">
     <h1>Simple, upfront pricing</h1>
@@ -1026,8 +1026,8 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
   <div class="wrap grid3" style="align-items:stretch">
     <div class="card card--line">
       <h2 style="font-size:24px">Daytime · 75 min</h2>
-      <p class="price"><strong>£540</strong><span class="muted">for 6 sessions</span></p>
-      <p class="muted">£90 a session</p>
+      <p class="price"><strong>£570</strong><span class="muted">for 6 sessions</span></p>
+      <p class="muted">£95 a session</p>
       <ul class="ticks"><li>6 × 75-minute sessions</li><li>In person in Lymington or by video</li><li>A good place to start</li></ul>
       <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Book a free call first</a>
     </div>
