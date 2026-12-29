@@ -58,7 +58,7 @@ def header(current):
       <a href="books.html"{cur('books.html')}>Books</a>
       <a href="pricing.html"{cur('pricing.html')}>Pricing</a>
       <a href="contact.html"{cur('contact.html')}>Contact</a>
-      <a class="btn btn--coral" href="contact.html">Book a free call</a>
+      <a class="btn btn--coral" href="contact.html">Book a FREE Discovery Call</a>
     </nav>
     <details class="reading">
       <summary aria-label="Reading settings"><span class="aa" aria-hidden="true">Aa</span><span class="rs-label">Reading settings</span></summary>
@@ -101,7 +101,7 @@ def cta(dark=False, title='Not sure where to start?',
         <h2 style="font-size:clamp(28px,3.2vw,40px)">{title}</h2>
         <p class="{'muted' if dark else ''}" style="font-size:19px">{text}</p>
       </div>
-      <a class="btn {btn}" href="contact.html">Book your free call</a>
+      <a class="btn {btn}" href="contact.html">Book a FREE Discovery Call</a>
     </div>
   </div>
 </section>'''
@@ -425,7 +425,7 @@ page('index.html',
     </div>
     <div class="hero-text hero-rest stack">
       <div class="btn-row" style="padding-top:8px">
-        <a class="btn btn--dark" href="contact.html">Book your free 20-min call</a>
+        <a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a>
         <a class="btn btn--outline" href="#coaching">Find the right Coaching</a>
       </div>
       <p class="muted" style="font-size:16px">{ext(REVIEWS, '★★★★★ 5-star Google reviews')} · 1,300+ Coaching hours</p>
@@ -566,7 +566,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
       <p class="pill">ADHD · Autism · AuDHD Coaching</p>
       <h1>Time to rest now and take the mask off — you are not broken</h1>
       <p class="lead">Coaching someone who is Neurodivergent needs a qualified Coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side. I get the language. I see you.</p>
-      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
     <div class="media media--photo"><p class="photo-note">Note my non-perfect plants <span aria-hidden="true">↓</span></p><img src="images/mel-jumper.jpg" alt="Mel Sims smiling, in a patterned jumper" width="450" height="450" style="border-radius:32px;object-position:50% 40%"></div>
   </div>
@@ -830,7 +830,7 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
       <p class="pill">Neurodivergent Couples Coaching</p>
       <h1>Understand each other's brains — and argue less about them.</h1>
       <p class="lead">For couples where one or both of you are Neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
-      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a></div>
     </div>
     <div class="media"><img src="images/couples-heart.svg" alt="Drawing of two people’s hands holding one red heart together" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px;max-width:480px"></div>
   </div>
@@ -858,7 +858,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
       <p class="pill">Helping your son or daughter</p>
       <h1>Less chaos, more confidence — for your child and for you.</h1>
       <p class="lead">Children need to feel comfortable having emotions and learn which ones help or harm their minds. Teaching self-compassion is key to helping them feel happier about who they are.</p>
-      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a></div>
     </div>
     <div class="media">
       <figure class="quote quote--light" style="background:var(--butter)">{STARS}
@@ -920,7 +920,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
       <p class="pill">Perimenopause · Menopause · ADHD · Autism</p>
       <h1>When the coping strategies that always worked suddenly stop</h1>
       <p class="lead">Midlife is when many women discover they're Neurodivergent — and when those who already know can find everything harder. Brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
-      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
+      <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
     <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:32px;object-position:45% 25%"></div>
   </div>
@@ -1067,14 +1067,14 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
       <p class="price"><strong>£570</strong><span class="muted">for 6 sessions</span></p>
       <p class="muted">£95 a session</p>
       <ul class="ticks"><li>6 × 75-minute sessions</li><li>In person in Lymington or by video</li><li>A good place to start</li></ul>
-      <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Book a free call first</a>
+      <a class="btn btn--outline" href="contact.html" style="margin-top:auto">Book a FREE Discovery Call</a>
     </div>
     <div class="card card--feature">
       <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between"><h2 style="font-size:24px">Daytime · 120 min</h2><span class="tag">Longer Sessions</span></div>
       <p class="price"><strong>£870</strong><span class="muted">for 6 sessions</span></p>
       <p class="muted">£145 a session</p>
       <ul class="ticks"><li>6 × 2-hour sessions</li><li>In person or by video</li></ul>
-      <a class="btn btn--coral" href="contact.html" style="margin-top:auto">Book a free call first</a>
+      <a class="btn btn--coral" href="contact.html" style="margin-top:auto">Book a FREE Discovery Call</a>
     </div>
     <div class="card card--line">
       <h2 style="font-size:24px">Evening · 75 min</h2>
@@ -1157,7 +1157,7 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
         </div>
       </fieldset>
       <label class="field">Anything you'd like me to know? <span class="hint">Optional — a sentence is plenty.</span><textarea name="message" rows="4"></textarea></label>
-      <button class="btn btn--dark" type="submit" style="align-self:flex-start">Request my free call</button>
+      <button class="btn btn--dark" type="submit" style="align-self:flex-start">Request My FREE Call</button>
       <p class="form-note">If you get distracted, don't worry — what you've typed is saved on this device until you send it.</p>
       <p class="form-note" id="form-status" role="status"></p>
     </form>
