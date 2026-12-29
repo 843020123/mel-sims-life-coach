@@ -587,3 +587,7 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 
 /* Coaching pages: link to the Neurodivergence page */
 .section.nd-link { padding: 40px 0; }
+
+/* Simple bulleted list inside a card */
+.plain-list { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+@media (max-width: 760px) { #feelings-wheel { padding-top: 36px; } }
