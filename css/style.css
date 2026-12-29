@@ -553,3 +553,7 @@ html.calm .hero-media .float-card { background: var(--white); color: var(--ink);
   html.calm .hero-media { background: var(--white); border: 2px solid var(--sage); }
   html.calm .hero-media .float-card { background: none; border: 0; }
 }
+
+/* Home page top section: let each line run to the end of the box */
+.hero-text .story, .hero-text .lead { max-width: none; }
+.hero-text .story p, .hero-text .story strong, .hero-text .lead { max-width: none; text-wrap: wrap; }
