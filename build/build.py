@@ -290,7 +290,7 @@ BOOKS = [
         'author': 'Sari Solden', 'meta': '1995, revised edition 2005',
         'for': 'Women who have spent years feeling overwhelmed and different',
         'mel': '', 'why': 'The groundbreaking book showing ADHD affects women as much as men, often hidden behind anxiety, overwhelm and disorganisation.',
-        'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6',
+        'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6', 'img': 'images/cover-women-with-add.jpg',
     },
     {
         'key': 'untypical', 'title': 'Untypical', 'subtitle': 'How the world isn’t built for autistic people and what we should all do about it',
@@ -311,14 +311,14 @@ BOOKS = [
         'author': 'Emily Katy', 'meta': 'Monoray, 2024',
         'for': 'Autistic women and girls, and the people who love them',
         'mel': '', 'why': 'Emily’s honest memoir of growing up feeling different, until she found out at 16 that she is Autistic. It covers some very hard times with mental health, so go gently.',
-        'post': '', 'colour': '#2F6B5E', 'accent': '#DCE8E1',
+        'post': '', 'colour': '#2F6B5E', 'accent': '#DCE8E1', 'img': 'images/cover-girl-unmasked.jpg',
     },
     {
         'key': 'rsd', 'title': 'Why Does Everybody Hate Me?', 'subtitle': 'Living and Loving with Rejection Sensitivity Dysphoria',
         'author': 'Alex Partridge', 'meta': 'Sheldon Press, 2026',
         'for': 'Anyone with ADHD who lives with a fear of rejection (RSD)',
         'mel': '', 'why': 'The host of the ADHD Chatter podcast on Rejection Sensitive Dysphoria, with practical steps to rebuild boundaries and confidence.',
-        'post': '', 'colour': '#1F4E79', 'accent': '#F3EDC8',
+        'post': '', 'colour': '#1F4E79', 'accent': '#F3EDC8', 'img': 'images/cover-why-does-everybody-hate-me.jpg',
     },
     {
         'key': 'different-minds', 'title': 'Different Minds', 'subtitle': 'How We Can Help Our Autistic School Children Thrive',
@@ -333,28 +333,28 @@ BOOKS = [
         'author': 'Dr Khurram Sadiq', 'meta': '2025',
         'for': 'Anyone who is both Autistic and ADHD, or thinks they might be',
         'mel': '', 'why': 'A consultant psychiatrist explains in plain language what happens when Autism and ADHD overlap, with real-life stories and advice on making sense of a diagnosis.',
-        'post': '', 'colour': '#E0A526', 'accent': '#17322D', 'ink': '#17322D',
+        'post': '', 'colour': '#E0A526', 'accent': '#17322D', 'ink': '#17322D', 'img': 'images/cover-explaining-audhd.jpg',
     },
     {
         'key': 'cant-not-wont', 'title': 'Can’t Not Won’t', 'subtitle': 'A Story About a Child Who Couldn’t Go to School',
         'author': 'Eliza Fricker', 'meta': 'Jessica Kingsley, 2023',
         'for': 'Parents of children with PDA or school-attendance struggles',
         'mel': '', 'why': 'A funny, honest illustrated story of a family navigating school avoidance and PDA, and the systems around it.',
-        'post': '', 'colour': '#3E7C6B', 'accent': '#F3EDC8',
+        'post': '', 'colour': '#3E7C6B', 'accent': '#F3EDC8', 'img': 'images/cover-cant-not-wont.jpg',
     },
     {
         'key': 'adhd-body-mind', 'title': 'ADHD Body and Mind', 'subtitle': 'A Compassionate Guide to Rewilding Your Nervous System with Neuroscience, Nutrition, and Gut-Brain Health',
         'author': 'Dr Miguel Toribio-Mateas', 'meta': 'Jessica Kingsley, 2026',
         'for': 'Anyone with ADHD who wants to understand how it affects their body as well as their brain',
         'mel': '', 'why': 'A clinical neuroscientist with ADHD explains how the brain, gut and nervous system work together, with kind and flexible ideas to try.',
-        'post': '', 'colour': '#1E2B57', 'accent': '#FBE3D6',
+        'post': '', 'colour': '#1E2B57', 'accent': '#FBE3D6', 'img': 'images/cover-adhd-body-and-mind.jpg',
     },
     {
         'key': 'unmasked', 'title': 'Unmasked', 'subtitle': 'The Ultimate Guide to ADHD, Autism and Neurodivergence',
         'author': 'Ellie Middleton', 'meta': 'Penguin Life, 2023',
         'for': 'Anyone newly diagnosed, wondering if they are Neurodivergent, or supporting someone who is',
         'mel': '', 'why': 'Diagnosed with ADHD and Autism at 24, Ellie mixes her own story with friendly guidance on masking, getting a diagnosis, sensory overload and work.',
-        'post': '', 'colour': '#C05A2E', 'accent': '#F3EDC8',
+        'post': '', 'colour': '#C05A2E', 'accent': '#F3EDC8', 'img': 'images/cover-unmasked.jpg',
     },
 ]
 
