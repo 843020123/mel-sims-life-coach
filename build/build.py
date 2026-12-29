@@ -886,9 +886,9 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 
 <section class="section">
   <div class="wrap grid3">
-    <div class="card card--sage"><h3>1:1 Coaching</h3><p>Email me through the contact page with an overview of the situation and the outcomes you'd like.</p></div>
-    <div class="card card--lilac"><h3>For Parents</h3><p>Neurodivergence is genetic. Unmask in front of them, talk about emotions and show them how to treat yourself with compassion.</p></div>
-    <div class="card card--peach"><h3>For Schools</h3><p>Sessions for pupils, parents or staff on self-esteem, rejection sensitivity, imposter syndrome, perfectionism and masking.</p></div>
+    <div class="card card--sage"><h3>1:1 Coaching</h3><p>I help your child understand their emotions, including RSD (Rejection Sensitive Dysphoria), when criticism or feeling left out hurts intensely. <a href="contact.html">Tell me about your child</a> and what you'd like to change.</p></div>
+    <div class="card card--lilac"><h3>For Parents</h3><p>Neurodivergence often runs in families, so you may recognise yourself too. Learn how to spot RSD, talk about emotions, unmask in front of your child and show them self-compassion.</p></div>
+    <div class="card card--peach"><h3>For Schools</h3><p>Sessions for pupils, parents or staff on RSD, self-esteem, perfectionism, masking and imposter syndrome.</p></div>
   </div>
 </section>
 
