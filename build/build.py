@@ -158,10 +158,6 @@ def page(filename, title, description, body):
     if box:
         i = body.index('</section>') + len('</section>')
         body = body[:i] + '\n' + box + body[i:]
-    sister = {'neurodivergence.html': ('the-physical-body.html', 'The Physical Body'), 'the-physical-body.html': ('neurodivergence.html', 'Being Neurodivergent')}.get(filename)
-    if sister:  # the two About pages link to each other
-        i = body.rindex('<section class="section cta-wrap">')
-        body = body[:i] + f'<section class="section nd-link"><div class="wrap"><a class="btn btn--outline" href="{sister[0]}">Read here for more on {sister[1]} →</a></div></section>\n\n' + body[i:]
     body = crumbs(filename) + '\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
