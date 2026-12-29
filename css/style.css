@@ -603,3 +603,6 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 @media (max-width: 760px) { .side-photo { max-width: 220px; } }
 .side-figure { margin: 0; max-width: 300px; }
 .side-figure figcaption { margin-top: 12px; font-weight: 700; line-height: 1.45; }
+
+/* Light-hearted note above a photo */
+.photo-note { margin: 0 0 10px; font-weight: 700; color: var(--terracotta); }
