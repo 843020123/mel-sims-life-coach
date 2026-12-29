@@ -404,7 +404,7 @@ def old_new(extra=''):
     body = sv + '<circle cx="24" cy="9" r="5"/><path d="M24 14v17M24 19l-11 7M24 19l11 7M24 31l-7 13M24 31l7 13"/><path d="M6 14c-2 4-2 8 0 12M42 14c2 4 2 8 0 12"/></svg>'
     return f"""<section class="section section--white" id="old-and-new">
   <div class="wrap stack" style="gap:32px">
-    <div class="stack-sm"><h2>Old thinking, new thinking</h2><p class="lead" style="color:var(--ink);font-weight:700">Neurodivergence doesn't stop at your brain. It's in how you think, how you feel and how your body responds.</p></div>
+    <div class="stack-sm"><h2>Old thinking v New thinking</h2><p class="lead" style="color:var(--ink);font-weight:700">Being Neurodivergent shapes your whole body, not only your brain.</p></div>
     <div class="grid2 old-new">
       <div class="on-card on-old"><div class="on-head">{head}<div><p>The old way</p><h3>“It's all in your head”</h3></div></div>
         <ul><li><strong>Only looks at behaviour</strong> and social traits, and forgets the body</li><li><strong>Pain and tiredness are brushed off</strong> as “just anxiety”</li><li><strong>Every symptom is treated separately,</strong> by people who don't talk to each other</li></ul></div>
