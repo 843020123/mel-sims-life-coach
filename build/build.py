@@ -837,10 +837,13 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
 </section>
 
 <section class="section section--white">
-  <div class="wrap grid3">
-    <div class="card card--sage"><h3>Emotions first</h3><p>RSD, overwhelm and a flat social battery can look like not caring. We name what's really going on.</p></div>
-    <div class="card card--lilac"><h3>No blame</h3><p>A non-judgemental space for both of you — Neurodivergent and Neurotypical alike.</p></div>
-    <div class="card card--peach"><h3>Practical changes</h3><p>Agree adjustments at home that work for both brains, not just one.</p></div>
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm"><h2>Do these sound familiar?</h2><p class="lead">There's no blame here. It's a non-judgemental space for both of you, Neurodivergent and Neurotypical alike.</p></div>
+    <div class="grid3">
+      <div class="card card--sage"><h3>Criticising</h3><p>With RSD, a small comment can feel like a big attack. We look at what was meant, what was heard and how to say it more kindly.</p></div>
+      <div class="card card--lilac"><h3>Correcting</h3><p>Being put right all day is exhausting. So is always being the one who reminds. We find ways to share the load, so nobody feels like the parent.</p></div>
+      <div class="card card--peach"><h3>Shutting down</h3><p>Going quiet can look like not caring, when it may be overwhelm or a flat social battery. We agree how to take a break and come back to each other.</p></div>
+    </div>
   </div>
 </section>
 
