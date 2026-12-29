@@ -594,7 +594,8 @@ page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims'
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm">
       <h2>What can set off RSD?</h2>
-      <p class="lead">Rejection Sensitive Dysphoria (RSD) is intense emotional pain when you feel rejected or criticised, even if nobody meant it that way. These are some common triggers.</p>
+      <p class="lead">Rejection Sensitive Dysphoria (RSD) is intense emotional pain when you feel rejected or criticised, even if nobody meant it that way.</p>
+      <p class="lead">This is no surprise. Many Neurodivergent people grow up in a world built for neurotypical people, hearing one small criticism after another. These are some common triggers.</p>
     </div>
     <div class="grid3">
       <div class="card card--sage"><svg class="box-art" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="#fff" d="M50 8h58a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H72L58 58l2-12h-10a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6z"/><path stroke="#C05A2E" d="M56 32l9-11 9 11 9-11 9 11 9-11"/><circle cx="22" cy="46" r="9" fill="#fff"/><path fill="#fff" d="M6 76c0-10 7-16 16-16s16 6 16 16"/></svg><h3>With other people</h3><ul class="plain-list"><li>Being criticised</li><li>Being teased or bullied</li><li>Being left out</li><li>Arguments and conflict</li></ul></div>
