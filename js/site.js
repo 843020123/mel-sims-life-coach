@@ -73,8 +73,6 @@ document.addEventListener('DOMContentLoaded', function () {
     var payload = {
       name: data.get('name'),
       email: data.get('email'),
-      phone: data.get('phone') || 'Not given',
-      best_way_to_reply: data.get('contact_by') || 'Email',
       help_with: data.getAll('help').join(', ') || 'Not given',
       session_preferences: data.getAll('prefer').join(', ') || 'Not given',
       message: data.get('message') || '',

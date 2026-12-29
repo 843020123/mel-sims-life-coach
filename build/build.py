@@ -181,7 +181,7 @@ def page(filename, title, description, body):
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=45">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
-<script src="js/site.js?v=11" defer></script>
+<script src="js/site.js?v=12" defer></script>
 </head>
 <body>
 {header(filename)}
@@ -1081,10 +1081,10 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
       <p class="lead">Fill in the form or email me to book your free 20-minute discovery call. The form takes about a minute, and only your name and email are needed.</p>
       <div class="card card--sage">
         <h2 style="font-size:20px">What happens next</h2>
-        <ol style="margin:0;padding-left:22px"><li>I'll reply by email or text to arrange a time.</li><li>We chat for 20 minutes.</li><li>You decide — no pressure at all.</li></ol>
+        <ol style="margin:0;padding-left:22px"><li>I'll reply by email to arrange a time.</li><li>We chat for 20 minutes.</li><li>You decide — no pressure at all.</li></ol>
       </div>
       <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
-      <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. Choose email or text in the form, and the call itself can be on video with your camera off if you prefer.</p></details>
+      <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. We'll arrange everything by email, and the call itself can be on video with your camera off if you prefer.</p></details>
       <div class="stack-sm">
         <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
         <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
@@ -1109,14 +1109,6 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
           <label><input type="checkbox" name="help" value="Couples">Couples</label>
           <label><input type="checkbox" name="help" value="My child">My child</label>
         </div>
-      </fieldset>
-      <fieldset>
-        <legend>Best way to get back to you <span style="font-weight:400;color:var(--muted)">(optional)</span></legend>
-        <div class="check-chips">
-          <label><input type="radio" name="contact_by" value="Email" checked>Email</label>
-          <label><input type="radio" name="contact_by" value="Text message">Text message</label>
-        </div>
-        <label class="field" style="margin-top:14px">Phone number <span class="hint">Only if you'd like a text</span><input type="tel" name="phone" autocomplete="tel"></label>
       </fieldset>
       <fieldset>
         <legend>Session preferences <span style="font-weight:400;color:var(--muted)">(optional)</span></legend>
