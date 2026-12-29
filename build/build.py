@@ -654,7 +654,7 @@ page('neurodivergence.html', 'The Emotional Brain: Neurodivergent traits and fee
   </div>
 </section>
 
-{books_section(only=('untypical', 'girl-unmasked', 'rsd', 'women-add'), intro='Four good places to start if you are Neurodivergent, or wondering whether you might be.', more=True)}
+<section class="section"><div class="wrap"><a class="strip" href="books.html"><span class="strip-tag">Books</span><span><strong>Mel's recommended reading.</strong> Books on ADHD, Autism, RSD and more.</span><span class="more">See the books →</span></a></div></section>
 
 {cta()}''')
 
