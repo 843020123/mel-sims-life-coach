@@ -872,7 +872,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
         <li>Perfectionism, people pleasing, giving up, or struggling with criticism and fear of rejection</li>
         <li>A daughter who seems dreamy, well behaved and bright, but can't regulate her emotions — ND girls often go under the radar</li>
       </ul>
-      <p style="font-weight:700;margin-top:8px">Please note, I don't Coach children to sit still, stop fidgeting or keep tidier rooms.</p>
+      <p style="font-weight:700;margin-top:8px">Please note, I don't coach children to sit still, stop fidgeting or keep tidier rooms.</p>
       </div>
   </div>
 </section>
