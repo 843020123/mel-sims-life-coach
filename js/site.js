@@ -23,6 +23,15 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  // Close the menu after choosing a link (needed for links to the same page)
+  if (nav) {
+    nav.addEventListener('click', function (e) {
+      if (!e.target.closest('a')) return;
+      nav.querySelectorAll('.nav-dropdown[open]').forEach(function (d) { d.removeAttribute('open'); });
+      if (toggle && nav.classList.contains('is-open')) toggle.click();
+    });
+  }
+
   // Close open menus when clicking elsewhere
   document.addEventListener('click', function (e) {
     document.querySelectorAll('.nav-dropdown[open], .reading[open]').forEach(function (d) {

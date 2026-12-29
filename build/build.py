@@ -50,7 +50,10 @@ def header(current):
         <summary{' style="font-weight:700"' if in_services else ''}>Coaching</summary>
         <div class="menu">{items}</div>
       </details>
-      <a href="about.html"{cur('about.html')}>About</a>
+      <details class="nav-dropdown nav-dropdown--about">
+        <summary{' style="font-weight:700"' if current == 'about.html' else ''}>About</summary>
+        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="adhd-autism-audhd.html#neurodivergence">Neurodivergence</a></div>
+      </details>
       <a href="events.html"{cur('events.html')}>Events</a>
       <a href="books.html"{cur('books.html')}>Books</a>
       <a href="pricing.html"{cur('pricing.html')}>Pricing</a>
@@ -168,9 +171,9 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=35">
+<link rel="stylesheet" href="css/style.css?v=36">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
-<script src="js/site.js?v=10" defer></script>
+<script src="js/site.js?v=11" defer></script>
 </head>
 <body>
 {header(filename)}
@@ -542,7 +545,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
   </div>
 </section>
 
-<section class="section section--white">
+<section class="section section--white" id="neurodivergence">
   <div class="wrap split">
     <div class="side stack-sm"><h2>Does any of this sound familiar?</h2><p class="muted">Traits that can be harmful when they're internalised and not understood.</p></div>
     <div class="main">

@@ -575,3 +575,12 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
   .intro-card { font-size: clamp(20px, 1.65vw, 24px); }
   .intro-card strong { font-size: 40px; }
 }
+
+/* Menu: About drop-down */
+.nav-dropdown summary { white-space: nowrap; }
+@media (min-width: 961px) { .nav-dropdown--about .menu { min-width: 200px; } }
+@media (min-width: 961px) { .nav .btn { white-space: nowrap; } }
+@media (min-width: 961px) and (max-width: 1150px) {
+  .nav { gap: 4px 13px; font-size: 16px; }
+  .nav .btn { padding: 10px 14px; }
+}
