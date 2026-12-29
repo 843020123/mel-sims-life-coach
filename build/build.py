@@ -854,7 +854,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
     <div class="text stack">
       <p class="pill">Helping your son or daughter</p>
       <h1>Less chaos, more confidence — for your child and for you.</h1>
-      <p class="lead">Children need to feel comfortable having emotions and learn which ones help or harm their minds. Teaching self-compassion is key to helping them feel happier about who they are.</p>
+      <p class="lead">Children need to feel comfortable having emotions and learn which ones help or harm their minds. Teaching self-compassion is key to helping them feel happier about who they are, as is positive parenting.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
     <div class="media" style="flex:0 1 420px"><img src="images/kids-thoughts.svg" alt="Drawing of a child with swirling thoughts around them: too loud, why, wait, not fair, I’m stuck, maybe" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
