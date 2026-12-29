@@ -500,7 +500,8 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
       </div>
     </div>
     <div class="stack-sm" style="max-width:820px">
-      <p><strong>Now,</strong> with a new diagnosis and years of coaching my own staff, I've qualified with the ICF. I've never felt more authentic and unmasked — and I coach individuals, couples, children and companies.</p>
+      <h3>The real me</h3>
+      <p>Now, with a new diagnosis and years of coaching my own staff, I've qualified with the ICF. I've never felt more authentic and unmasked — and I coach individuals, couples, children and companies.</p>
     </div>
   </div>
 </section>
