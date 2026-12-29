@@ -123,11 +123,6 @@ SUMMARIES = {
 }
 
 
-def read_minutes(body):
-    import re
-    words = len(re.sub(r'<[^>]+>', ' ', body).split())
-    return max(1, round(words / 220))
-
 
 def crumbs(filename):
     if filename == 'index.html':
@@ -144,7 +139,7 @@ def summary_box(filename, body):
     lis = ''.join(f'<li>{p}</li>' for p in pts)
     extra = ''
     label = 'In short'
-    head = f'<div class="in-short-head"><h2>In short</h2><span>About {read_minutes(body)} min read</span></div>'
+    head = f'<div class="in-short-head"><h2>In short</h2></div>'
     if filename == 'events.html':  # talk invitation and buttons sit inside the box, with no heading
         label = 'Book Mel for a talk'
         head = '<p class="lead" style="color:var(--ink);font-weight:700">Book me to speak at your organisation, school or college about being Neurodivergent and how it affects us.</p><p style="margin:16px 0 12px;font-weight:700">Key dates to plan a talk around:</p>'
