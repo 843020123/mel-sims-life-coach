@@ -119,7 +119,7 @@ SUMMARIES = {
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
     'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
-    'events.html': ['Monthly Q&amp;A support group in Lymington, no booking required, £5 on the door', 'Different Minds art group in Sway', 'Talks for schools, colleges and workplaces'],
+    'events.html': ['You can book me to talk at your event about being Neurodivergent and how that affects us', '<strong>Neurodiversity Celebration Week:</strong> 15 to 19 March 2027', '<strong>World Autism Acceptance Month:</strong> April', '<strong>ADHD Awareness Month:</strong> October'],
 }
 
 
