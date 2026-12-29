@@ -158,6 +158,10 @@ def page(filename, title, description, body):
     if filename in SERVICE_FILES:  # links to the Neurodivergence and Physical Body pages, just above the "book a call" banner
         i = body.rindex('<section class="section" style="padding-top:0">')
         body = body[:i] + '<section class="section nd-link"><div class="wrap btn-row"><a class="btn btn--outline" href="neurodivergence.html">Read here for more on Being Neurodivergent →</a><a class="btn btn--outline" href="the-physical-body.html">Read here for more on The Physical Body →</a></div></section>\n\n' + body[i:]
+    sister = {'neurodivergence.html': ('the-physical-body.html', 'The Physical Body'), 'the-physical-body.html': ('neurodivergence.html', 'Being Neurodivergent')}.get(filename)
+    if sister:  # the two About pages link to each other
+        i = body.rindex('<section class="section" style="padding-top:0">')
+        body = body[:i] + f'<section class="section nd-link"><div class="wrap"><a class="btn btn--outline" href="{sister[0]}">Read here for more on {sister[1]} →</a></div></section>\n\n' + body[i:]
     body = crumbs(filename) + '\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
@@ -553,7 +557,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
 <section class="section">
   <div class="wrap grid3">
     <div class="card card--sage"><h3>Emotions first</h3><p>We focus on how you feel, so you can thrive — the executive-function stuff gets easier from there.</p></div>
-    <div class="card card--lilac"><h3>Aim for the B+</h3><p>“I know I can do this — but at what cost?” Stop aiming for Perfectionism if it causes burnout, overwhelm and meltdowns.</p></div>
+    <div class="card card--lilac"><h3>Aim for the B+</h3><p>“I know I can do this — but at what cost?” Stop aiming for Perfectionism if it causes burnout, overwhelm or meltdowns.</p></div>
     <div class="card card--peach"><h3>Diagnosis optional</h3><p>Diagnosed, waiting, or deciding not to — it doesn't matter to me. I'm focused on helping you feel better and happier.</p></div>
   </div>
 </section>
@@ -706,9 +710,10 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
 <section class="section section--white" style="padding-top:0">
   <div class="wrap">
     <figure class="quote quote--light" style="background:var(--ground);padding:36px">
-      <blockquote><p style="font-size:24px;font-weight:700">“I regularly check in on how my spoons are doing.”</p></blockquote>
+      <blockquote><p style="font-size:24px;font-weight:700">“I regularly check in on how my spoons are doing, and if I need to slow down or cancel anything.”</p></blockquote>
       <figcaption>Mel</figcaption>
-      <p><strong>What are spoons?</strong> They're a way of describing your energy, from Christine Miserandino's “Spoon Theory”. You start the day with a certain number, and everything you do uses some up. When they're gone, you need to rest.</p>
+      <p><strong>What are spoons?</strong> They're a way of describing your energy. You start the day with a certain number, and everything you do uses some up. When they're gone, you need to rest.</p>
+      <p>The idea comes from Christine Miserandino, writing about life with lupus. She said that healthy people have “the luxury of a life without choices”. {ext('https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/', 'Read her essay, The Spoon Theory&nbsp;→')}</p>
     </figure>
   </div>
 </section>
