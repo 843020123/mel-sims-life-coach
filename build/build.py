@@ -867,7 +867,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
     <div class="stack-sm"><h2>Does this sound like your child?</h2><p class="lead" style="color:var(--ink);font-weight:700">Or maybe you, when you were little?</p></div>
       <div class="card card--sage">
       <ul class="ticks" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 32px">
-        <li><strong>Change:</strong> dislikes it, even small changes to the plan</li>
+        <li><strong>Uncomfortable with change:</strong> very unsettled by small changes, such as plans, food, new people or places</li>
         <li><strong>PDA (Persistent Drive for Autonomy):</strong> hates being told what to do, and says “No” to everything when asked</li>
         <li>Few friends, or overlooked when it comes to parties and social events</li>
         <li>Can't focus at school, or often in trouble because of big emotions — without understanding what went wrong</li>
