@@ -41,7 +41,6 @@ def header(current):
     items = ''.join(f'<a href="{f}"{cur(f)}>{t}</a>' for f, t in SERVICES)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <a class="review-bar" href="{REVIEWS}" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5.0</strong> from 41 Google reviews</span> <span class="rb-more">Read them →</span></a>
-<nav class="about-bar" aria-label="Read more about being Neurodivergent"><span class="ab-label">Read here for more on</span><a href="neurodivergence.html"{cur('neurodivergence.html')}>Being Neurodivergent →</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body →</a></nav>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></a>
@@ -127,7 +126,7 @@ def crumbs(filename):
     if filename == 'index.html':
         return ''
     mid = '<a href="index.html#coaching">Coaching</a><span aria-hidden="true">›</span>' if filename in SERVICE_FILES else ''
-    return (f'<nav class="crumbs wrap" aria-label="You are here"><a href="index.html">Home</a><span aria-hidden="true">›</span>'
+    return (f'<nav class="crumbs" aria-label="You are here"><a href="index.html">Home</a><span aria-hidden="true">›</span>'
             f'{mid}<span aria-current="page">{CRUMB[filename].replace("&", "&amp;")}</span></nav>')
 
 
@@ -158,7 +157,10 @@ def page(filename, title, description, body):
     if box:
         i = body.index('</section>') + len('</section>')
         body = body[:i] + '\n' + box + body[i:]
-    body = crumbs(filename) + '\n' + body
+    here = lambda f: ' aria-current="page"' if f == filename else ''
+    about_links = (f'<nav class="about-links" aria-label="Read more about being Neurodivergent"><span class="ab-label">Read here for more on</span>'
+                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>Being Neurodivergent<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
+    body = f'<div class="wrap top-row">{crumbs(filename)}{about_links}</div>\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
     html = f'''<!doctype html>
@@ -175,7 +177,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=52">
+<link rel="stylesheet" href="css/style.css?v=54">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>

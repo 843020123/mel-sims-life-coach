@@ -664,12 +664,13 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 html.calm .review-bar { background: var(--white); color: var(--ink); border-bottom: 2px solid var(--sage); }
 html.calm .review-bar .stars { color: var(--ink); }
 
-/* Links to the two About pages, under the reviews strip */
-.about-bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 24px; background: var(--sage); color: var(--ink); padding: 0 16px; font-size: 16px; }
-.about-bar a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
-@media (max-width: 760px) { .about-bar { gap: 0 18px; padding: 0 8px; font-size: 15px; } .about-bar .ab-label { display: none; } }
-@media (max-width: 380px) { .about-bar { gap: 0 12px; font-size: 14px; } }
-html.calm .about-bar { background: var(--white); border-bottom: 2px solid var(--sage); }
+/* Row under the menu: the "Home >" trail, and links to the two About pages */
+.top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; }
+.about-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-size: 16px; margin-left: auto; }
+.about-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
+@media (max-width: 760px) { .top-row { flex-direction: column; align-items: flex-start; } .about-links { margin-left: 0; gap: 0 18px; font-size: 15px; } .about-links .ab-label { display: none; } }
+@media (max-width: 480px) { .about-links .ab-arrow { display: none; } }
+@media (max-width: 380px) { .about-links { gap: 0 12px; font-size: 14px; } }
 
 /* One consistent gap between sections, on every page */
 :root { --gap: 48px; }
