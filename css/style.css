@@ -606,3 +606,11 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 
 /* Light-hearted note above a photo */
 .photo-note { margin: 0 0 10px; font-weight: 700; color: var(--terracotta); }
+
+/* The Physical Body page: how strong the research is, and a link to it */
+.evidence { align-self: flex-start; font-size: 15px; font-weight: 700; background: var(--white); border-radius: 999px; padding: 4px 12px; }
+.card .more-link { margin-top: auto; padding-top: 4px; font-weight: 700; }
+/* ADHD page on phones: bigger, squarer photo so the plants can be seen */
+@media (max-width: 760px) {
+  .page-hero .media--photo img[alt*="Mel"] { width: 100%; max-width: 300px; height: auto; border-radius: 28px !important; }
+}

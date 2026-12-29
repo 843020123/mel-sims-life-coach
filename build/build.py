@@ -175,7 +175,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=42">
+<link rel="stylesheet" href="css/style.css?v=43">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=11" defer></script>
 </head>
@@ -639,7 +639,7 @@ page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims'
 {cta()}''')
 
 # ---------------- The Physical Body ----------------
-# Health claims on this page come only from the studies linked in "Where this comes from". Check any new claim before adding it.
+# Health claims on this page come only from the studies linked in the boxes and in "Where this comes from". Check any new claim before adding it.
 page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Sims',
      'Pain, sleep, gut problems, migraine, hormones and sensory overload: physical conditions that are more common in Neurodivergent people, with links to the research.',
      f'''<section class="page-hero">
@@ -669,7 +669,24 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="conditions">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>Conditions you might have heard about</h2>
+      <p class="lead">Some of these links have been found in large studies. Others are early research, so we can't be sure yet. Having ADHD or being Autistic doesn't mean you have any of them.</p>
+    </div>
+    <div class="grid3">
+      <div class="card card--sage"><p class="evidence">Larger studies</p><h3>EDS (Ehlers-Danlos syndromes)</h3><p>A group of inherited conditions that affect the tissue supporting your joints, skin and organs. A national study in Sweden found that people with EDS were more likely to have an ADHD or Autism diagnosis.</p><p class="more-link">{ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC4932739', 'See the research →')}</p></div>
+      <div class="card card--lilac"><p class="evidence">Larger studies</p><h3>Endometriosis</h3><p>Tissue like the lining of the womb grows in other places, which can be very painful. In a large Swedish study, women with ADHD were more likely to have it.</p><p class="more-link">{ext('https://psychiatryonline.org/doi/10.1176/appi.pn.2020.4b10', 'See the research →')}</p></div>
+      <div class="card card--peach"><p class="evidence">Early research</p><h3>Fibromyalgia and ME/CFS</h3><p>Fibromyalgia causes widespread pain. ME/CFS causes extreme tiredness that gets worse after doing things. In a small UK study, adults with conditions like these were far more likely to screen positive for Autism and ADHD.</p><p class="more-link">{ext('https://www.bsms.ac.uk/about/news/2026/new-study-reveals-high-rates-of-likely-undiagnosed-autism-and-adhd-in-people-with-chronic-pain-and-fatigue.aspx', 'See the research →')}</p></div>
+      <div class="card card--butter"><p class="evidence">Early research</p><h3>POTS</h3><p>Your heart races when you stand up, and you may feel dizzy or faint. In a small study, people with POTS had more ADHD-type attention difficulties than people without it.</p><p class="more-link">{ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC2758320', 'See the research →')}</p></div>
+      <div class="card card--sage"><p class="evidence">Early research</p><h3>Jaw pain and teeth grinding</h3><p>Teeth grinding is often reported in children with ADHD and Autistic children. There is less research on jaw pain in adults.</p><p class="more-link">{ext('https://pubmed.ncbi.nlm.nih.gov/35218239/', 'See the research →')}</p></div>
+      <div class="card card--lilac"><p class="evidence">Early research</p><h3>MCAS (mast cell activation syndrome)</h3><p>Your body releases too much of the chemicals behind allergic reactions. It often appears alongside POTS and very bendy joints, but a direct link with ADHD or Autism has not been proven.</p><p class="more-link">{ext('https://pubmed.ncbi.nlm.nih.gov/40352770/', 'See the research →')}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm">
       <h2>When your senses are overloaded</h2>
@@ -686,7 +703,7 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   </div>
 </section>
 
-<section class="section section--white">
+<section class="section">
   <div class="wrap grid2">
     <div class="card card--line">
       <h2 style="font-size:28px">Talking to your GP</h2>
