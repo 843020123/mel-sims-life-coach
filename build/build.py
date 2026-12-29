@@ -286,12 +286,11 @@ def instagram():
 
 BOOKS = [
     {
-        'key': 'different-minds', 'title': 'Different Minds', 'subtitle': 'How We Can Help Our Autistic School Children Thrive',
-        'author': 'Pete Wharmby', 'meta': 'Vermilion (Penguin), 2026',
-        'for': 'Parents, carers and teachers of Autistic children',
-        'mel': 'A must read for helping our Autistic school age kids thrive. It is not a tantrum or disobedience but sensory overwhelm, justice sensitivity, RSD or complete shutdown. Please read it for you and them, and share it with a teacher.',
-        'why': '',
-        'post': 'https://www.instagram.com/reel/DeeQw7ikZCL/', 'colour': 'var(--ink)', 'accent': 'var(--coral)', 'img': 'images/cover-different-minds.jpg',
+        'key': 'women-add', 'title': 'Women with Attention Deficit Disorder', 'subtitle': 'Embrace Your Differences and Transform Your Life',
+        'author': 'Sari Solden', 'meta': '1995, revised edition 2005',
+        'for': 'Women who have spent years feeling overwhelmed and different',
+        'mel': '', 'why': 'The groundbreaking book showing ADHD affects women as much as men, often hidden behind anxiety, overwhelm and disorganisation.',
+        'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6',
     },
     {
         'key': 'untypical', 'title': 'Untypical', 'subtitle': 'How the world isn’t built for autistic people and what we should all do about it',
@@ -322,11 +321,12 @@ BOOKS = [
         'post': '', 'colour': '#1F4E79', 'accent': '#F3EDC8',
     },
     {
-        'key': 'women-add', 'title': 'Women with Attention Deficit Disorder', 'subtitle': 'Embrace Your Differences and Transform Your Life',
-        'author': 'Sari Solden', 'meta': '1995, revised edition 2005',
-        'for': 'Women who have spent years feeling overwhelmed and different',
-        'mel': '', 'why': 'The groundbreaking book showing ADHD affects women as much as men, often hidden behind anxiety, overwhelm and disorganisation.',
-        'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6',
+        'key': 'different-minds', 'title': 'Different Minds', 'subtitle': 'How We Can Help Our Autistic School Children Thrive',
+        'author': 'Pete Wharmby', 'meta': 'Vermilion (Penguin), 2026',
+        'for': 'Parents, carers and teachers of Autistic children',
+        'mel': 'A must read for helping our Autistic school age kids thrive. It is not a tantrum or disobedience but sensory overwhelm, justice sensitivity, RSD or complete shutdown. Please read it for you and them, and share it with a teacher.',
+        'why': '',
+        'post': 'https://www.instagram.com/reel/DeeQw7ikZCL/', 'colour': 'var(--ink)', 'accent': 'var(--coral)', 'img': 'images/cover-different-minds.jpg',
     },
     {
         'key': 'explaining-audhd', 'title': 'Explaining AuDHD', 'subtitle': 'The Expert-Led Guide to Autism and ADHD Co-concurrence',
