@@ -1108,6 +1108,7 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
           <label><input type="checkbox" name="help" value="Access to Work">Access to Work</label>
           <label><input type="checkbox" name="help" value="Couples">Couples</label>
           <label><input type="checkbox" name="help" value="My child">My child</label>
+          <label><input type="checkbox" name="help" value="Parenting">Parenting</label>
         </div>
       </fieldset>
       <fieldset>
