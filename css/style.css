@@ -654,3 +654,12 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
 /* Keep the menu, long booking button and Reading settings on one line */
 @media (min-width: 1281px) { .nav { gap: 4px 15px; } .nav .btn { padding: 10px 16px; } }
 @media (min-width: 961px) and (max-width: 1100px) { .nav { gap: 4px 11px; font-size: 15px; } .nav .btn { font-size: 15px; padding: 10px 12px; } .nav a, .nav summary { white-space: nowrap; } }
+
+/* Google reviews strip at the very top of every page */
+.review-bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 12px; background: var(--navy); color: #fff; text-decoration: none; padding: 9px 16px; font-size: 16px; line-height: 1.4; min-height: 44px; }
+.review-bar:hover { background: var(--navy-deep); color: #fff; }
+.review-bar .stars { color: #F6C445; letter-spacing: 2px; }
+.review-bar .rb-more { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 420px) { .review-bar { font-size: 15px; gap: 0 8px; padding: 8px 10px; } .review-bar .stars { letter-spacing: 0; } .review-bar .rb-more { display: none; } .review-bar span:nth-child(2) { text-decoration: underline; text-underline-offset: 3px; } }
+html.calm .review-bar { background: var(--white); color: var(--ink); border-bottom: 2px solid var(--sage); }
+html.calm .review-bar .stars { color: var(--ink); }
