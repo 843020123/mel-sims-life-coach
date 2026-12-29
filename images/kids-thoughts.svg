@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><marker id="a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M1 1l7 4-7 4" fill="none" stroke="context-stroke" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="600" height="600" fill="#FBE3D6"/>
+<g fill="none" stroke-width="7" stroke-linecap="round">
+<path d="M230 300C120 330 40 270 60 190S190 120 180 200 60 190 70 60" stroke="#2F6B5E" marker-end="url(#a)"/>
+<path d="M250 220C200 120 230 40 310 50S380 150 310 130 300 30 400 36" stroke="#C8383F" marker-end="url(#a)"/>
+<path d="M370 300C470 330 560 280 545 200S420 130 430 205 550 190 535 70" stroke="#7A4E9E" marker-end="url(#a)"/>
+<path d="M220 370C130 400 60 380 50 440S140 500 130 430 60 350 40 330" stroke="#F08A5D" marker-end="url(#a)"/>
+<path d="M380 370C470 400 540 370 550 430S470 500 465 440 530 360 562 340" stroke="#1F4E79" marker-end="url(#a)"/>
+</g>
+<path d="M150 600c0-78 60-122 125-128h50c65 6 125 50 125 128z" fill="#F6C445"/>
+<path d="M215 505c30 24 140 24 170 0" fill="none" stroke="#D9A21F" stroke-width="7" stroke-linecap="round"/>
+<path d="M272 420h56v58c-12 20-44 20-56 0z" fill="#B97A55"/>
+<circle cx="178" cy="262" r="44" fill="#2B1A14"/><circle cx="422" cy="262" r="44" fill="#2B1A14"/>
+<circle cx="205" cy="350" r="18" fill="#C68A63"/><circle cx="395" cy="350" r="18" fill="#C68A63"/>
+<ellipse cx="300" cy="338" rx="98" ry="104" fill="#C68A63"/>
+<path d="M200 330c-14-88 38-132 100-132s114 44 100 132c-10-20-18-34-26-44-48 14-104 14-148 0-8 10-16 24-26 44z" fill="#2B1A14"/>
+<g fill="#fff"><circle cx="262" cy="340" r="20"/><circle cx="338" cy="340" r="20"/></g>
+<g fill="#2B1A14"><circle cx="266" cy="334" r="10"/><circle cx="342" cy="334" r="10"/></g>
+<path d="M244 308c8-6 20-7 30-2M328 306c10-5 22-4 30 2" fill="none" stroke="#2B1A14" stroke-width="5" stroke-linecap="round"/>
+<circle cx="236" cy="378" r="15" fill="#F08A5D" opacity=".55"/><circle cx="364" cy="378" r="15" fill="#F08A5D" opacity=".55"/>
+<path d="M282 398c10-8 14 6 22 0s10-5 14-2" fill="none" stroke="#2B1A14" stroke-width="5" stroke-linecap="round"/>
+<g font-family="'Comic Sans MS','Atkinson Hyperlegible',system-ui,sans-serif" font-weight="700" font-size="29" fill="#0F1A3D" text-anchor="middle">
+<text x="150" y="104" transform="rotate(-6 150 104)">too loud</text><text x="470" y="112" transform="rotate(8 470 112)">why?</text>
+<text x="140" y="180" transform="rotate(-4 140 180)" font-size="25">wait!</text><text x="342" y="178" transform="rotate(4 342 178)">not fair</text>
+<text x="90" y="540" transform="rotate(-6 90 540)">I'm stuck</text><text x="515" y="540" transform="rotate(6 515 540)">maybe</text>
+</g>
+</svg>

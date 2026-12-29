@@ -870,7 +870,7 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
 
 <section class="section section--white">
   <div class="wrap split">
-    <div class="side stack"><h2>Does this sound like your child?</h2><figure class="side-figure"><img class="side-photo" src="images/kids-smiling.jpg" alt="Mel as a girl, smiling, with a fringe and a turquoise T-shirt" width="720" height="900" loading="lazy"><figcaption>Me as a girl. Nobody knew I was Neurodivergent, including me.</figcaption></figure></div>
+    <div class="side stack"><h2>Does this sound like your child?</h2><img class="side-photo" src="images/kids-thoughts.svg" alt="Drawing of a child with swirling thoughts around them: too loud, why, wait, not fair, I’m stuck, maybe" width="600" height="600" loading="lazy"></div>
     <div class="main stack">
       <ul class="ticks">
         <li>Few friends, or overlooked when it comes to parties and social events</li>
