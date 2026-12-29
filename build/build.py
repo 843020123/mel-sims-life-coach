@@ -116,7 +116,6 @@ SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'ki
 SUMMARIES = {
     'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
-    'kids.html': ['One-to-one Coaching for children from age 9', 'Support for parents, and sessions for schools', 'Start with a free 20-minute call'],
     'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
     'events.html': ['Neurodiversity Celebration Week: 15 to 19 March 2027', 'World Autism Acceptance Month: April', 'ADHD Awareness Month: October'],
 }
@@ -859,18 +858,13 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
       <p class="lead">Children need to feel comfortable having emotions and learn which ones help or harm their minds. Teaching self-compassion is key to helping them feel happier about who they are.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a></div>
     </div>
-    <div class="media">
-      <figure class="quote quote--light" style="background:var(--butter)">{STARS}
-        <blockquote><p style="font-size:19px">“{GOOGLE_KIDS[0][2]}”</p></blockquote>
-        <figcaption>{GOOGLE_KIDS[0][0]} · Google review · {GOOGLE_KIDS[0][1]}</figcaption>
-      </figure>
-    </div>
+    <div class="media" style="flex:0 1 420px"><img src="images/kids-thoughts.svg" alt="Drawing of a child with swirling thoughts around them: too loud, why, wait, not fair, I’m stuck, maybe" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 
 <section class="section section--white">
   <div class="wrap split">
-    <div class="side stack"><h2>Does this sound like your child?</h2><img class="side-photo" src="images/kids-thoughts.svg" alt="Drawing of a child with swirling thoughts around them: too loud, why, wait, not fair, I’m stuck, maybe" width="600" height="600" loading="lazy"></div>
+    <div class="side stack"><h2>Does this sound like your child?</h2></div>
     <div class="main stack">
       <ul class="ticks">
         <li>Few friends, or overlooked when it comes to parties and social events</li>
@@ -879,6 +873,10 @@ page('kids.html', 'ADHD Coaching for Kids — Mel Sims',
         <li>A daughter who seems dreamy, well behaved and bright, but can't regulate her emotions — ND girls often go under the radar</li>
       </ul>
       <p class="muted">I don't Coach children to sit still, stop fidgeting or keep tidier rooms.</p>
+      <figure class="quote quote--light" style="background:var(--butter)">{STARS}
+        <blockquote><p style="font-size:19px">“{GOOGLE_KIDS[0][2]}”</p></blockquote>
+        <figcaption>{GOOGLE_KIDS[0][0]} · Google review · {GOOGLE_KIDS[0][1]}</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -921,7 +919,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
       <p class="lead">Midlife is when many women discover they're Neurodivergent — and when those who already know can find everything harder. Brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
-    <div class="media"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:32px;object-position:45% 25%"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:32px;object-position:45% 25%"></div>
   </div>
 </section>
 
