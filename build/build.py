@@ -19,7 +19,7 @@ ATW = 'https://www.gov.uk/access-to-work/eligibility'
 
 SERVICES = [
     ('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD'),
-    ('couples.html', 'Neurodivergent couples'),
+    ('couples.html', 'Neurodivergent Couples'),
     ('kids.html', 'ADHD Coaching for kids'),
     ('menopause.html', 'Menopause &amp; your ND brain'),
     ('workplace.html', 'Workplace &amp; Access to Work'),
@@ -216,7 +216,7 @@ def icon(name):
 
 SERVICE_CARDS = f'''<div class="grid5">
   <a class="card card--sage" href="adhd-autism-audhd.html">{icon('person')}<h3>ADHD, Autism &amp; AuDHD</h3><p>One-to-one Coaching for adults and teens — overwhelm, masking, RSD, burnout and self-trust.</p><span class="more">Learn more →</span></a>
-  <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent couples</h3><p>When one or both of you are Neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
+  <a class="card card--peach" href="couples.html">{icon('two')}<h3>Neurodivergent Couples</h3><p>When one or both of you are Neurodivergent — understand each other and communicate with less friction.</p><span class="more">Learn more →</span></a>
   <a class="card card--butter" href="kids.html">{icon('star')}<h3>ADHD Coaching for kids</h3><p>Gentle Coaching that helps children understand their brilliant brains — from age 9.</p><span class="more">Learn more →</span></a>
   <a class="card card--rose" href="menopause.html">{icon('moon')}<h3>Menopause &amp; your ND brain</h3><p>When perimenopause makes ADHD and Autistic traits feel harder — overwhelm, brain fog and big emotions.</p><span class="more">Learn more →</span></a>
   <a class="card card--lilac" href="workplace.html">{icon('case')}<h3>Workplace &amp; Access to Work</h3><p>Workplace Strategy Coaching for employees, managers and organisations. Access to Work supplier.</p><span class="more">Learn more →</span></a>
@@ -827,7 +827,7 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
-      <p class="pill">Neurodivergent couples Coaching</p>
+      <p class="pill">Neurodivergent Couples Coaching</p>
       <h1>Understand each other's brains — and argue less about them.</h1>
       <p class="lead">For couples where one or both of you are Neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a></div>
