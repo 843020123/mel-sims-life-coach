@@ -580,6 +580,10 @@ page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims'
   <div class="wrap">
     <div class="text stack">
       <p class="pill">About Neurodivergence</p>
+      <div class="card stack-sm" style="background:var(--navy);color:#fff">
+        <p class="lead" style="color:#fff">Being Neurodivergent affects our entire central nervous system, which includes our brain, and affects our body.</p>
+        <p><a href="the-physical-body.html" style="color:#fff;font-weight:700">Read more about The Physical Body →</a></p>
+      </div>
       <h1>Does any of this sound familiar?</h1>
       <p class="lead">Traits that can be harmful when they're internalised and not understood.</p>
       <ul class="chips">
