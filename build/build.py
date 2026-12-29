@@ -488,7 +488,7 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
     <div class="grid3">
       <div class="card card--sage story-card">
         <img src="images/mel-school.jpg" alt="Mel as a girl in her red school jumper" width="520" height="650" loading="lazy">
-        <div class="stack-sm"><h3>Childhood masking</h3><p>I was a confident A-grade pupil, always wanting to please my teachers, but sensitive and awkward at friendships. I disliked groups, small talk and shopping, plus I had a high sensory profile. Like so many neurodivergent girls, I got bullied, and my first burnout was at 13.</p></div>
+        <div class="stack-sm"><h3>Childhood masking</h3><p>I was a confident A-grade pupil, always wanting to please my teachers, but sensitive and awkward at friendships. I disliked groups, small talk and shopping, plus I had a high sensory profile. I liked maths and nature, and was a bookworm. Like so many neurodivergent girls, I got bullied, and my first burnout was at 13. The RSD (Rejection Sensitive Dysphoria) feelings were debilitating.</p></div>
       </div>
       <div class="card card--lilac story-card">
         <img src="images/mel-younger.jpg" alt="Mel as a young woman, outdoors in an orange headband" width="520" height="650" loading="lazy">
