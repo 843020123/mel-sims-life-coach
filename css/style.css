@@ -119,9 +119,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-text h1 .sub { display: block; margin-top: 12px; font-size: 0.72em; font-weight: 700; color: var(--terracotta); }
 .hero-media { flex: 1 1 400px; position: relative; }
 .hero-media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 45% 30%; border-radius: 32px; background: var(--sage); }
-.float-card { position: absolute; left: -20px; bottom: 32px; background: var(--white); border-radius: 20px; padding: 16px 20px; box-shadow: 0 12px 32px rgba(23,50,45,0.12); max-width: 310px; font-size: 15px; }
-.float-card strong { display: block; font-size: 16px; }
-@media (max-width: 640px) { .float-card { position: static; margin-top: 16px; max-width: none; } }
 
 .page-hero { padding: 40px 0 72px; }
 .page-hero .wrap { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
@@ -365,19 +362,16 @@ html.calm .story { background: var(--white); border: 2px solid var(--ink); box-s
   .hero .wrap { gap: 24px; }
   .hero-media { order: -1; flex: 1 1 100%; display: flex; align-items: center; gap: 16px; }
   .hero-media img { flex: 0 0 104px; width: 104px; height: 104px; aspect-ratio: 1 / 1; border-radius: 50%; object-position: 45% 30%; box-shadow: 0 6px 18px rgba(23,50,45,0.15); }
-  .float-card { position: static; margin: 0; padding: 0; background: none; box-shadow: none; max-width: none; font-size: 15px; }
   .page-hero .media { order: -1; flex: 0 0 auto; width: 100%; }
   .page-hero .media img { width: 160px; height: 160px; aspect-ratio: 1 / 1 !important; border-radius: 24px !important; object-fit: contain; }
   .page-hero .media img[alt*="Mel"] { border-radius: 50% !important; object-fit: cover; }
   .page-hero .media .quote { width: 100%; }
 }
-.float-card .hi { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; margin-bottom: 2px; }
 
 /* Phones: a warmer, simpler first screen */
 @media (max-width: 760px) {
   .hero-media { background: var(--peach); border-radius: 24px; padding: 16px; gap: 16px; }
   .hero-media img { flex-basis: 88px; width: 88px; height: 88px; border: 3px solid var(--white); }
-  .float-card .hi { font-size: 22px; }
   .hero-text { gap: 18px; }
   .hero-text .pill { display: none; }
   .hero-text h1 { font-size: 34px; order: 1; }
@@ -508,14 +502,12 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
 .mail-link { display: inline-flex; align-items: center; gap: 8px; }
 .mail-icon { flex: 0 0 auto; }
 
-.float-card p + p { margin-top: 8px; }
 
 /* Tablets and small laptops: keep Mel's photo beside the home page text instead of dropping below it, very large */
 @media (min-width: 761px) and (max-width: 1100px) {
   .hero .wrap { flex-wrap: nowrap; gap: 36px; align-items: flex-start; }
   .hero-text { flex: 1 1 0; min-width: 0; }
   .hero-media { flex: 0 0 34%; }
-  .hero-media .float-card { position: static; margin-top: 16px; max-width: none; }
 }
 
 /* About page: portrait beside the text, smaller on tablets */
@@ -541,19 +533,25 @@ html.calm .site-footer a, html.calm .site-footer strong { color: var(--ink) !imp
 .hero-text .more { font-weight: 700; order: 6; }
 @media (min-width: 761px) { .hero-text .more { order: 0; } }
 
-/* Home page: "I'm Mel" box in navy, matching Mel's top in the photo */
-.hero-media .float-card { background: #0F1A3D; color: #FFFFFF; }
-@media (max-width: 760px) {
-  .hero-media { background: #0F1A3D; }
-  .hero-media .float-card { background: none; }
-}
-/* Calm colours setting: plain white box with dark text */
-html.calm .hero-media .float-card { background: var(--white); color: var(--ink); border: 2px solid var(--sage); }
-@media (max-width: 760px) {
-  html.calm .hero-media { background: var(--white); border: 2px solid var(--sage); }
-  html.calm .hero-media .float-card { background: none; border: 0; }
-}
-
 /* Home page top section: let each line run to the end of the box */
 .hero-text .story, .hero-text .lead { max-width: none; }
 .hero-text .story p, .hero-text .story strong, .hero-text .lead { max-width: none; text-wrap: wrap; }
+
+/* Home page: "I'm Mel" box, the first box people read. Navy to match Mel's top */
+.intro-card { background: #0F1A3D; color: #FFFFFF; border-radius: 24px; padding: 26px 30px; max-width: 640px; font-size: 20px; line-height: 1.55; }
+.intro-card p { max-width: none; text-wrap: wrap; }
+.intro-card strong { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 32px; line-height: 1.2; margin-bottom: 4px; }
+.intro-top p { font-weight: 700; }
+.intro-top + p { margin-top: 12px; }
+.intro-top img { display: none; }
+@media (max-width: 760px) {
+  .hero .hero-media { display: none; }
+  .intro-card { order: 0; font-size: 18px; margin-left: -20px; margin-right: -20px; padding: 22px 20px; max-width: none; }
+  .intro-card strong { font-size: 28px; }
+  .intro-top { display: flex; align-items: center; gap: 16px; }
+  .intro-top img { display: block; flex: 0 0 96px; width: 96px; height: 96px; object-fit: cover; object-position: 45% 30%; border-radius: 50%; border: 3px solid var(--white); }
+}
+html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px solid var(--ink); }
+
+/* Home page: photo starts level with the top of the text */
+@media (min-width: 1101px) { .hero .wrap { align-items: flex-start; } }
