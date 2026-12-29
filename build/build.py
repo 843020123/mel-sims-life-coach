@@ -116,7 +116,6 @@ SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'ki
 SUMMARIES = {
     'the-physical-body.html': ['Some physical conditions are more common in Neurodivergent people', 'More common doesn’t mean certain. You may have none of these', 'I’m a Coach, not a doctor, so please talk to your GP about symptoms'],
     'workplace.html': ['Training, Coaching and Co-Coaching for ND staff and managers', 'Can be paid for by Access to Work or a training budget', 'I will beat any like-for-like Access to Work quote you show me'],
-    'menopause.html': ['Changing hormones can make ADHD and Autistic traits feel much harder', 'Coaching for overwhelm, brain fog, emotions and self-compassion', 'Works alongside your GP or menopause specialist, not instead of them'],
     'events.html': ['Neurodiversity Celebration Week: 15 to 19 March 2027', 'World Autism Acceptance Month: April', 'ADHD Awareness Month: October'],
 }
 
@@ -919,19 +918,19 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
       <p class="lead">Midlife is when many women discover they're Neurodivergent — and when those who already know can find everything harder. Brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
-    <div class="media" style="flex:0 1 420px"><img src="images/mel-beach.jpg" alt="Mel Sims" width="1158" height="992" style="aspect-ratio:1/1;border-radius:32px;object-position:45% 25%"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/menopause-whirl.svg" alt="Drawing of a midlife woman with her hand to her forehead, surrounded by a clock, calendar, keys, clouds, a moon and a flame" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 
 <section class="section section--white">
-  <div class="wrap split">
-    <div class="side stack-sm"><h2>Why it can feel harder now</h2><p class="muted">In plain words, from current research.</p></div>
-    <div class="main stack">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm"><h2>Why it can feel harder now</h2><p class="muted">In plain words, from current research.</p></div>
+    <div class="grid3">
       <div class="card card--sage"><h3>Oestrogen and dopamine are linked</h3><p>Oestrogen helps the brain use dopamine, the chemical behind focus, motivation and emotional balance. During perimenopause oestrogen rises and falls unpredictably, then stays low. ADHD brains already run short on dopamine, so attention, memory and emotions can take a bigger hit.</p></div>
       <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and Autism were missed in a lot of girls. Many women only recognise their Neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
       <div class="card card--peach"><h3>Autistic traits can intensify</h3><p>Autistic women describe sensory sensitivities, emotional regulation and burnout all becoming more intense during menopause, and research suggests their menopause symptoms are often more severe. Many also say they don't fit into typical menopause groups.</p></div>
-      <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where Coaching helps.</p>
     </div>
+    <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where Coaching helps.</p>
   </div>
 </section>
 
