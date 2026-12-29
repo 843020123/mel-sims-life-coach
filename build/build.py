@@ -41,6 +41,7 @@ def header(current):
     items = ''.join(f'<a href="{f}"{cur(f)}>{t}</a>' for f, t in SERVICES)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <a class="review-bar" href="{REVIEWS}" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5.0</strong> from 41 Google reviews</span> <span class="rb-more">Read them →</span></a>
+<nav class="about-bar" aria-label="Read more about being Neurodivergent"><span class="ab-label">Read here for more on</span><a href="neurodivergence.html"{cur('neurodivergence.html')}>Being Neurodivergent →</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body →</a></nav>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></a>
@@ -181,7 +182,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=50">
+<link rel="stylesheet" href="css/style.css?v=51">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
