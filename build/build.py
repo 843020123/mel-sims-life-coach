@@ -930,11 +930,11 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm"><h2>Why it can feel harder now</h2><p class="muted">In plain words, from current research.</p></div>
     <div class="grid3">
-      <div class="card card--sage"><h3>Oestrogen and dopamine are linked</h3><p>Oestrogen helps the brain use dopamine, the chemical behind focus, motivation and emotional balance. During perimenopause oestrogen rises and falls unpredictably, then stays low. ADHD brains already run short on dopamine, so attention, memory and emotions can take a bigger hit.</p></div>
-      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and Autism were missed in a lot of girls. Many women only recognise their Neurodivergence in their 40s and 50s, when hormone changes make it impossible to keep holding everything together — and a late diagnosis often comes with grief for the struggles that could have been avoided.</p></div>
-      <div class="card card--peach"><h3>Autistic traits can intensify</h3><p>Autistic women describe sensory sensitivities, emotional regulation and burnout all becoming more intense during menopause, and research suggests their menopause symptoms are often more severe. Many also say they don't fit into typical menopause groups.</p></div>
+      <div class="card card--sage"><h3>Oestrogen and dopamine are linked</h3><p>Oestrogen helps your brain use dopamine, which drives focus, motivation and mood. As it drops, ADHD traits like overwhelm and RSD can feel stronger.</p></div>
+      <div class="card card--lilac"><h3>Many women are only diagnosed now</h3><p>ADHD and Autism were missed in a lot of girls. Finding out in your 40s or 50s can bring relief, and grief too.</p></div>
+      <div class="card card--peach"><h3>Autistic traits can intensify</h3><p>Sensory overload, big emotions and burnout can all feel stronger. Menopause symptoms are often more severe too.</p></div>
     </div>
-    <p class="muted" style="font-size:16px">Everyone is different, and the research is still young — one UK study found ADHD didn't directly change menopause symptoms, but did shape how women experienced them. That's exactly where Coaching helps.</p>
+    <p class="muted" style="font-size:16px">Everyone is different, and the research is still young.</p>
   </div>
 </section>
 
