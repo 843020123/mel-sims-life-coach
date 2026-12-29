@@ -51,8 +51,8 @@ def header(current):
         <div class="menu">{items}</div>
       </details>
       <details class="nav-dropdown nav-dropdown--about">
-        <summary{' style="font-weight:700"' if current == 'about.html' else ''}>About</summary>
-        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="adhd-autism-audhd.html#neurodivergence">Neurodivergence</a></div>
+        <summary{' style="font-weight:700"' if current in ('about.html', 'neurodivergence.html') else ''}>About</summary>
+        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>Neurodivergence</a></div>
       </details>
       <a href="events.html"{cur('events.html')}>Events</a>
       <a href="books.html"{cur('books.html')}>Books</a>
@@ -108,7 +108,7 @@ def cta(dark=False, title='Not sure where to start?',
 
 
 CRUMB = {
-    'about.html': 'About Mel', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
+    'about.html': 'About Mel', 'neurodivergence.html': 'Neurodivergence', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
     'couples.html': 'Couples Coaching', 'kids.html': 'Coaching for kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
     'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND brain',
 }
@@ -154,6 +154,9 @@ def page(filename, title, description, body):
     if box:
         i = body.index('</section>') + len('</section>')
         body = body[:i] + '\n' + box + body[i:]
+    if filename in SERVICE_FILES:  # link to the Neurodivergence page, just above the "book a call" banner
+        i = body.rindex('<section class="section" style="padding-top:0">')
+        body = body[:i] + '<section class="section nd-link"><div class="wrap"><a class="btn btn--outline" href="neurodivergence.html">Read here for more on Being Neurodivergent →</a></div></section>\n\n' + body[i:]
     body = crumbs(filename) + '\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
@@ -171,7 +174,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=36">
+<link rel="stylesheet" href="css/style.css?v=37">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=11" defer></script>
 </head>
@@ -545,23 +548,39 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
   </div>
 </section>
 
-<section class="section section--white" id="neurodivergence">
-  <div class="wrap split">
-    <div class="side stack-sm"><h2>Does any of this sound familiar?</h2><p class="muted">Traits that can be harmful when they're internalised and not understood.</p></div>
-    <div class="main">
-      <ul class="chips">
-        <li style="background:var(--sage)">Being late</li><li style="background:var(--sage)">People pleasing</li><li style="background:var(--sage)">Losing things</li><li style="background:var(--sage)">Avoiding</li><li style="background:var(--sage)">Fretting &amp; dwelling</li><li style="background:var(--sage)">Interrupting</li><li style="background:var(--sage)">Forgetting</li><li style="background:var(--sage)">Procrastinating</li><li style="background:var(--sage)">Ruminating</li><li style="background:var(--sage)">Overreacting</li>
-        <li style="background:var(--lilac)">Rejection Sensitive Dysphoria (RSD)</li><li style="background:var(--lilac)">Imposter syndrome</li><li style="background:var(--lilac)">No boundaries</li><li style="background:var(--lilac)">Emotional dysregulation</li><li style="background:var(--lilac)">High alert</li><li style="background:var(--lilac)">Not socialising</li><li style="background:var(--lilac)">Anxiety</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="wrap grid3">
     <div class="card card--sage"><h3>Emotions first</h3><p>I'm not going to tell you to buy a new diary. We focus on how you feel, so you can thrive — the executive-function stuff gets easier from there.</p></div>
     <div class="card card--lilac"><h3>Aim for a B minus</h3><p>“I can do this — but at what cost?” Stop aiming for an A grade if it causes burnout, overwhelm and meltdowns.</p></div>
     <div class="card card--peach"><h3>Diagnosis optional</h3><p>Diagnosed, waiting, or deciding not to — it doesn't matter to me. I'm focused on helping you feel better and happier.</p></div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="wrap split">
+    <div class="side"><h2>What we do together</h2></div>
+    <div class="main stack">
+      <p>In our sessions we look at the expectations you live by (are they even yours?), your values, behaviour, interactions and self-beliefs — and what's holding you back from how you'd like to feel. You'll learn self-compassion and stop resisting or over-compensating for who you are.</p>
+    </div>
+  </div>
+</section>
+
+{cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes. Access to Work grants can help here too.")}''')
+
+# ---------------- Neurodivergence ----------------
+page('neurodivergence.html', 'Neurodivergence: traits and feelings — Mel Sims',
+     'Does any of this sound familiar? Common ADHD, Autism and AuDHD traits, an interactive feelings wheel, and Mel’s own words on being Neurodivergent.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">About Neurodivergence</p>
+      <h1>Does any of this sound familiar?</h1>
+      <p class="lead">Traits that can be harmful when they're internalised and not understood.</p>
+      <ul class="chips">
+        <li style="background:var(--sage)">Being late</li><li style="background:var(--sage)">People pleasing</li><li style="background:var(--sage)">Losing things</li><li style="background:var(--sage)">Avoiding</li><li style="background:var(--sage)">Fretting &amp; dwelling</li><li style="background:var(--sage)">Interrupting</li><li style="background:var(--sage)">Forgetting</li><li style="background:var(--sage)">Procrastinating</li><li style="background:var(--sage)">Ruminating</li><li style="background:var(--sage)">Overreacting</li>
+        <li style="background:var(--lilac)">Rejection Sensitive Dysphoria (RSD)</li><li style="background:var(--lilac)">Imposter syndrome</li><li style="background:var(--lilac)">No boundaries</li><li style="background:var(--lilac)">Emotional dysregulation</li><li style="background:var(--lilac)">High alert</li><li style="background:var(--lilac)">Not socialising</li><li style="background:var(--lilac)">Anxiety</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -594,13 +613,12 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
         <blockquote><p style="font-size:19px">“I always felt different, so without the words to describe my ADHD, I over-compensated at school, university, work, with friends and in relationships. I burnt out. I was so very tired of masking until I realised I was Neurodiverse at 48. Now I have come home to myself and it feels amazing. I sit with my feelings unmasked. You can too.”</p></blockquote>
         <figcaption>Mel</figcaption>
       </figure>
-      <p>In our sessions we look at the expectations you live by (are they even yours?), your values, behaviour, interactions and self-beliefs — and what's holding you back from how you'd like to feel. You'll learn self-compassion and stop resisting or over-compensating for who you are.</p>
       <p style="font-weight:700">{ext(TALK, 'Watch my talk on the emotions of being Neurodivergent →')}</p>
     </div>
   </div>
 </section>
 
-{cta(title='How would resting from all of this feel?', text="Let's arrange a free discovery chat and start making changes. Access to Work grants can help here too.")}''')
+{cta()}''')
 
 # ---------------- Workplace ----------------
 page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',

@@ -584,3 +584,6 @@ html.calm .intro-card { background: var(--white); color: var(--ink); border: 2px
   .nav { gap: 4px 13px; font-size: 16px; }
   .nav .btn { padding: 10px 14px; }
 }
+
+/* Coaching pages: link to the Neurodivergence page */
+.section.nd-link { padding: 40px 0; }

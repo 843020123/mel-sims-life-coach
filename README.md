@@ -10,6 +10,7 @@ Plain HTML and CSS, no build step needed — it runs on GitHub Pages or any web 
 | `index.html` | Home |
 | `about.html` | About Mel |
 | `adhd-autism-audhd.html` | ADHD, Autism & AuDHD coaching |
+| `neurodivergence.html` | Neurodivergence: traits and feelings wheel |
 | `workplace.html` | Workplace & Access to Work |
 | `couples.html` | Neurodivergent couples coaching |
 | `kids.html` | ADHD coaching for kids |
