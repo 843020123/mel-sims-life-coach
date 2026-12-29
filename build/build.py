@@ -567,7 +567,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
       <p class="lead">Coaching someone who is Neurodivergent needs a qualified Coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side. I get the language. I see you.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
-    <div class="media" style="flex:0 1 420px"><img src="images/busy-brain.svg" alt="Drawing of a person at a laptop with a busy cloud of thoughts above their head" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/mask-off.svg" alt="Drawing of a woman with a calm face, holding the smiling mask she has just taken off" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 
