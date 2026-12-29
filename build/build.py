@@ -730,7 +730,7 @@ page('the-physical-body.html', 'The Physical Body and Neurodivergence — Mel Si
   </div>
 </section>
 
-<section class="section section--white" style="padding-top:0">
+<section class="section section--white" id="spoons" style="padding-top:0">
   <div class="wrap">
     <figure class="quote quote--light" style="background:var(--ground);padding:36px">
       <blockquote><p style="font-size:24px;font-weight:700">“I regularly check in on how my spoons are doing, and if I need to slow down or cancel anything.”</p></blockquote>
@@ -842,7 +842,7 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
     <div class="grid3">
       <div class="card card--sage"><h3>Criticising</h3><p>With RSD, a small comment can feel like a big attack. We look at what was meant, what was heard and how to say it more kindly, avoiding the Drama Triangle.</p></div>
       <div class="card card--lilac"><h3>Correcting</h3><p>Being put right all day is exhausting. So is always being the one who reminds. We find ways to share the load, so nobody feels like the parent or the child.</p></div>
-      <div class="card card--peach"><h3>Shutting down</h3><p>Going quiet can look like not caring, when it may be overwhelm or a flat social battery. We agree how to ask for a break, count your spoons and regroup later.</p></div>
+      <div class="card card--peach"><h3>Shutting down</h3><p>Going quiet can look like not caring, when it may be overwhelm or a flat social battery. We agree how to ask for a break, count your <a href="the-physical-body.html#spoons">spoons</a> and regroup later.</p></div>
     </div>
   </div>
 </section>
