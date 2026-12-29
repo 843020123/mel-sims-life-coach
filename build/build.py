@@ -542,7 +542,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
     <div class="text text--beside-photo stack">
       <p class="pill">ADHD · Autism · AuDHD Coaching</p>
       <h1>Time to rest now and take the mask off — you are not broken</h1>
-      <p class="lead">Coaching someone who is Neurodivergent needs a qualified Coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side.</p>
+      <p class="lead">Coaching someone who is Neurodivergent needs a qualified Coach with first-hand understanding of an ND brain. I've felt the frustration of not knowing why you don't seem like everyone else — so I'm already on your side. I get the language. I see you.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a free discovery call</a><a class="btn btn--outline" href="pricing.html">See pricing</a></div>
     </div>
     <div class="media media--photo"><img src="images/mel-jumper.jpg" alt="Mel Sims smiling, in a patterned jumper" width="450" height="450" style="border-radius:32px;object-position:50% 40%"></div>
