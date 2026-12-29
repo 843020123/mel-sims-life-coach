@@ -917,7 +917,7 @@ page('menopause.html', 'Perimenopause, Menopause &amp; ADHD / Autism Coaching �
     <div class="text stack">
       <p class="pill">Perimenopause · Menopause · ADHD · Autism</p>
       <h1>When the coping strategies that always worked suddenly stop</h1>
-      <p class="lead">Many women only discover they're Neurodivergent in midlife. If you already knew, life can suddenly feel much harder, with brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
+      <p class="lead">Many women only discover they're Neurodivergent in midlife. Life can suddenly feel much harder, with brain fog, overwhelm, big emotions and burnout. You're not imagining it, and you're not failing.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
     <div class="media" style="flex:0 1 420px"><img src="images/menopause-whirl.svg" alt="Drawing of a midlife woman with her hand to her forehead, surrounded by a clock, calendar, keys, clouds, a moon and a flame" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
