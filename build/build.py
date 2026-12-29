@@ -19,10 +19,10 @@ ATW = 'https://www.gov.uk/access-to-work/eligibility'
 
 SERVICES = [
     ('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD'),
-    ('workplace.html', 'Workplace &amp; Access to Work'),
     ('couples.html', 'Neurodivergent couples'),
     ('kids.html', 'ADHD Coaching for kids'),
     ('menopause.html', 'Menopause &amp; your ND brain'),
+    ('workplace.html', 'Workplace &amp; Access to Work'),
 ]
 
 
