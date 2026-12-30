@@ -176,7 +176,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=60">
+<link rel="stylesheet" href="css/style.css?v=61">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -430,7 +430,8 @@ page('index.html',
           <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
           <div><strong>I’m Mel,</strong><p>an ICF Associate Certified Coach and Neurodivergent.</p></div>
         </div>
-        <p>I help those with ADHD &amp; Autism understand themselves and their emotions to live a richer life with more real friends and less overwhelm. In person in Lymington or online.</p>
+        <p>I help Neurodivergent people understand themselves and their emotions to live a richer life with more real friends and less overwhelm. In person in Lymington or online.</p>
+        <div class="nd-means"><p>Neurodivergent includes:</p><ul><li>ADHD</li><li>Autism</li><li>AuDHD (both)</li><li>Dyslexia</li><li>Dyspraxia</li><li>Dyscalculia</li><li>Tourette’s</li></ul><p>Diagnosed or not, you’re welcome here.</p></div>
       </div>
     </div>
     <div class="hero-media">
