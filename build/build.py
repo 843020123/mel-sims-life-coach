@@ -158,7 +158,7 @@ def page(filename, title, description, body):
         body = body[:i] + '\n' + box + body[i:]
     here = lambda f: ' aria-current="page"' if f == filename else ''
     about_links = (f'<nav class="about-links" aria-label="Read more about being Neurodivergent"><span class="ab-label">Read here for more on</span>'
-                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>The Emotional Brain<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
+                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>The Emotional Brain<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-history.html"{here("the-history.html")}>The History<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
     body = f'<div class="wrap top-row">{crumbs(filename)}{about_links}</div>\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
@@ -176,7 +176,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=58">
+<link rel="stylesheet" href="css/style.css?v=59">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -783,7 +783,7 @@ page('the-history.html', 'The History of ADHD, Autism and AuDHD — Mel Sims',
      'A short history of ADHD, Autism and AuDHD: when each was first recognised, how the DSM has changed, and when adults, women and girls were included.',
      f'''<section class="section" id="history">
   <div class="wrap"><div class="history-box stack" style="gap:28px">
-    <div class="stack-sm"><p class="pill" style="background:var(--white)">The History</p><h1>A bit of History</h1><p class="lead">What we know about ADHD and Autism keeps evolving. These dates show how we are still constantly learning, and how so many of us might have been misdiagnosed with anxiety, depression, OCD or something else entirely.</p></div>
+    <div class="history-top"><div class="stack-sm"><p class="pill" style="background:var(--white)">The History</p><h1>A bit of History</h1><p class="lead">What we know about ADHD and Autism keeps evolving. These dates show how we are still constantly learning, and how so many of us might have been misdiagnosed with anxiety, depression, OCD or something else entirely.</p></div><img src="images/dsm-shelf.svg" alt="Drawing of six versions of the DSM on a shelf, from a slim book in 1952 to a much bigger one in 2013" width="600" height="440"></div>
     <div class="stack-sm dsm-box"><h3>What is the DSM?</h3>
       <p>DSM stands for the Diagnostic and Statistical Manual of Mental Disorders. It's a book written by the American Psychiatric Association. It lists the signs a Doctor or specialist looks for before they give a diagnosis.</p>
       <p>It's updated as understanding grows, and each new version gets a number. The first was DSM-I in 1952. The one used now is DSM-5, from 2013, with a text update in 2022 called DSM-5-TR.</p>

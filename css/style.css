@@ -720,3 +720,7 @@ html.calm .review-bar .stars { color: var(--ink); }
 .history-box .dates .tl-now { border-left-color: var(--coral); }
 html.calm .history-box { background: #F3E9EB; }
 @media (max-width: 640px) { .history-box { margin: 0 -20px; padding: 28px 20px; border-radius: 24px; } .history-box .dsm-box { padding: 20px; } }
+.history-top { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.history-top > div { flex: 1 1 0; }
+.history-top img { flex: 0 1 440px; min-width: 0; width: 100%; max-width: 440px; height: auto; }
+@media (max-width: 860px) { .history-top { flex-direction: column; align-items: stretch; gap: 24px; } .history-top > div, .history-top img { flex: none; } }
