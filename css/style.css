@@ -740,10 +740,10 @@ html.calm .nd-means li { background: var(--ground); }
 
 /* Logo */
 .brand { flex-direction: row; align-items: center; gap: 10px; }
-.brand img { width: 58px; height: auto; flex: none; }
+.brand img { width: 54px; height: auto; flex: none; }
 .brand-text { display: flex; flex-direction: column; }
 .brand .brand-text { font-size: inherit; color: inherit; }
-.footer-logo { width: 150px; height: auto; background: #fff; border-radius: 20px; padding: 10px; flex: none; }
+.footer-logo { width: 210px; height: auto; background: #fff; border-radius: 20px; padding: 10px; flex: none; }
 @media (max-width: 480px) { .brand { gap: 8px; } .brand img { width: 46px; } }
 .brand strong, .brand .brand-text > span { white-space: nowrap; }
 @media (min-width: 1281px) {

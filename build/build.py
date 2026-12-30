@@ -43,7 +43,7 @@ def header(current):
 <a class="review-bar" href="{REVIEWS}" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5.0</strong> from 41 Google reviews</span> <span class="rb-more">Read them →</span></a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="images/logo-hummingbird.png" alt="" width="156" height="146"><span class="brand-text"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></span></a>
+    <a class="brand" href="index.html"><img src="images/logo-infinity.svg" alt="" width="100" height="100"><span class="brand-text"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="index.html"{cur('index.html')}>Home</a>
@@ -76,7 +76,7 @@ def header(current):
 
 FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
-    <img class="footer-logo" src="images/logo-mel-sims.png" alt="Mel Sims Coaching for Neurodivergents" width="306" height="280" loading="lazy">
+    <img class="footer-logo" src="images/logo-mel-sims.png?v=2" alt="Mel Sims ADHD &amp; Autism Coach, ICF Associate Certified Coach" width="624" height="576" loading="lazy">
     <div class="stack-sm">
       <p><strong style="color:var(--ink)">Mel Sims ADHD &amp; Autism Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
       <p>ICF Associate Certified Coach · Lymington, New Forest, Hampshire</p>
@@ -173,13 +173,13 @@ def page(filename, title, description, body):
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
-<link rel="icon" type="image/png" href="images/icon-180.png">
-<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="icon" type="image/png" href="images/icon-180.png?v=2">
+<link rel="apple-touch-icon" href="images/icon-180.png?v=2">
 <meta property="og:image" content="{SITE_URL}images/mel-beach.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=63">
+<link rel="stylesheet" href="css/style.css?v=64">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
