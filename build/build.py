@@ -52,8 +52,8 @@ def header(current):
         <div class="menu">{items}</div>
       </details>
       <details class="nav-dropdown nav-dropdown--about">
-        <summary{' style="font-weight:700"' if current in ('about.html', 'neurodivergence.html', 'the-physical-body.html', 'the-history.html') else ''}>About</summary>
-        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>The Emotional Brain</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body</a><a href="the-history.html"{cur('the-history.html')}>The History</a></div>
+        <summary{' style="font-weight:700"' if current in ('about.html', 'neurodivergence.html', 'the-physical-body.html', 'the-history.html', 'career-ideas.html') else ''}>About</summary>
+        <div class="menu"><a href="about.html"{cur('about.html')}>Mel Sims</a><a href="neurodivergence.html"{cur('neurodivergence.html')}>The Emotional Brain</a><a href="the-physical-body.html"{cur('the-physical-body.html')}>The Physical Body</a><a href="the-history.html"{cur('the-history.html')}>The History</a><a href="career-ideas.html"{cur('career-ideas.html')}>Career Ideas</a></div>
       </details>
       <a href="events.html"{cur('events.html')}>Events</a>
       <a href="books.html"{cur('books.html')}>Books</a>
@@ -109,7 +109,7 @@ def cta(dark=False, title='Not sure where to start?',
 
 
 CRUMB = {
-    'about.html': 'About Mel', 'neurodivergence.html': 'The Emotional Brain', 'the-physical-body.html': 'The Physical Body', 'the-history.html': 'The History', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
+    'about.html': 'About Mel', 'neurodivergence.html': 'The Emotional Brain', 'the-physical-body.html': 'The Physical Body', 'the-history.html': 'The History', 'career-ideas.html': 'Career Ideas', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
     'couples.html': 'Couples Coaching', 'kids.html': 'Neurodivergent Kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
     'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND Brain',
 }
@@ -176,7 +176,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=61">
+<link rel="stylesheet" href="css/style.css?v=62">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -825,6 +825,37 @@ page('the-history.html', 'The History of ADHD, Autism and AuDHD — Mel Sims',
 </section>
 
 {cta()}''')
+
+# ---------------- Career Ideas ----------------
+page('career-ideas.html', 'Career Ideas for Neurodivergent people — Mel Sims',
+     'Neurodivergent skills and career ideas for people with ADHD, Autism, Dyslexia, Dyscalculia and Dyspraxia.',
+     f'''<section class="page-hero">
+  <div class="wrap">
+    <div class="text stack">
+      <p class="pill">Career Ideas</p>
+      <h1>Our Neurodivergent skills and career ideas</h1>
+      <p class="lead">Our brains come with real strengths. Here are some of them, and jobs where they can shine.</p>
+      <p>These are ideas, not limits. We're all different, so you may see yourself in more than one, or in something that isn't here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap stack" style="gap:24px">
+    <div class="card card--sage career"><div class="stack-sm"><h2>Autism</h2><p>We excel at spotting patterns, focusing deeply on our special interests, and detailed, logical thinking.</p></div>
+      <div class="stack-sm"><h3>Career ideas</h3><ul class="chips"><li>Engineering</li><li>Software</li><li>Accounting</li><li>Quality control</li><li>Processes</li><li>Science</li><li>Music</li><li>Professor</li><li>Law</li><li>Vet</li></ul></div></div>
+    <div class="card card--peach career"><div class="stack-sm"><h2>ADHD</h2><p>We bring creativity, energetic problem-solving, communication skills and hyperfocus under pressure.</p></div>
+      <div class="stack-sm"><h3>Career ideas</h3><ul class="chips"><li>Emergency services</li><li>Marketing</li><li>Creative arts</li><li>Chef</li><li>Entrepreneur</li><li>City work</li><li>Design</li><li>Music</li><li>Acting</li></ul></div></div>
+    <div class="card card--butter career"><div class="stack-sm"><h2>Dyslexia</h2><p>We often excel at visual thinking, spatial reasoning and seeing the whole problem in new ways.</p></div>
+      <div class="stack-sm"><h3>Career ideas</h3><ul class="chips"><li>Architecture</li><li>Science</li><li>Police</li><li>Space, such as NASA</li><li>Intelligence, such as MI5</li><li>Many of the ADHD ideas too</li></ul></div></div>
+    <div class="card card--lilac career"><div class="stack-sm"><h2>Dyscalculia</h2><p>We often excel at big picture thinking, rather than numbers and step-by-step order, so we find new ways to solve problems.</p></div>
+      <div class="stack-sm"><h3>Career ideas</h3><ul class="chips"><li>Creative work</li><li>Writing</li><li>Design</li><li>Interior design</li><li>Fashion</li><li>Photography</li><li>Teaching</li><li>Therapy</li><li>Trades</li></ul></div></div>
+    <div class="card card--sage career"><div class="stack-sm"><h2>Dyspraxia</h2><p>We often have strong strategic thinking and high resilience, adapting to challenges with creative solutions.</p></div>
+      <div class="stack-sm"><h3>Career ideas</h3><ul class="chips"><li>Computer programming</li><li>Journalism</li><li>Project management</li><li>Counselling</li><li>Teaching</li><li>Management consulting</li></ul></div></div>
+  </div>
+</section>
+
+{cta(title='Not sure what suits you?', text="Let's talk about your strengths and what you enjoy. Start with a free discovery call.")}''')
 
 # ---------------- Workplace ----------------
 page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',

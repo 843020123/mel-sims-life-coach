@@ -13,6 +13,7 @@ Plain HTML and CSS, no build step needed — it runs on GitHub Pages or any web 
 | `neurodivergence.html` | Neurodivergence: traits and feelings wheel |
 | `the-physical-body.html` | The Physical Body: health links and sensory overload |
 | `the-history.html` | The History: when ADHD, Autism and AuDHD were recognised |
+| `career-ideas.html` | Career Ideas: Neurodivergent strengths and jobs |
 | `workplace.html` | Workplace & Access to Work |
 | `couples.html` | Neurodivergent couples coaching |
 | `kids.html` | Neurodivergent Kids |

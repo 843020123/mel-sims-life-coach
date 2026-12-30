@@ -733,3 +733,7 @@ html.calm .history-box { background: #F3E9EB; }
 .nd-means li { background: var(--butter); color: var(--ink); border-radius: 999px; padding: 5px 14px; font-size: 17px; font-weight: 700; line-height: 1.4; }
 html.calm .nd-means { border-top-color: var(--sage); }
 html.calm .nd-means li { background: var(--ground); }
+
+/* Career Ideas */
+.career { display: grid; grid-template-columns: 1fr 1.3fr; gap: 20px 40px; align-items: start; }
+@media (max-width: 760px) { .career { grid-template-columns: 1fr; } }
