@@ -945,6 +945,21 @@ page('kids.html', 'Neurodivergent Kids — Mel Sims',
   </div>
 </section>
 
+<section class="section" id="dyslexia-or-adhd">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>Is it Dyslexia, ADHD or both?</h2>
+      <p class="lead">ADHD is sometimes missed when a child is Dyslexic. One clue is when your child zones out.</p>
+    </div>
+    <div class="grid2">
+      <div class="card card--butter stack-sm"><h3>Leans more towards Dyslexia</h3><p>They mostly zone out during reading or writing, especially when there are lots of words on the page.</p></div>
+      <div class="card card--lilac stack-sm"><h3>Leans more towards ADHD</h3><p>They zone out at other times too, such as in conversations, doing chores or even when playing.</p></div>
+    </div>
+    <p>It can be both, as they often go together. This is only a clue, not a diagnosis, so speak to your child's school or Doctor if you're wondering.</p>
+    <p class="muted">Where this comes from: {ext('https://www.additudemag.com/dyslexia-evaluation-adhd-comorbidity-overlap/amp', 'ADDitude on ADHD and Dyslexia')} and {ext('https://www.readingrockets.org/helping-all-readers/neurodiversity-and-children-learning-differences/adhd', 'Reading Rockets on ADHD')}.</p>
+  </div>
+</section>
+
 <section class="section section--white">
   <div class="wrap stack" style="gap:32px">
     <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2>What Parents Say</h2>{RATING}</div>
