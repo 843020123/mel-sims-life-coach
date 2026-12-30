@@ -723,4 +723,5 @@ html.calm .history-box { background: #F3E9EB; }
 .history-top { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
 .history-top > div { flex: 1 1 0; }
 .history-top img { flex: 0 1 440px; min-width: 0; width: 100%; max-width: 440px; height: auto; }
-@media (max-width: 860px) { .history-top { flex-direction: column; align-items: stretch; gap: 24px; } .history-top > div, .history-top img { flex: none; } }
+@media (max-width: 1000px) { .history-top { gap: 28px; } .history-top img { flex-basis: 46%; } }
+@media (max-width: 600px) { .history-top { flex-direction: column; align-items: stretch; gap: 24px; } .history-top > div, .history-top img { flex: none; } }
