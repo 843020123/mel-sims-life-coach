@@ -603,6 +603,21 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
   </div>
 </section>
 
+<section class="section" id="dyslexia">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>ADHD and Dyslexia often go together</h2>
+      <p class="lead">In studies of children, 25 to 40% of those with ADHD or Dyslexia had the other one too. So if you have one, it's worth knowing about the other.</p>
+    </div>
+    <div class="grid3">
+      <div class="card card--butter"><h3>What they share</h3><p>Both can mean you need more time to take things in. That says nothing about how clever you are.</p></div>
+      <div class="card card--sage"><h3>What's different</h3><p>With Dyslexia, reading and spelling the words can be the hard part. With ADHD, it can be staying focused and remembering what you've just read.</p></div>
+      <div class="card card--lilac"><h3>How I can help</h3><p>Years of feeling slow or careless can knock your confidence. We work on how you feel about yourself, so you can stop blaming yourself.</p></div>
+    </div>
+    <p class="muted">Where this comes from: {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC2993430', 'research on ADHD and reading difficulties')} and {ext('https://www.additudemag.com/dyslexia-evaluation-adhd-comorbidity-overlap/amp', 'ADDitude on how they overlap')}.</p>
+  </div>
+</section>
+
 {cta(title='How would you like to feel happier about yourself?', text="Let's arrange a free discovery chat and start making changes.")}''')
 
 # ---------------- Neurodivergence ----------------
