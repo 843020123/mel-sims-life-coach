@@ -43,7 +43,7 @@ def header(current):
 <a class="review-bar" href="{REVIEWS}" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5.0</strong> from 41 Google reviews</span> <span class="rb-more">Read them →</span></a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="images/logo-infinity.svg" alt="" width="100" height="100"><span class="brand-text"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></span></a>
+    <a class="brand" href="index.html"><img src="images/logo-mel-circle.webp" alt="" width="240" height="240"><span class="brand-text"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="index.html"{cur('index.html')}>Home</a>
@@ -76,7 +76,6 @@ def header(current):
 
 FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
-    <img class="footer-logo" src="images/logo-mel-sims.png?v=2" alt="Mel Sims ADHD &amp; Autism Coach, ICF Associate Certified Coach" width="624" height="576" loading="lazy">
     <div class="stack-sm">
       <p><strong style="color:var(--ink)">Mel Sims ADHD &amp; Autism Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
       <p>ICF Associate Certified Coach · Lymington, New Forest, Hampshire</p>
@@ -84,9 +83,13 @@ FOOTER = f'''<footer class="site-footer">
       <p>© 2027 Mel Sims ADHD &amp; Autism Coach. All rights reserved.</p>
       <p><a href="#main">Back to top ↑</a></p>
     </div>
-    <nav aria-label="Social media">
+    <div class="social-find">
+      <img src="images/logo-mel-circle.webp" alt="Mel's profile picture: her photo in a navy circle" width="240" height="240" loading="lazy">
+      <div><p>Find me on social media. Look for this picture</p>
+      <nav aria-label="Social media">
       {ext(INSTAGRAM, 'Instagram')}{ext(FACEBOOK, 'Facebook')}{ext(LINKEDIN, 'LinkedIn')}{ext(YOUTUBE, 'YouTube')}{ext(TIKTOK, 'TikTok')}
-    </nav>
+      </nav></div>
+    </div>
   </div>
 </footer>'''
 
@@ -173,13 +176,13 @@ def page(filename, title, description, body):
 <meta name="description" content="{description}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
-<link rel="icon" type="image/png" href="images/icon-180.png?v=2">
-<link rel="apple-touch-icon" href="images/icon-180.png?v=2">
-<meta property="og:image" content="{SITE_URL}images/mel-beach.jpg">
+<link rel="icon" type="image/png" href="images/icon-180.png?v=3">
+<link rel="apple-touch-icon" href="images/icon-180.png?v=3">
+<meta property="og:image" content="{SITE_URL}images/share-banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=64">
+<link rel="stylesheet" href="css/style.css?v=67">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -1234,9 +1237,10 @@ page('contact.html', 'ADHD &amp; Autism Coach in Lymington, New Forest, near Dor
       <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
       <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. We'll arrange everything by email, and the call itself can be on video with your camera off if you prefer.</p></details>
       <div class="stack-sm">
+        <img class="contact-banner" src="images/logo-mel-banner.webp" alt="Mel Sims ADHD &amp; Autism Coach, ICF Associate Certified Coach, Lymington, New Forest and online" width="1160" height="500" loading="lazy">
         <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
         <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire, near Dorset · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
-        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')}</p>
+        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')} · {ext(TIKTOK, 'TikTok')}</p>
       </div>
     </div>
 
