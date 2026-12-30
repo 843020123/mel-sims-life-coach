@@ -13,7 +13,7 @@ INSTAGRAM = 'https://www.instagram.com/melsimsadhdandautismcoach/'
 FACEBOOK = 'https://www.facebook.com/melsimsadhdandautismcoach'
 LINKEDIN = 'https://www.linkedin.com/in/mel-sims/'
 TIKTOK = 'https://www.tiktok.com/@melsimsadhdautismcoach'
-YOUTUBE = 'https://www.youtube.com/@TheADHDhummingbirdcoach'
+YOUTUBE = 'https://www.youtube.com/@melsimsadhdandautismcoach'
 BBC_STORY = 'https://www.bbc.co.uk/sounds/brand/p0gjkq2m'
 ATW = 'https://www.gov.uk/access-to-work/eligibility'
 
@@ -1141,7 +1141,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 <section class="section section--white">
   <div class="wrap grid2">
     <figure class="poster">
-      <a href="images/poster-support-group.jpg" aria-label="Open the Neurodivergent Community Group poster full size"><img src="images/poster-support-group.jpg" alt="Poster for the monthly Neurodiversity support group with Mel Sims at Lymington Community Centre. Details are below." width="1200" height="1697" loading="lazy"></a>
+      <a href="images/poster-support-group.jpg?v=2" aria-label="Open the Neurodivergent Community Group poster full size"><img src="images/poster-support-group.jpg?v=2" alt="Poster for the monthly Neurodiversity support group with Mel Sims at Lymington Community Centre. Details are below." width="1200" height="1697" loading="lazy"></a>
       <figcaption class="stack-sm"><p class="eyebrow">Monthly · Community Centre, Lymington</p><h2>Neurodivergent Community Group</h2>
         <p><strong>Next one:</strong> Tuesday 26 January 2027, 6.30pm to 8pm</p>
         <p><strong>Where:</strong> McLellan, Lymington Community Centre, New Street, SO41 9BQ</p>
@@ -1149,7 +1149,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
         <p><strong>No booking required.</strong> It doesn't matter if you can't stay for the whole session.</p></figcaption>
     </figure>
     <figure class="poster">
-      <a href="images/poster-different-minds.jpg" aria-label="Open the Different Minds art group poster full size"><img src="images/poster-different-minds.jpg" alt="Poster for Different Minds, a Neurodivergent art group with Mel Sims and Jane Corner at spudWORKS in Sway. Details are below." width="1200" height="1697" loading="lazy"></a>
+      <a href="images/poster-different-minds.jpg?v=2" aria-label="Open the Different Minds art group poster full size"><img src="images/poster-different-minds.jpg?v=2" alt="Poster for Different Minds, a Neurodivergent art group with Mel Sims and Jane Corner at spudWORKS in Sway. Details are below." width="1200" height="1697" loading="lazy"></a>
       <figcaption class="stack-sm"><p class="eyebrow">Monthly · Sway, Spud Art</p><h2>Different Minds Art Group</h2>
         <p>A Neurodivergent relaxed space with no experience necessary.</p>
         <p><strong>When:</strong> one Monday a month, 6pm to 7.30pm</p>

@@ -38,7 +38,7 @@ Mel is not a developer. Explain what you changed in plain, friendly words, witho
 - Keep the "In short" summary boxes and breadcrumbs on the pages that have them.
 - Don't invent claims, reviews, qualifications or statistics. Use only what Mel provides. Show reviewer names as first name plus initial.
 - Keep the menopause page's support numbers (Samaritans 116 123, NHS 111).
-- Mel's social name is **@melsimsadhdandautismcoach** (Instagram and Facebook), and **@melsimsadhdautismcoach** on TikTok, which has a 24-character limit. It replaced the old "adhdhummingbirdcoach" name in December 2026.
+- Mel's social name is **@melsimsadhdandautismcoach** (Instagram, Facebook and YouTube), and **@melsimsadhdautismcoach** on TikTok, which has a 24-character limit. It replaced the old "adhdhummingbirdcoach" name in December 2026.
 
 ## Pages
 
