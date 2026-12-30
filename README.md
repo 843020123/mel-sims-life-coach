@@ -15,7 +15,7 @@ Plain HTML and CSS, no build step needed — it runs on GitHub Pages or any web 
 | `the-history.html` | The History: when ADHD, Autism and AuDHD were recognised |
 | `workplace.html` | Workplace & Access to Work |
 | `couples.html` | Neurodivergent couples coaching |
-| `kids.html` | ADHD coaching for kids |
+| `kids.html` | Neurodivergent Kids |
 | `menopause.html` | Perimenopause, menopause & your ND brain |
 | `books.html` | Mel's recommended books |
 | `events.html` | Events & community |

@@ -52,7 +52,7 @@ Mel is not a developer. Explain what you changed in plain, friendly words, witho
 | the-history.html | The History: dates ADHD, Autism and AuDHD were recognised (in the About menu; every date needs a source) |
 | workplace.html | Workplace and Access to Work |
 | couples.html | Neurodivergent couples |
-| kids.html | ADHD coaching for kids and teens |
+| kids.html | Neurodivergent Kids: ADHD coaching for kids and teens |
 | menopause.html | Menopause and your neurodivergent brain |
 | books.html | Mel's book picks |
 | events.html | Events and talks |
