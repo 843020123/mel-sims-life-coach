@@ -140,17 +140,19 @@ def summary_box(filename, body):
     lis = ''.join(f'<li>{p}</li>' for p in pts)
     extra = ''
     label = 'In short'
+    photo = ''
     head = f'<div class="in-short-head"><h2>In short</h2></div>'
     if filename == 'events.html':  # talk invitation and buttons sit inside the box, with no heading
         label = 'Book Mel for a talk'
+        photo = '<figure class="talk-photo"><img src="images/mel-awareness-talk.jpg" alt="Mel smiling and pointing to a wall of posters for her ADHD Awareness Month talk" width="880" height="959" loading="lazy"><figcaption>My ADHD Awareness Month talk at Forest Arts Centre, New Milton</figcaption></figure>'
         head = '<p class="lead" style="color:var(--ink);font-weight:700">Book me to speak at your organisation, school or college about being Neurodivergent and how it affects us.</p><p style="margin:16px 0 12px;font-weight:700">Key dates to plan a talk around:</p>'
         extra = f"""
     <p style="margin-top:20px">I talk openly about life with ADHD and other ND traits, how we find it harder to regulate emotions, attention and time — and how we can learn strategies and accept ourselves.</p>
     <div class="btn-row" style="margin-top:20px"><a class="btn btn--dark" href="mailto:{EMAIL}?subject=Talk%20enquiry">Email Mel about a talk</a>{ext(TALK, 'Watch a previous talk', 'btn btn--outline')}</div>"""
     return f"""<section class="in-short-wrap"><div class="wrap">
   <aside class="in-short" aria-label="{label}">
-    {head}
-    <ul class="ticks">{lis}</ul>{extra}
+    {'<div class="talk-row"><div class="talk-words">' if photo else ''}{head}
+    <ul class="ticks">{lis}</ul>{extra}{'</div>' + photo + '</div>' if photo else ''}
   </aside>
 </div></section>"""
 
@@ -182,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=67">
+<link rel="stylesheet" href="css/style.css?v=68">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>

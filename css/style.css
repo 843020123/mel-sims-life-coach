@@ -763,3 +763,11 @@ html.calm .nd-means li { background: var(--ground); }
 @media (max-width: 480px) { .social-find img { width: 72px; height: 72px; } .social-find { gap: 16px; } }
 .contact-banner { display: block; width: 100%; max-width: 520px; height: auto; border-radius: 24px; }
 .site-footer .social-find { flex: 0 1 auto; }
+
+/* Events: talk photo beside the invitation */
+.talk-row{display:flex;flex-wrap:wrap;gap:32px;align-items:center}
+.talk-words{flex:1 1 420px;min-width:0}
+.talk-photo{flex:0 1 360px;margin:0 auto;min-width:0}
+.talk-photo img{display:block;width:100%;height:auto;border-radius:24px}
+.talk-photo figcaption{margin-top:10px;font-size:1rem}
+@media(max-width:560px){.talk-words,.talk-photo{flex:1 1 100%}}
