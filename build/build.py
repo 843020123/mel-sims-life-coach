@@ -77,10 +77,10 @@ def header(current):
 FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
     <div class="stack-sm">
-      <p><strong style="color:var(--ink)">Mel Sims Life Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
+      <p><strong style="color:var(--ink)">Mel Sims ADHD &amp; Autism Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
       <p>ICF Associate Certified Coach · Lymington, New Forest, Hampshire</p>
       <p><a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
-      <p>© 2027 Mel Sims Life Coach. All rights reserved.</p>
+      <p>© 2027 Mel Sims ADHD &amp; Autism Coach. All rights reserved.</p>
       <p><a href="#main">Back to top ↑</a></p>
     </div>
     <nav aria-label="Social media">
@@ -419,8 +419,8 @@ def old_new(extra=''):
 
 # ---------------- Home ----------------
 page('index.html',
-     'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington, New Forest &amp; online',
-     'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, New Forest, Hampshire, near Dorset. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
+     'Mel Sims ADHD &amp; Autism Coach — Lymington, New Forest &amp; online',
+     'ADHD Life Coach and ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, New Forest, Hampshire, near Dorset. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
      f'''<section class="hero">
   <div class="wrap">
     <div class="hero-text hero-lead stack">
@@ -430,7 +430,7 @@ page('index.html',
           <img src="images/mel-beach.jpg" alt="Mel Sims smiling on the beach" width="1158" height="992">
           <div><strong>I’m Mel,</strong><p>an ICF Associate Certified Coach and Neurodivergent.</p></div>
         </div>
-        <p>I help Neurodivergent people understand themselves and their emotions to live a richer life with more real friends and less overwhelm. In person in Lymington or online.</p>
+        <p>As an ADHD Life Coach, I help Neurodivergent people understand themselves and their emotions to live a richer life with more real friends and less overwhelm. In person in Lymington or online.</p>
         <div class="nd-means"><p>Neurodivergent includes:</p><ul><li>ADHD</li><li>Autism</li><li>AuDHD (both)</li><li>Dyslexia</li><li>Dyspraxia</li><li>Dyscalculia</li><li>Tourette’s</li></ul><p>Diagnosed or not, you’re welcome here.</p></div>
       </div>
     </div>
@@ -1160,7 +1160,7 @@ page('events.html', 'Events — Neurodivergent Support Groups in Lymington &amp;
 </section>''')
 
 # ---------------- Pricing ----------------
-page('pricing.html', 'Pricing — Mel Sims Life Coach',
+page('pricing.html', 'ADHD &amp; Autism Coaching Prices — Mel Sims',
      'ADHD, Autism and AuDHD Coaching in blocks of 6 sessions: £570 daytime 75 min, £870 daytime 120 min, £870 evening 75 min. Free 20-minute discovery call.',
      f'''<section class="page-hero">
   <div class="wrap centered stack">

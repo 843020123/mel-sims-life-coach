@@ -1,6 +1,6 @@
-# Mel Sims Life Coach — website
+# Mel Sims ADHD & Autism Coach — website
 
-A fast, accessible static website for [Mel Sims Life Coach](https://melsimslifecoach.co.uk): ICF certified ADHD, autism and AuDHD coaching in Lymington, Hampshire and online.
+A fast, accessible static website for [Mel Sims ADHD & Autism Coach](https://melsimslifecoach.co.uk): ICF certified ADHD, autism and AuDHD coaching in Lymington, Hampshire and online.
 
 Plain HTML and CSS, no build step needed — it runs on GitHub Pages or any web host.
 
