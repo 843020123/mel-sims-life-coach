@@ -666,10 +666,12 @@ html.calm .review-bar .stars { color: var(--ink); }
 
 /* Row under the menu: the "Home >" trail, and links to the two About pages */
 .top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; }
-.about-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; font-size: 16px; margin-left: auto; }
+.about-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; font-size: 16px; }
+.about-links:first-child { margin-left: auto; }
+@media (max-width: 900px) { .about-links .ab-label { display: none; } }
 .about-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
-@media (max-width: 760px) { .top-row { flex-direction: column; align-items: flex-start; } .about-links { margin-left: 0; gap: 0 18px; font-size: 15px; } .about-links .ab-label { display: none; } }
-@media (max-width: 480px) { .about-links .ab-arrow { display: none; } }
+@media (max-width: 760px) { .top-row { flex-direction: column; align-items: flex-start; } .about-links, .about-links:first-child { margin-left: 0; gap: 0 16px; font-size: 15px; } }
+@media (max-width: 640px) { .about-links .ab-arrow { display: none; } }
 @media (max-width: 380px) { .about-links { gap: 0 12px; font-size: 14px; } }
 
 /* One consistent gap between sections, on every page */

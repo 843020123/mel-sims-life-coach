@@ -164,7 +164,7 @@ def page(filename, title, description, body):
         body = body[:i] + '\n' + box + body[i:]
     here = lambda f: ' aria-current="page"' if f == filename else ''
     about_links = (f'<nav class="about-links" aria-label="Read more about being Neurodivergent"><span class="ab-label">Read here for more on</span>'
-                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>The Emotional Brain<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-history.html"{here("the-history.html")}>The History<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
+                   f'<a href="neurodivergence.html"{here("neurodivergence.html")}>The Emotional Brain<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-physical-body.html"{here("the-physical-body.html")}>The Physical Body<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="the-history.html"{here("the-history.html")}>The History<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a><a href="career-ideas.html"{here("career-ideas.html")}>Career Ideas<span class="ab-arrow" aria-hidden="true">&nbsp;→</span></a></nav>')
     body = f'<div class="wrap top-row">{crumbs(filename)}{about_links}</div>\n' + body
     import re as _re
     body = _re.sub(r'\.(\s*)(</h[1-3]>)', r'\1\2', body)
@@ -184,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=68">
+<link rel="stylesheet" href="css/style.css?v=69">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
