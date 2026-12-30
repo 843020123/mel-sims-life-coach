@@ -184,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=69">
+<link rel="stylesheet" href="css/style.css?v=70">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=12" defer></script>
 </head>
@@ -1231,18 +1231,10 @@ page('contact.html', 'ADHD &amp; Autism Coach in Lymington, New Forest, near Dor
     <div class="text stack" style="flex:1 1 400px">
       <img class="contact-img" src="images/russian-dolls.jpg" alt="A colourful collection of hand-painted nesting dolls, each one different" width="1200" height="1264">
       <h1>I would love to hear from you</h1>
-      <p class="lead">Fill in the form or email me to book your free 20-minute discovery call. The form takes about a minute, and only your name and email are needed.</p>
+      <p class="lead">Fill in the form or <a href="mailto:{EMAIL}">email me</a> to book your free 20-minute discovery call. The form takes about a minute, and only your name and email are needed.</p>
       <div class="card card--sage">
         <h2 style="font-size:20px">What happens next</h2>
         <ol style="margin:0;padding-left:22px"><li>I'll reply by email to arrange a time.</li><li>We chat for 20 minutes.</li><li>You decide — no pressure at all.</li></ol>
-      </div>
-      <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
-      <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. We'll arrange everything by email, and the call itself can be on video with your camera off if you prefer.</p></details>
-      <div class="stack-sm">
-        <img class="contact-banner" src="images/logo-mel-banner.webp" alt="Mel Sims ADHD &amp; Autism Coach, ICF Associate Certified Coach, Lymington, New Forest and online" width="1160" height="500" loading="lazy">
-        <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
-        <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire, near Dorset · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
-        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')} · {ext(TIKTOK, 'TikTok')}</p>
       </div>
     </div>
 
@@ -1279,6 +1271,20 @@ page('contact.html', 'ADHD &amp; Autism Coach in Lymington, New Forest, near Dor
       <p class="form-note">If you get distracted, don't worry — what you've typed is saved on this device until you send it.</p>
       <p class="form-note" id="form-status" role="status"></p>
     </form>
+    <div class="contact-more">
+      <div class="contact-faqs">
+      <details class="faq-d"><summary>What happens on the free call?</summary><p>We talk about what's going on for you and what you'd like to change. You don't need to prepare anything, have a diagnosis or know the right words. There's no hard sell, and it's fine to say “not right now”.</p></details>
+      <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. We'll arrange everything by email, and the call itself can be on video with your camera off if you prefer.</p></details>
+      </div>
+      <div class="contact-card">
+        <img class="contact-banner" src="images/logo-mel-banner.webp" alt="Mel Sims ADHD &amp; Autism Coach, ICF Associate Certified Coach, Lymington, New Forest and online" width="1160" height="500" loading="lazy">
+        <div class="stack-sm">
+        <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
+        <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire, near Dorset · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
+        <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')} · {ext(TIKTOK, 'TikTok')}</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 

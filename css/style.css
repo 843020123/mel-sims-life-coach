@@ -773,3 +773,10 @@ html.calm .nd-means li { background: var(--ground); }
 .talk-photo img{display:block;width:100%;height:auto;border-radius:24px}
 .talk-photo figcaption{margin-top:10px;font-size:1rem}
 @media(max-width:560px){.talk-words,.talk-photo{flex:1 1 100%}}
+
+/* Contact page: full-width row under the form */
+.contact-more{flex:1 1 100%;display:flex;flex-direction:column;gap:24px}
+.contact-faqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:start}
+.contact-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 40px;align-items:center;background:var(--white);border-radius:28px;padding:28px 32px}
+.contact-card .contact-banner{margin:0}
+@media(max-width:560px){.contact-card{padding:20px 16px;margin-left:-16px;margin-right:-16px}}
