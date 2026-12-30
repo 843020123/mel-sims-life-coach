@@ -420,7 +420,7 @@ def old_new(extra=''):
 # ---------------- Home ----------------
 page('index.html',
      'Mel Sims Life Coach — ICF ADHD, Autism &amp; AuDHD Coach in Lymington, New Forest &amp; online',
-     'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, New Forest, Hampshire. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
+     'ICF Associate Certified Coach for ADHD, Autism and AuDHD, based in Lymington, New Forest, Hampshire, near Dorset. In person or by video, plus Access to Work Workplace Strategy Coaching. Free 20-minute discovery call.',
      f'''<section class="hero">
   <div class="wrap">
     <div class="hero-text hero-lead stack">
@@ -572,8 +572,8 @@ page('about.html', 'About Mel Sims — ADHD &amp; Autism Coach',
 {cta(dark=True, title="Let's have a chat", text='20 minutes, free, no pressure. See if we click.')}''')
 
 # ---------------- ADHD / Autism / AuDHD ----------------
-page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
-     'One-to-one ADHD, Autism and AuDHD Coaching for adults and teenagers, diagnosed or not. Emotions first, with an ICF Coach who has lived experience.',
+page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coach in Hampshire &amp; Dorset — Mel Sims',
+     'One-to-one ADHD, Autism and AuDHD Coaching for adults and teenagers, diagnosed or not. In person in Lymington, near the Dorset border, or online, with an ICF Coach who has lived experience.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text text--beside-photo stack">
@@ -622,8 +622,8 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coaching — Mel Sims',
 {cta(title='How would you like to feel happier about yourself?', text="Let's arrange a free discovery chat and start making changes.")}''')
 
 # ---------------- Neurodivergence ----------------
-page('neurodivergence.html', 'The Emotional Brain: Neurodivergent traits and feelings — Mel Sims',
-     'Does any of this sound familiar? Common ADHD, Autism and AuDHD traits, an interactive feelings wheel, and Mel’s own words on being Neurodivergent.',
+page('neurodivergence.html', 'RSD Coach: Rejection Sensitive Dysphoria &amp; The Emotional Brain — Mel Sims',
+     'What sets off RSD (Rejection Sensitive Dysphoria), common ADHD, Autism and AuDHD traits, and an interactive feelings wheel, from a UK Coach who gets it.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
@@ -916,7 +916,7 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 {cta(dark=True, title='Let\'s talk about your organisation', text='I bring first-hand experience of the corporate world of London ad agencies — undiagnosed. Email me with your requirements and we can talk about how it could work.')}''')
 
 # ---------------- Couples ----------------
-page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
+page('couples.html', 'ADHD &amp; Neurodivergent Couples Coaching, Hampshire &amp; Dorset — Mel Sims',
      'Coaching for couples where one or both partners are Neurodivergent — ADHD, Autism or AuDHD. In person in Lymington or by video.',
      f'''<section class="page-hero">
   <div class="wrap">
@@ -944,8 +944,8 @@ page('couples.html', 'Neurodivergent Couples Coaching — Mel Sims',
 {cta(title='Start with a free chat', text='Tell me a little about your situation and we\'ll see whether couples Coaching could help.')}''')
 
 # ---------------- Kids ----------------
-page('kids.html', 'Neurodivergent Kids — Mel Sims',
-     'Gentle ADHD Coaching that helps Neurodivergent children understand their emotions and their brains, plus support for parents and schools.',
+page('kids.html', 'ADHD Coach for Kids and Teens, Hampshire &amp; Dorset — Mel Sims',
+     'Gentle ADHD Coaching that helps Neurodivergent children understand their emotions and their brains, plus support for parents and schools. In person in Lymington or online.',
      f'''<section class="page-hero">
   <div class="wrap">
     <div class="text stack">
@@ -1216,8 +1216,8 @@ page('pricing.html', 'Pricing — Mel Sims Life Coach',
 </section>''')
 
 # ---------------- Contact ----------------
-page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington, New Forest',
-     'Book a free 20-minute call with Mel Sims, ADHD and Autism Coach in Lymington, New Forest, Hampshire. Easy to reach from Brockenhurst, Beaulieu, New Milton, Hythe, Totton, Christchurch, Bournemouth and Southampton, or online.',
+page('contact.html', 'ADHD &amp; Autism Coach in Lymington, New Forest, near Dorset — Contact Mel Sims',
+     'Book a free 20-minute call with Mel Sims, ADHD and Autism Coach in Lymington, New Forest, Hampshire. In person, easy to reach from Dorset, Christchurch, Bournemouth, New Milton, Brockenhurst, Beaulieu, Hythe, Totton and Southampton, or online.',
      f'''<section class="page-hero">
   <div class="wrap" style="align-items:flex-start">
     <div class="text stack" style="flex:1 1 400px">
@@ -1232,7 +1232,7 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
       <details class="faq-d"><summary>I don't like phone calls. Is that OK?</summary><p>Completely. We'll arrange everything by email, and the call itself can be on video with your camera off if you prefer.</p></details>
       <div class="stack-sm">
         <p><strong>Email:</strong> <a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
-        <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
+        <p><strong>Where:</strong> Lymington, on the outskirts of the New Forest, Hampshire, near Dorset · video UK &amp; worldwide. <a href="#getting-here">Getting here</a></p>
         <p><strong>Find me:</strong> {ext(INSTAGRAM, 'Instagram')} · {ext(FACEBOOK, 'Facebook')} · {ext(LINKEDIN, 'LinkedIn')} · {ext(YOUTUBE, 'YouTube')}</p>
       </div>
     </div>
@@ -1276,8 +1276,8 @@ page('contact.html', 'Contact Mel Sims — ADHD &amp; Autism Coach in Lymington,
 <section class="section section--white" id="getting-here">
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm">
-      <h2>ADHD and Autism Coaching in Lymington, New Forest</h2>
-      <p class="lead">I'm based in Lymington, on the outskirts of the New Forest in Hampshire. You can drive, come by train or meet me on video.</p>
+      <h2>In-person ADHD and Autism Coaching in Lymington, New Forest</h2>
+      <p class="lead">I'm based in Lymington, on the outskirts of the New Forest in Hampshire, close to the Dorset border. You can drive, come by train or meet me on video.</p>
     </div>
     <div class="travel">
       <figure class="travel-fig"><svg class="travel-map" viewBox="82 40 640 620" role="img" aria-labelledby="map-title map-desc"><title id="map-title">Drive times to Mel in Lymington</title><desc id="map-desc">Approximate drive times: Brockenhurst 10 minutes, Beaulieu 15, New Milton 15, Christchurch 25, Hythe 25, Totton 30, Bournemouth 35 and Southampton 35. The railway links Southampton, Totton, New Milton, Christchurch and Bournemouth through Brockenhurst to Lymington Town.</desc><circle cx="404" cy="352" r="290" fill="#F5F7F4" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><circle cx="404" cy="352" r="218" fill="#EAF1EC" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><circle cx="404" cy="352" r="145" fill="#DCE8E1" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><circle cx="404" cy="352" r="72" fill="#C9DBD0" stroke="#0F1A3D" stroke-opacity=".28" stroke-width="2" stroke-dasharray="3 7"/><text x="507" y="461" class="m-ring">20 min</text><text x="558" y="512" class="m-ring">30 min</text><text x="609" y="563" class="m-ring">40 min</text><polyline points="523,128 451,140 376,285 295,359 225,378 154,393" class="m-rail"/><polyline points="376,285 404,352" class="m-rail"/><rect x="514" y="119" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="523" y="82" text-anchor="middle" class="m-town">Southampton<tspan x="523" dy="24" class="m-min">35 min</tspan></text><rect x="367" y="276" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="358" y="263" text-anchor="end" class="m-town">Brockenhurst<tspan x="358" dy="24" class="m-min">10 min</tspan></text><rect x="286" y="350" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="300" y="397" text-anchor="middle" class="m-town">New Milton<tspan x="300" dy="24" class="m-min">15 min</tspan></text><rect x="216" y="369" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="222" y="334" text-anchor="middle" class="m-town">Christchurch<tspan x="222" dy="24" class="m-min">25 min</tspan></text><rect x="145" y="384" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="156" y="431" text-anchor="middle" class="m-town">Bournemouth<tspan x="156" dy="24" class="m-min">35 min</tspan></text><rect x="442" y="131" width="18" height="18" rx="4" fill="#fff" stroke="#0F1A3D" stroke-width="4"/><text x="433" y="134" text-anchor="end" class="m-town">Totton<tspan x="433" dy="24" class="m-min">30 min</tspan></text><circle cx="517" cy="211" r="9" fill="#0F1A3D" stroke="#fff" stroke-width="3"/><text x="535" y="209" class="m-town">Hythe<tspan x="535" dy="24" class="m-min">25 min</tspan></text><circle cx="479" cy="273" r="9" fill="#0F1A3D" stroke="#fff" stroke-width="3"/><text x="497" y="271" class="m-town">Beaulieu<tspan x="497" dy="24" class="m-min">15 min</tspan></text><circle cx="404" cy="352" r="15" fill="#F08A5D" stroke="#0F1A3D" stroke-width="4"/><text x="428" y="356" class="m-home">Lymington</text><text x="250" y="205" text-anchor="middle" class="m-area">New Forest</text><text x="384" y="517" text-anchor="middle" class="m-area m-sea">The Solent</text></svg><figcaption class="muted">Each ring is about 10 minutes further by car. The dashed line is the railway, and the squares are places with a train station.</figcaption></figure>
