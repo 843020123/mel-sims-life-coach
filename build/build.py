@@ -9,8 +9,8 @@ FORM_ID = '38f416257928054b843934af3765f263'  # FormSubmit alias for Mel's inbox
 REVIEWS = ('https://www.google.com/maps/place/Mel+Sims+Life+Coach+%26+ADHD+Coach/@50.8220084,-1.8673177,10z/'
            'data=!4m8!3m7!1s0x89f2b3215b73422b:0xf67d1b613f957b04!8m2!3d50.8224728!4d-1.537684!9m1!1b1!16s%2Fg%2F11vrjhv3qj')
 TALK = 'https://youtu.be/2Tt0IizA218'
-INSTAGRAM = 'https://www.instagram.com/theadhdhummingbirdcoach/'
-FACEBOOK = 'https://www.facebook.com/THEADHDHUMMINGBIRDCOACH/'
+INSTAGRAM = 'https://www.instagram.com/melsimsadhdandautismcoach/'
+FACEBOOK = 'https://www.facebook.com/melsimsadhdandautismcoach'
 LINKEDIN = 'https://www.linkedin.com/in/mel-sims/'
 TIKTOK = 'https://www.tiktok.com/@theadhdhummingbirdcoach'
 YOUTUBE = 'https://www.youtube.com/@TheADHDhummingbirdcoach'
@@ -77,7 +77,7 @@ def header(current):
 FOOTER = f'''<footer class="site-footer">
   <div class="wrap">
     <div class="stack-sm">
-      <p><strong style="color:var(--ink)">Mel Sims ADHD &amp; Autism Coach</strong> · {ext(INSTAGRAM, "#theadhdhummingbirdcoach")}</p>
+      <p><strong style="color:var(--ink)">Mel Sims ADHD &amp; Autism Coach</strong> · {ext(INSTAGRAM, "@melsimsadhdandautismcoach")}</p>
       <p>ICF Associate Certified Coach · Lymington, New Forest, Hampshire</p>
       <p><a class="mail-link" href="mailto:{EMAIL}">{MAIL_ICON}{EMAIL}</a></p>
       <p>© 2027 Mel Sims ADHD &amp; Autism Coach. All rights reserved.</p>
@@ -279,7 +279,7 @@ def instagram():
     return f"""<section class="section section--white">
   <div class="wrap stack" style="gap:40px">
     <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end">
-      <div class="stack-sm"><h2>Latest from Instagram</h2><p class="lead">Short, honest posts and reels on life with ADHD and Autism — from @theadhdhummingbirdcoach.</p></div>
+      <div class="stack-sm"><h2>Latest from Instagram</h2><p class="lead">Short, honest posts and reels on life with ADHD and Autism — from @melsimsadhdandautismcoach.</p></div>
       {ext(INSTAGRAM, 'Follow on Instagram', 'btn btn--dark')}
     </div>
     <div class="grid4">{cards}</div>
