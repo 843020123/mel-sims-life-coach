@@ -800,3 +800,16 @@ html.calm .nd-means li { background: var(--ground); }
 html.calm .rb-side{display:none}
 html.calm .review-bar .rb-main,html.calm .review-bar .rb-more,html.calm .review-bar .rb-main strong{color:var(--ink)}
 @media(max-width:520px){.rb-main>span:nth-child(2){order:-1;flex:1 1 100%}.review-bar .stars{font-size:22px}}
+
+/* Workplace: headline in the news, with a hand-drawn red ring */
+.in-news .split{align-items:center}
+.news-card{flex:1 1 400px;min-width:0;margin:0;background:var(--white);border:2px solid var(--sage);border-radius:28px;padding:34px 34px 28px}
+.news-card blockquote{margin:14px 0 20px;padding:0;border:0}
+.news-card blockquote p{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:clamp(28px,3.3vw,42px);line-height:1.45;letter-spacing:-.5px;color:var(--ink)}
+.news-tag{margin:0;font-weight:700;color:var(--terracotta)}
+.news-card figcaption{font-size:16px;color:var(--muted)}
+.news-ring{display:inline-block;white-space:nowrap;padding:.12em .5em;margin:0 -.18em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cpath d='M52 14C150-2 330 0 384 34c28 26-40 58-176 60C90 96 6 82 8 50 10 20 120 6 236 12' fill='none' stroke='%23E8452C' stroke-width='6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+@media(max-width:560px){.news-card{padding:24px 20px;flex-basis:100%}.news-card blockquote p{font-size:26px}}
+.section.in-news{padding-top:clamp(36px,5vw,64px)}
+@media(max-width:560px){.news-ring{margin-left:-.45em}}
+@media(min-width:1000px){.news-ring{margin-left:-.45em}}
