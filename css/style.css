@@ -82,8 +82,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .btn--dark { background: var(--navy); color: var(--white); }
 .btn--dark:hover { background: var(--navy-deep); color: var(--white); }
-.btn--coral { background: #35D06A; border-color: var(--coral); color: var(--ink); }
-.btn--coral:hover { background: #22BD58; color: var(--ink); }
+.btn--coral { background: #35D06A; border-color: #35D06A; color: var(--ink); }
+.btn--coral:hover { background: #22BD58; border-color: #22BD58; color: var(--ink); }
 .btn--outline { background: transparent; color: var(--ink); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
