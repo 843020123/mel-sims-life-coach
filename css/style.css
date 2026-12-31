@@ -780,3 +780,13 @@ html.calm .nd-means li { background: var(--ground); }
 .contact-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 40px;align-items:center;background:var(--white);border-radius:28px;padding:28px 32px}
 .contact-card .contact-banner{margin:0}
 @media(max-width:560px){.contact-card{padding:20px 16px;margin-left:-16px;margin-right:-16px}}
+
+/* Contact form: clear result after sending */
+.form-result{border-radius:24px;padding:28px 28px 30px;border:3px solid;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.form-result:focus{outline:none}
+.form-result h2{font-size:clamp(26px,3vw,34px);margin:0}
+.form-result p{margin:0;font-size:18px}
+.form-result--good{background:#DDE8E1;border-color:#1B7F7D}
+.form-result--good h2::before{content:"\2713\00a0"}
+.form-result--bad{background:#FCE4D8;border-color:#C2552A}
+.form.is-sent>:not(.form-result){display:none}

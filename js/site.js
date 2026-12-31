@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // Contact form: sends to Mel's inbox through FormSubmit (formsubmit.co).
-  // The first message triggers a one-off activation email that Mel must confirm.
+  // The first message can trigger a one-off activation email that Mel must confirm.
   var form = document.getElementById('contact-form');
   if (!form) return;
   var status = document.getElementById('form-status');
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var DRAFT = 'mel-contact-draft';
   function saveDraft() {
     var d = {};
-    form.querySelectorAll('input, textarea').forEach(function (el) {
+    form.querySelectorAll('input:not([name=_honey]), textarea').forEach(function (el) {
       if (el.type === 'checkbox' || el.type === 'radio') { if (el.checked) d[el.name + '=' + el.value] = true; }
       else d[el.name] = el.value;
     });
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   try {
     var saved = JSON.parse(localStorage.getItem(DRAFT) || 'null');
-    if (saved) form.querySelectorAll('input, textarea').forEach(function (el) {
+    if (saved) form.querySelectorAll('input:not([name=_honey]), textarea').forEach(function (el) {
       if (el.type === 'checkbox' || el.type === 'radio') el.checked = !!saved[el.name + '=' + el.value] || (el.type === 'radio' && el.checked && !Object.keys(saved).some(function (k) { return k.indexOf(el.name + '=') === 0; }));
       else if (saved[el.name] != null) el.value = saved[el.name];
     });
@@ -66,10 +66,49 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('change', saveDraft);
   function clearDraft() { try { localStorage.removeItem(DRAFT); } catch (e) {} }
 
+  // The result box is big, and is moved into view, so nobody has to wonder whether it worked
+  function showResult(kind, title, lines, retry) {
+    status.textContent = '';
+    status.className = 'form-result form-result--' + kind;
+    var h = document.createElement('h2');
+    h.textContent = title;
+    status.append(h);
+    lines.forEach(function (parts) {
+      var p = document.createElement('p');
+      [].concat(parts).forEach(function (x) { p.append(x); });
+      status.append(p);
+    });
+    if (retry) {
+      var again = document.createElement('button');
+      again.type = 'button';
+      again.className = 'btn btn--outline';
+      again.textContent = 'Send another message';
+      again.addEventListener('click', function () {
+        form.classList.remove('is-sent');
+        status.className = 'form-note';
+        status.textContent = '';
+        form.querySelector('[name=name]').focus();
+      });
+      status.append(again);
+    }
+    status.tabIndex = -1;
+    status.focus({ preventScroll: true });
+    status.scrollIntoView({ block: 'center' });
+  }
+  function emailLink() {
+    var a = document.createElement('a');
+    a.href = 'mailto:' + form.dataset.email;
+    a.textContent = form.dataset.email;
+    return a;
+  }
+  function showFailed() {
+    showResult('bad', 'Sorry, your message didn\u2019t send', [['Please email me instead at ', emailLink(), '.'], 'What you typed is still here, so you can copy it.']);
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var data = new FormData(form);
-    if (data.get('_honey')) return; // spam bot
+    if (data.get('_honey')) { showFailed(); return; } // spam trap: say so, in case a browser filled it in by mistake
     var payload = {
       name: data.get('name'),
       email: data.get('email'),
@@ -81,34 +120,34 @@ document.addEventListener('DOMContentLoaded', function () {
       _replyto: data.get('email')
     };
     var btn = form.querySelector('button[type=submit]');
+    var label = btn.textContent;
     btn.disabled = true;
-    status.textContent = 'Sending…';
+    btn.textContent = 'Sending\u2026';
+    status.className = 'form-note';
+    status.textContent = 'Sending\u2026';
+    var stop = new AbortController();
+    var timer = setTimeout(function () { stop.abort(); }, 30000);
     fetch(form.dataset.endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(payload)
+      body: JSON.stringify(payload),
+      signal: stop.signal
     })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
         var msg = String((res.j && res.j.message) || '');
         if (/activat/i.test(msg)) {
-          status.textContent = 'Almost there: this form needs a one-off activation. An email has been sent to ' + form.dataset.email + ' from FormSubmit — click the link in it, then send again.';
+          showResult('bad', 'This form isn\u2019t switched on yet', [['Your message hasn\u2019t been sent. Please email me instead at ', emailLink(), '.'], 'What you typed is still here, so you can copy it.']);
           return;
         }
-        if (!res.ok || String(res.j.success) === 'false') throw new Error(msg);
+        if (!res.ok || String(res.j.success) !== 'true') throw new Error(msg);
         form.reset();
         clearDraft();
-        status.textContent = 'Thank you — your message has been sent. Mel will be in touch soon.';
+        form.classList.add('is-sent');
+        showResult('good', 'Message sent', ['Thank you for getting in touch. I\u2019ll reply by email to arrange a time.', 'If you can\u2019t see my reply, please check your junk folder.'], true);
       })
-      .catch(function () {
-        status.innerHTML = '';
-        status.append('Sorry, that didn\u2019t send. Please email ');
-        var a = document.createElement('a');
-        a.href = 'mailto:' + form.dataset.email;
-        a.textContent = form.dataset.email;
-        status.append(a, ' instead — your message is still saved here so you can copy it.');
-      })
-      .then(function () { btn.disabled = false; });
+      .catch(showFailed)
+      .then(function () { clearTimeout(timer); btn.disabled = false; btn.textContent = label; });
   });
 });
 
