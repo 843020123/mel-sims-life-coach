@@ -827,3 +827,29 @@ html.calm .review-bar .rb-main,html.calm .review-bar .rb-more,html.calm .review-
 .ef-ic svg{width:25px;height:25px}
 @media(max-width:1000px){.ef-grid{grid-template-columns:1fr 1fr;align-items:start}.ef-pic{grid-column:1/-1;order:-1;max-width:320px;margin:0 auto}}
 @media(max-width:640px){.ef-grid{grid-template-columns:1fr;gap:14px}.ef-pic{max-width:260px}}
+
+/* Tribunal figures (Workplace page) */
+.trib{background:var(--navy);color:#fff}
+.trib h2,.trib h3,.trib .lead{color:#fff}
+.trib-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.trib-chart{background:#1C2A57;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.trib-chart h3{font-size:22px;margin:0}.trib-chart p{margin:0;font-size:18px}
+.tb-row{display:flex;align-items:center;gap:14px}
+.tb-year{flex:none;width:52px;font-weight:700;font-size:19px}
+.tb-track{flex:1}
+.tb-bar{display:block;box-sizing:border-box;background:#FFC22E;color:var(--navy);font-weight:800;font-size:30px;line-height:1;padding:17px 16px;border-radius:12px;text-align:right}
+.tb-bar--old{background:#B9D9E8}
+.trib-stats{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.trib-stats li{background:#1C2A57;border-radius:20px;padding:20px 24px;display:flex;gap:20px;align-items:center;font-size:18px;line-height:1.45}
+.trib-stats strong{flex:none;width:132px;font-size:36px;line-height:1.1;color:#FFC22E}
+.trib-foot{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}
+.trib-foot p{margin:0;font-size:20px;max-width:680px}
+.trib-src{font-size:16px;color:#D5DCEB;margin:0}.trib-src a{color:#fff}
+@media(max-width:900px){.trib-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.trib-stats li{flex-direction:column;align-items:flex-start;gap:6px}.trib-stats strong{width:auto}.trib-chart{padding:22px}}
+.section.trib{padding-top:clamp(48px,6vw,80px) !important}
+html.calm .trib{background:var(--white);color:var(--ink)}
+html.calm .trib :is(h2,h3,.lead,.trib-src,.trib-src a,.trib-stats strong){color:var(--ink)}
+html.calm .trib :is(.trib-chart,.trib-stats li){background:var(--ground)}
+html.calm .ef-ic{background:var(--navy) !important}
+html.calm .ef-pic{display:none}
