@@ -1,0 +1,20 @@
+# Made by build/build.py: sends old website addresses to the right new page
+/about/ /about 301
+/contact/ /contact 301
+/pricing/ /pricing 301
+/reviews /#reviews 301
+/reviews/ /#reviews 301
+/events26 /events 301
+/events26/ /events 301
+/events2025 /events 301
+/events2025/ /events 301
+/couplescoaching /couples 301
+/couplescoaching/ /couples 301
+/corporate /workplace 301
+/corporate/ /workplace 301
+/children /kids 301
+/children/ /kids 301
+/adhd-coach-autism-audhd /adhd-autism-audhd 301
+/adhd-coach-autism-audhd/ /adhd-autism-audhd 301
+/adhd-coaching /adhd-autism-audhd 301
+/adhd-coaching/ /adhd-autism-audhd 301

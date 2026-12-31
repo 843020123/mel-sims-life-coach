@@ -115,7 +115,7 @@ def cta(dark=False, title='Not sure where to start?',
 CRUMB = {
     'about.html': 'About Mel', 'neurodivergence.html': 'The Emotional Brain', 'the-physical-body.html': 'The Physical Body', 'the-history.html': 'The History', 'career-ideas.html': 'Career Ideas', 'adhd-autism-audhd.html': 'ADHD, Autism & AuDHD', 'workplace.html': 'Workplace & Access to Work',
     'couples.html': 'Couples Coaching', 'kids.html': 'Neurodivergent Kids', 'events.html': 'Events', 'pricing.html': 'Pricing',
-    'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND Brain',
+    '404.html': 'Page not found', 'contact.html': 'Contact', 'books.html': 'Books', 'menopause.html': 'Menopause & your ND Brain',
 }
 SERVICE_FILES = {'adhd-autism-audhd.html', 'workplace.html', 'couples.html', 'kids.html', 'menopause.html'}
 SUMMARIES = {
@@ -482,7 +482,7 @@ page('index.html',
   </div>
 </section>
 
-<section class="section section--dark">
+<section class="section section--dark" id="reviews">
   <div class="wrap stack" style="gap:40px">
     <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end">
       <div class="stack-sm"><h2>What clients say</h2>{RATING}</div>
@@ -1312,5 +1312,42 @@ page('contact.html', 'ADHD &amp; Autism Coach in Lymington, New Forest, near Dor
     </div>
   </div>
 </section>''')
+
+# ---------------- Page not found (shown for mistyped or old addresses) ----------------
+page('404.html', 'Page not found — Mel Sims ADHD &amp; Autism Coach',
+     'This page has moved or the address has a typo. Find your way back to Mel Sims ADHD &amp; Autism Coach.',
+     f'''<section class="section">
+  <div class="wrap stack" style="gap:28px">
+    <div class="stack-sm">
+      <h1>Sorry, I can't find that page</h1>
+      <p class="lead">It may have moved, or there may be a typo in the address. You haven't done anything wrong.</p>
+    </div>
+    <div class="btn-row"><a class="btn btn--dark" href="index.html">Go to the Home page</a><a class="btn btn--outline" href="contact.html">Contact me</a></div>
+    <div class="stack-sm">
+      <h2>You might be looking for</h2>
+      <ul class="ticks">{''.join(f'<li><a href="{f}">{t}</a></li>' for f, t in SERVICES + [('events.html', 'Events and talks'), ('pricing.html', 'Pricing'), ('about.html', 'About Mel')])}</ul>
+    </div>
+  </div>
+</section>''')
+# This page can appear at any address, so its links must start from the top of the site. Google is asked not to list it.
+import re
+with open(os.path.join(OUT, '404.html'), encoding='utf-8') as f:
+    html404 = f.read()
+html404 = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)', r'\1="/', html404).replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+with open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8') as f:
+    f.write(html404)
+
+# ---------------- Old WordPress addresses -> new pages (read by Cloudflare Pages) ----------------
+OLD_ADDRESSES = {
+    'about': '/about', 'contact': '/contact', 'pricing': '/pricing', 'reviews': '/#reviews',
+    'events26': '/events', 'events2025': '/events', 'couplescoaching': '/couples', 'corporate': '/workplace', 'children': '/kids',
+    'adhd-coach-autism-audhd': '/adhd-autism-audhd', 'adhd-coaching': '/adhd-autism-audhd',
+}
+with open(os.path.join(OUT, '_redirects'), 'w', encoding='utf-8') as f:
+    f.write('# Made by build/build.py: sends old website addresses to the right new page\n')
+    for old, new in OLD_ADDRESSES.items():
+        if '/' + old != new:
+            f.write(f'/{old} {new} 301\n')
+        f.write(f'/{old}/ {new} 301\n')
 
 print('built', sorted(f for f in os.listdir(OUT) if f.endswith('.html')))
