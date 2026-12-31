@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
 <defs><marker id="a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M1 1l7 4-7 4" fill="none" stroke="context-stroke" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="600" height="600" fill="#FBE3D6"/>
+<rect width="600" height="600" fill="#D2E7F2"/>
 <g fill="none" stroke-width="7" stroke-linecap="round">
 <path d="M230 300C120 330 40 270 60 190S190 120 180 200 60 190 70 60" stroke="#2F6B5E" marker-end="url(#a)"/>
 <path d="M250 220C200 120 230 40 310 50S380 150 310 130 300 30 400 36" stroke="#C8383F" marker-end="url(#a)"/>

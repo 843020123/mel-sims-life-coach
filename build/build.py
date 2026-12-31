@@ -184,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=74">
+<link rel="stylesheet" href="css/style.css?v=75">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=14" defer></script>
 </head>
@@ -295,14 +295,14 @@ BOOKS = [
         'author': 'Sari Solden', 'meta': '1995, revised edition 2005',
         'for': 'Women who have spent years feeling overwhelmed and different',
         'mel': '', 'why': 'The groundbreaking book showing ADHD affects women as much as men, often hidden behind anxiety, overwhelm and disorganisation.',
-        'post': '', 'colour': '#8E3B5C', 'accent': '#FBE3D6', 'img': 'images/cover-women-with-add.jpg',
+        'post': '', 'colour': '#8E3B5C', 'accent': '#D2E7F2', 'img': 'images/cover-women-with-add.jpg',
     },
     {
         'key': 'untypical', 'title': 'Untypical', 'subtitle': 'How the world isn’t built for autistic people and what we should all do about it',
         'author': 'Pete Wharmby', 'meta': '2023',
         'for': 'Autistic adults, and anyone who wants to understand them',
         'mel': '', 'why': 'An Autistic former teacher on why everyday life isn’t built for Autistic people, and what should change.',
-        'post': '', 'colour': '#7A4E9E', 'accent': '#FBE3D6', 'img': 'images/cover-untypical.jpg',
+        'post': '', 'colour': '#7A4E9E', 'accent': '#D2E7F2', 'img': 'images/cover-untypical.jpg',
     },
     {
         'key': 'driven', 'title': 'Driven to Distraction', 'subtitle': 'Recognizing and Coping with Attention Deficit Disorder',
@@ -352,7 +352,7 @@ BOOKS = [
         'author': 'Dr Miguel Toribio-Mateas', 'meta': 'Jessica Kingsley, 2026',
         'for': 'Anyone with ADHD who wants to understand how it affects their body as well as their brain',
         'mel': '', 'why': 'A clinical neuroscientist with ADHD explains how the brain, gut and nervous system work together, with kind and flexible ideas to try.',
-        'post': '', 'colour': '#1E2B57', 'accent': '#FBE3D6', 'img': 'images/cover-adhd-body-and-mind.jpg',
+        'post': '', 'colour': '#1E2B57', 'accent': '#D2E7F2', 'img': 'images/cover-adhd-body-and-mind.jpg',
     },
     {
         'key': 'unmasked', 'title': 'Unmasked', 'subtitle': 'The Ultimate Guide to ADHD, Autism and Neurodivergence',
@@ -951,7 +951,7 @@ page('couples.html', 'ADHD &amp; Neurodivergent Couples Coaching, Hampshire &amp
       <p class="lead">For couples where one or both of you are Neurodivergent. Together we look at how ADHD, Autism or AuDHD shows up in your relationship, so you can communicate with less friction and more compassion.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a></div>
     </div>
-    <div class="media" style="flex:0 1 420px"><img src="images/couples-heart.svg" alt="Drawing of two people’s hands holding one red heart together" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/couples-heart.svg?v=2" alt="Drawing of two people’s hands holding one red heart together" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 
@@ -980,7 +980,7 @@ page('kids.html', 'ADHD Coach for Kids and Teens, Hampshire &amp; Dorset — Mel
       <p class="lead">Positive parenting matters too, as the apple doesn't fall far from the tree. If you were criticised as a child, you might be passing it on without knowing. Together, we can help you and your child be free of this pattern.</p>
       <div class="btn-row"><a class="btn btn--dark" href="contact.html">Book a FREE Discovery Call</a><a class="btn btn--outline" href="pricing.html">See Pricing</a></div>
     </div>
-    <div class="media" style="flex:0 1 420px"><img src="images/kids-thoughts.svg" alt="Drawing of a child with swirling thoughts around them: too loud, why, wait, not fair, I’m stuck, maybe" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
+    <div class="media" style="flex:0 1 420px"><img src="images/kids-thoughts.svg?v=2" alt="Drawing of a child with swirling thoughts around them: too loud, why, wait, not fair, I’m stuck, maybe" width="600" height="600" style="aspect-ratio:1/1;border-radius:32px"></div>
   </div>
 </section>
 

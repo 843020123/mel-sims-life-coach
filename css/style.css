@@ -11,9 +11,10 @@
   --white: #FFFFFF;
   --sage: #DCE8E1;
   --lilac: #E7E2F3;
-  --peach: #FBE3D6;
+  --peach: #D2E7F2; /* sky blue (was peach) */
   --butter: #F3EDC8;
-  --coral: #F08A5D;
+  --coral: #FFC22E; /* sunny yellow (was coral) */
+  --teal: #1B7F7D;
   --terracotta: #C05A2E;
   --green-soft: #21443D;
   --on-dark-muted: #C9DBD3;
@@ -52,7 +53,7 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--ink); }
 a:hover { color: var(--ink-deep); }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
-  outline: 3px solid var(--coral);
+  outline: 3px solid var(--teal);
   outline-offset: 3px;
 }
 
@@ -82,7 +83,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .btn--dark { background: var(--navy); color: var(--white); }
 .btn--dark:hover { background: var(--navy-deep); color: var(--white); }
 .btn--coral { background: var(--coral); border-color: var(--coral); color: var(--ink); }
-.btn--coral:hover { background: #E7794A; color: var(--ink); }
+.btn--coral:hover { background: #FFB000; color: var(--ink); }
 .btn--outline { background: transparent; color: var(--ink); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
@@ -168,7 +169,7 @@ a.card:hover { transform: translateY(-3px); }
 /* Lists */
 .ticks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .ticks li { padding-left: 32px; position: relative; }
-.ticks li::before { content: ""; position: absolute; left: 0; top: 6px; width: 18px; height: 18px; border-radius: 50%; background: var(--coral); }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 6px; width: 18px; height: 18px; border-radius: 50%; background: var(--teal); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
 .chips li { background: var(--white); border-radius: 999px; padding: 8px 16px; font-size: 16px; }
 
@@ -783,11 +784,11 @@ html.calm .nd-means li { background: var(--ground); }
 .form-result p{margin:0;font-size:18px}
 .form-result--good{background:#DDE8E1;border-color:#1B7F7D}
 .form-result--good h2::before{content:"\2713\00a0"}
-.form-result--bad{background:#FCE4D8;border-color:#C2552A}
+.form-result--bad{background:#FFF1C9;border-color:#C2552A}
 .form.is-sent>:not(.form-result){display:none}
 
 /* Bright reviews band across the top of every page */
-.review-bar{display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:22px;overflow:hidden;background:#FFC22E;color:var(--navy);padding:12px 0;min-height:84px;text-decoration:none;border-bottom:5px solid var(--coral)}
+.review-bar{display:flex;flex-wrap:nowrap;align-items:center;justify-content:center;gap:22px;overflow:hidden;background:#FFC22E;color:var(--navy);padding:12px 0;min-height:84px;text-decoration:none;border-bottom:5px solid var(--teal)}
 .review-bar:hover{background:#FFB400;color:var(--navy)}
 .rb-side{flex:1 1 0;min-width:0;display:flex;flex-wrap:wrap;justify-content:space-evenly;gap:0 22px;height:1.4em;line-height:1.4;overflow:hidden;white-space:nowrap;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:24px;letter-spacing:-.3px}
 .rb-side span{flex:none}
@@ -813,3 +814,4 @@ html.calm .review-bar .rb-main,html.calm .review-bar .rb-more,html.calm .review-
 .section.in-news{padding-top:clamp(36px,5vw,64px)}
 @media(max-width:560px){.news-ring{margin-left:-.45em}}
 @media(min-width:1000px){.news-ring{margin-left:-.45em}}
+.card--feature .ticks li::before{background:var(--coral)}
