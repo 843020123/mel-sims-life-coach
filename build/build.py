@@ -184,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=79">
+<link rel="stylesheet" href="css/style.css?v=80">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=14" defer></script>
 </head>
@@ -950,7 +950,7 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 <section class="section section--white">
   <div class="wrap split">
-    <div class="side stack-sm"><h2>Simple adjustments that cost little or nothing</h2><p class="muted">Small changes can remove daily barriers for staff with ADHD, Autism, dyslexia, dyspraxia, Tourette's and more.</p><img src="images/busy-brain.svg" alt="Drawing of a person at a laptop with a busy cloud of thoughts above their head" width="600" height="600" loading="lazy" style="width:100%;max-width:240px;height:auto;border-radius:28px;margin-top:12px"></div>
+    <div class="side stack-sm"><h2>Simple adjustments that cost little or nothing</h2><p class="muted">Small changes can remove daily barriers for staff with ADHD, Autism, dyslexia, dyspraxia, Tourette's and more.</p><img src="images/busy-brain.svg?v=2" alt="Drawing of a person at a laptop with a busy cloud of thoughts above their head" width="600" height="600" loading="lazy" style="width:100%;max-width:240px;height:auto;border-radius:28px;margin-top:12px"></div>
     <div class="main grid2" style="align-content:start">
       <div class="card card--sage"><h3>Predictable hours</h3><p>Plan regular shifts in advance and make sure breaks are taken. Shorter shifts can help too.</p></div>
       <div class="card card--lilac"><h3>Protected focus time</h3><p>Block out quiet time each day, with no meetings, calls or messages.</p></div>
@@ -962,9 +962,9 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
 
 <section class="section">
   <div class="wrap grid3">
-    <div class="card card--line"><p class="eyebrow">For managers &amp; teams</p><h3>Online seminar training</h3><p>How a Neurodivergent brain works, and how to get the best from ND colleagues.</p></div>
-    <div class="card card--line"><p class="eyebrow">For employees</p><h3>Workplace Strategy Coaching</h3><p>One-to-one Coaching, often funded through Access to Work or training budgets.</p></div>
-    <div class="card card--line"><p class="eyebrow">Together</p><h3>Co-Coaching</h3><p>Sessions with the employee and their line manager, so the working situation improves for both.</p></div>
+    <div class="card card--butter card--edged"><p class="eyebrow">For Managers &amp; Teams</p><h3>Online Seminar Training</h3><p>How a Neurodivergent brain works, and how to get the best from ND colleagues.</p></div>
+    <div class="card card--lilac card--edged"><p class="eyebrow">For Employees</p><h3>Workplace Strategy Coaching</h3><p>One-to-one Coaching, often funded through Access to Work or training budgets.</p></div>
+    <div class="card card--peach card--edged"><p class="eyebrow">Together</p><h3>Co-Coaching</h3><p>Sessions with the employee and their line manager, so the working situation improves for both.</p></div>
   </div>
 </section>
 

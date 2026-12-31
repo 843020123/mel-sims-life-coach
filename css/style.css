@@ -853,3 +853,10 @@ html.calm .trib :is(h2,h3,.lead,.trib-src,.trib-src a,.trib-stats strong){color:
 html.calm .trib :is(.trib-chart,.trib-stats li){background:var(--ground)}
 html.calm .ef-ic{background:var(--navy) !important}
 html.calm .ef-pic{display:none}
+
+/* Coloured cards with a matching border (Workplace services) */
+.card.card--edged{border:3px solid #17322D}
+.card--butter.card--edged{border-color:#D9A514}
+.card--lilac.card--edged{border-color:#8D76C4}
+.card--peach.card--edged{border-color:#3F8FB5}
+.card--edged .muted{color:var(--ink)}
