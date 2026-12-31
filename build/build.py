@@ -184,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=80">
+<link rel="stylesheet" href="css/style.css?v=81">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=14" defer></script>
 </head>
@@ -898,9 +898,9 @@ page('workplace.html', 'Workplace &amp; Access to Work Coaching — Mel Sims',
       <div class="stack-sm">
         <h2>I will beat any quote you show me</h2>
         <p>Been awarded Access to Work funding? Send me the quote you've been given and I'll beat it.</p>
-        <p style="font-size:16px;color:var(--on-navy-muted)">For like-for-like Coaching, with a written quote.</p>
+        <p style="font-size:16px;color:var(--ink)">For like-for-like Coaching, with a written quote.</p>
       </div>
-      <a class="btn btn--coral" href="mailto:{EMAIL}?subject=Access%20to%20Work%20quote">Send me your quote</a>
+      <a class="btn btn--dark" href="mailto:{EMAIL}?subject=Access%20to%20Work%20quote">Send me your quote</a>
     </div>
   </div>
 </section>

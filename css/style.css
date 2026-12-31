@@ -860,3 +860,7 @@ html.calm .ef-pic{display:none}
 .card--lilac.card--edged{border-color:#8D76C4}
 .card--peach.card--edged{border-color:#3F8FB5}
 .card--edged .muted{color:var(--ink)}
+
+/* "Beat any quote" box in yellow (Workplace page) */
+.card.beat-quote{background:#FFC22E;color:var(--navy)}
+.card.beat-quote :is(h2,p){color:var(--navy)}
