@@ -40,7 +40,7 @@ def header(current):
     in_services = any(current == f for f, _ in SERVICES)
     items = ''.join(f'<a href="{f}"{cur(f)}>{t}</a>' for f, t in SERVICES)
     return f'''<a class="skip" href="#main">Skip to content</a>
-<a class="review-bar" href="{REVIEWS}" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5.0</strong> from 48 Google reviews</span> <span class="rb-more">Read them →</span></a>
+<a class="review-bar" href="{REVIEWS}" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5.0</strong> from 50+ Google reviews</span> <span class="rb-more">Read them →</span></a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="images/logo-mel-circle.webp" alt="" width="240" height="240"><span class="brand-text"><strong>Mel Sims</strong><span>ADHD &amp; Autism Coach</span></span></a>
@@ -252,7 +252,7 @@ def quotes(light=False):
     return f'<div class="reviews">{review_cards(GOOGLE, light)}</div>'
 
 
-RATING = (f'<p class="rating"><strong>5.0</strong> {STARS} <span>from 48 Google reviews</span></p>')
+RATING = (f'<p class="rating"><strong>5.0</strong> {STARS} <span>from 50+ Google reviews</span></p>')
 
 
 IG_POSTS = [
