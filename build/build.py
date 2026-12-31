@@ -184,7 +184,7 @@ def page(filename, title, description, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=77">
+<link rel="stylesheet" href="css/style.css?v=78">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
 <script src="js/site.js?v=14" defer></script>
 </head>
@@ -602,7 +602,22 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coach in Hampshire &amp
   </div>
 </section>
 
-<section class="section section--white">
+<section class="section section--white ef" id="executive-function">
+  <div class="wrap stack" style="gap:32px">
+    <div class="stack-sm">
+      <h2>What is Executive Function?</h2>
+      <p class="lead">It's the set of skills your brain uses to get things done. With ADHD, it can feel like juggling all eight at once.</p>
+    </div>
+    <div class="ef-grid">
+      <ul class="ef-list"><li><span class="ef-ic" style="background:#C8383F"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6v12M15 6v12"/></svg></span><div><h3>Impulse Control</h3><p>Pausing before you speak, spend or say yes</p></div></li><li><span class="ef-ic" style="background:#BF3B74"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19C5 14.500 4 11 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 2-1 5.500-8 10z"/></svg></span><div><h3>Emotional Control</h3><p>Riding out big feelings without being swept away</p></div></li><li><span class="ef-ic" style="background:#2A6FA3"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 14-4 14-12M15 10l4-4 3 4M5 19V5"/></svg></span><div><h3>Flexible Thinking</h3><p>Coping when plans suddenly change</p></div></li><li><span class="ef-ic" style="background:#A65F00"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v11l-5 5H6zM13 20v-5h5M9 9h6"/></svg></span><div><h3>Working Memory</h3><p>Holding on to information while you use it</p></div></li></ul>
+      <img class="ef-pic" src="images/executive-function.svg" alt="Drawing of a woman juggling eight coloured balls, one for each Executive Function skill" width="480" height="560" loading="lazy">
+      <ul class="ef-list"><li><span class="ef-ic" style="background:#2E7D46"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.500"/></svg></span><div><h3>Self-Monitoring</h3><p>Noticing how you’re doing as you go</p></div></li><li><span class="ef-ic" style="background:#6B4A9E"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h10M10 12h10M10 18h10M4 5l1.500-1v5M4 13h2l-2 4h2"/></svg></span><div><h3>Planning and Prioritising</h3><p>Working out what matters and what comes first</p></div></li><li><span class="ef-ic" style="background:#1B7F7D"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span><div><h3>Getting Started</h3><p>Beginning a task, even a boring one</p></div></li><li><span class="ef-ic" style="background:#33427F"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v12H4zM3 4h18v4H3zM10 12h4"/></svg></span><div><h3>Organisation</h3><p>Keeping track of your things, time and thoughts</p></div></li></ul>
+    </div>
+    <p>Finding some of these hard doesn't mean you're lazy or not trying. We can work out together which ones trip you up, and what helps.</p>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap split">
     <div class="side"><h2>What we do together</h2></div>
     <div class="main stack">
@@ -611,7 +626,7 @@ page('adhd-autism-audhd.html', 'ADHD, Autism &amp; AuDHD Coach in Hampshire &amp
   </div>
 </section>
 
-<section class="section" id="dyslexia">
+<section class="section section--white" id="dyslexia">
   <div class="wrap stack" style="gap:32px">
     <div class="stack-sm">
       <h2>ADHD and Dyslexia often go together</h2>

@@ -815,3 +815,15 @@ html.calm .review-bar .rb-main,html.calm .review-bar .rb-more,html.calm .review-
 @media(max-width:560px){.news-ring{margin-left:-.45em}}
 @media(min-width:1000px){.news-ring{margin-left:-.45em}}
 .card--feature .ticks li::before{background:var(--coral)}
+
+/* Executive Function skills (ADHD page) */
+.ef-grid{display:grid;grid-template-columns:1fr minmax(260px,380px) 1fr;gap:28px;align-items:center}
+.ef-pic{width:100%;height:auto}
+.ef-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ef-list li{display:flex;gap:14px;align-items:flex-start;background:var(--ground);border-radius:20px;padding:18px}
+.ef-list h3{font-size:19px;margin:0 0 4px}
+.ef-list p{font-size:17px;line-height:1.45;margin:0}
+.ef-ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.ef-ic svg{width:25px;height:25px}
+@media(max-width:1000px){.ef-grid{grid-template-columns:1fr 1fr;align-items:start}.ef-pic{grid-column:1/-1;order:-1;max-width:320px;margin:0 auto}}
+@media(max-width:640px){.ef-grid{grid-template-columns:1fr;gap:14px}.ef-pic{max-width:260px}}
