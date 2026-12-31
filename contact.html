@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=71">
 <script>try{var p=JSON.parse(localStorage.getItem("mel-reading")||"{}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}catch(e){}</script>
-<script src="js/site.js?v=13" defer></script>
+<script src="js/site.js?v=14" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -66,11 +66,10 @@
       </div>
     </div>
 
-    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formsubmit.co/38f416257928054b843934af3765f263" method="POST" data-email="mel@melsimslifecoach.co.uk" data-endpoint="https://formsubmit.co/ajax/38f416257928054b843934af3765f263">
-      <input type="hidden" name="_subject" value="New discovery call request from the website">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <p class="visually-hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://api.web3forms.com/submit" method="POST" data-email="mel@melsimslifecoach.co.uk">
+      <input type="hidden" name="access_key" value="ecb37558-846d-4c67-8b83-7162196bee08">
+      <input type="hidden" name="subject" value="New discovery call request from the website">
+      <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
       <div class="row">
         <label class="field">Your name<input type="text" name="name" autocomplete="name" required></label>
         <label class="field">Your email<input type="email" name="email" autocomplete="email" required></label>

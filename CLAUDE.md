@@ -26,7 +26,7 @@ Mel is not a developer. Explain what you changed in plain, friendly words, witho
 
 ## Do not change without asking Mel
 
-- `FORM_ID` in `build/build.py` is the private FormSubmit code that delivers contact-form messages to Mel's email. Changing it breaks the form.
+- `FORM_ID` in `build/build.py` is the Web3Forms access key that delivers contact-form messages to Mel's email. Changing it breaks the form. (It replaced FormSubmit on 31 December 2026, which kept going down. The free plan allows 250 messages a month, and Mel's account is at app.web3forms.com.)
 - Keep `.nojekyll` in the repository.
 
 ## House style (the site is designed for ADHD and autistic readers)

@@ -28,7 +28,7 @@ Styles are in `css/style.css`; the menu, reading settings and contact form scrip
 Accessibility extras for ADHD and autistic visitors: "In short" summaries, breadcrumbs, a Reading settings menu (larger text, more spacing, calm colours), and a contact form that saves drafts.
 
 ## Still to do
-- **Contact form:** sends to Mel's inbox through FormSubmit (formsubmit.co, free, no account), using the private alias set as `FORM_ID` in `build/build.py`, so her email address isn't in the form code.
+- **Contact form:** sends to Mel's inbox through Web3Forms (web3forms.com, free for 250 messages a month), using the access key set as `FORM_ID` in `build/build.py`.
 - **Couples page:** written from a short summary, as the current page couldn't be read automatically. Worth checking with Mel.
 - **Menopause page:** check Mel is happy to offer this and that the wording sounds like her.
 - **Book: Could Try Harder** — confirm this is the Eliza Fricker teen book Mel meant. Four books still use drawn covers (`book-cover` in the page); add real cover images to `images/` to replace them.

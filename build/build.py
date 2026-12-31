@@ -5,7 +5,7 @@ OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 SITE_URL = 'https://843020123.github.io/mel-sims-life-coach/'  # the live web address, ending in / (update if the site moves to its own domain)
 EMAIL = 'mel@melsimslifecoach.co.uk'
-FORM_ID = '38f416257928054b843934af3765f263'  # FormSubmit alias for Mel's inbox (keeps the address out of the form code)
+FORM_ID = 'ecb37558-846d-4c67-8b83-7162196bee08'  # Web3Forms access key: delivers the contact form to Mel's inbox (public by design, not a password)
 REVIEWS = ('https://www.google.com/maps/place/Mel+Sims+Life+Coach+%26+ADHD+Coach/@50.8220084,-1.8673177,10z/'
            'data=!4m8!3m7!1s0x89f2b3215b73422b:0xf67d1b613f957b04!8m2!3d50.8224728!4d-1.537684!9m1!1b1!16s%2Fg%2F11vrjhv3qj')
 TALK = 'https://youtu.be/2Tt0IizA218'
@@ -186,7 +186,7 @@ def page(filename, title, description, body):
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=71">
 <script>try{{var p=JSON.parse(localStorage.getItem("mel-reading")||"{{}}");for(var k in p)if(p[k])document.documentElement.classList.add(k)}}catch(e){{}}</script>
-<script src="js/site.js?v=13" defer></script>
+<script src="js/site.js?v=14" defer></script>
 </head>
 <body>
 {header(filename)}
@@ -1238,11 +1238,10 @@ page('contact.html', 'ADHD &amp; Autism Coach in Lymington, New Forest, near Dor
       </div>
     </div>
 
-    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://formsubmit.co/{FORM_ID}" method="POST" data-email="{EMAIL}" data-endpoint="https://formsubmit.co/ajax/{FORM_ID}">
-      <input type="hidden" name="_subject" value="New discovery call request from the website">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <p class="visually-hidden" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+    <form class="form" id="contact-form" style="flex:1 1 520px" action="https://api.web3forms.com/submit" method="POST" data-email="{EMAIL}">
+      <input type="hidden" name="access_key" value="{FORM_ID}">
+      <input type="hidden" name="subject" value="New discovery call request from the website">
+      <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
       <div class="row">
         <label class="field">Your name<input type="text" name="name" autocomplete="name" required></label>
         <label class="field">Your email<input type="email" name="email" autocomplete="email" required></label>

@@ -39,8 +39,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  // Contact form: sends to Mel's inbox through FormSubmit (formsubmit.co).
-  // The first message can trigger a one-off activation email that Mel must confirm.
+  // Contact form: sends to Mel's inbox through Web3Forms (web3forms.com).
   var form = document.getElementById('contact-form');
   if (!form) return;
   var status = document.getElementById('form-status');
@@ -49,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var DRAFT = 'mel-contact-draft';
   function saveDraft() {
     var d = {};
-    form.querySelectorAll('input:not([name=_honey]), textarea').forEach(function (el) {
+    form.querySelectorAll('input:not([type=hidden]):not([name=botcheck]), textarea').forEach(function (el) {
       if (el.type === 'checkbox' || el.type === 'radio') { if (el.checked) d[el.name + '=' + el.value] = true; }
       else d[el.name] = el.value;
     });
@@ -57,7 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   try {
     var saved = JSON.parse(localStorage.getItem(DRAFT) || 'null');
-    if (saved) form.querySelectorAll('input:not([name=_honey]), textarea').forEach(function (el) {
+    if (saved) form.querySelectorAll('input:not([type=hidden]):not([name=botcheck]), textarea').forEach(function (el) {
       if (el.type === 'checkbox' || el.type === 'radio') el.checked = !!saved[el.name + '=' + el.value] || (el.type === 'radio' && el.checked && !Object.keys(saved).some(function (k) { return k.indexOf(el.name + '=') === 0; }));
       else if (saved[el.name] != null) el.value = saved[el.name];
     });
@@ -108,16 +107,16 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var data = new FormData(form);
-    if (data.get('_honey')) { showFailed(); return; } // spam trap: say so, in case a browser filled it in by mistake
+    if (data.get('botcheck')) { showFailed(); return; } // spam trap: say so, in case it was ticked by mistake
     var payload = {
+      access_key: data.get('access_key'),
       name: data.get('name'),
       email: data.get('email'),
-      help_with: data.getAll('help').join(', ') || 'Not given',
-      session_preferences: data.getAll('prefer').join(', ') || 'Not given',
-      message: data.get('message') || '',
-      _subject: data.get('_subject'),
-      _template: 'table',
-      _replyto: data.get('email')
+      'Help with': data.getAll('help').join(', ') || 'Not given',
+      'Session preferences': data.getAll('prefer').join(', ') || 'Not given',
+      message: data.get('message') || 'No message added',
+      subject: data.get('subject'),
+      replyto: data.get('email')
     };
     var btn = form.querySelector('button[type=submit]');
     var label = btn.textContent;
@@ -127,7 +126,7 @@ document.addEventListener('DOMContentLoaded', function () {
     status.textContent = 'Sending\u2026';
     var stop = new AbortController();
     var timer = setTimeout(function () { stop.abort(); }, 30000);
-    fetch(form.dataset.endpoint, {
+    fetch(form.action, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(payload),
@@ -135,12 +134,7 @@ document.addEventListener('DOMContentLoaded', function () {
     })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
-        var msg = String((res.j && res.j.message) || '');
-        if (/activat/i.test(msg)) {
-          showResult('bad', 'This form isn\u2019t switched on yet', [['Your message hasn\u2019t been sent. Please email me instead at ', emailLink(), '.'], 'What you typed is still here, so you can copy it.']);
-          return;
-        }
-        if (!res.ok || String(res.j.success) !== 'true') throw new Error(msg);
+        if (!res.ok || String(res.j.success) !== 'true') throw new Error('not sent');
         form.reset();
         clearDraft();
         form.classList.add('is-sent');
